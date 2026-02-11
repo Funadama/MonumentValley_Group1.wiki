@@ -16,7 +16,7 @@ Development
 * ParticleSystem                      	|	PS_
 * PhysicsAsset                        	|	Phys_
 * Materials 							|	M_
-* Material Instances 					|	MI_					|	MI_
+* Material Instances 					|	MI_
 <body>
 <html>
 </div></div>

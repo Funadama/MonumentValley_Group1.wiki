@@ -1,8 +1,6 @@
-<html>
-<body>
-<!--StartFragment--><p data-start="168" data-end="201"><strong data-start="168" data-end="181">Reference</strong><br data-start="181" data-end="184">
-<strong data-start="184" data-end="199">Development</strong></p>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+Reference
+Development
+
 What File 								|	Prefix
 Blueprint								|	BP_
 Widget Blueprint                    	|	WBP_

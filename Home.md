@@ -3,30 +3,22 @@
 <!--StartFragment--><p data-start="168" data-end="201"><strong data-start="168" data-end="181">Reference</strong><br data-start="181" data-end="184">
 <strong data-start="184" data-end="199">Development</strong></p>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-What | Prefix
--- | --
-Blueprint | BP_
-Widget Blueprint | WBP_
-Blueprint Interface | BPI_
-Enumeration | E_
-Structure | S_
-Function Library | FL_
-Macro Library | ML_
-Components (Blueprint/Actor) | Comp_
-Curve (Float/LinearColor/Table/Vector) | Curve_
-DataTable | DT_
-Physical Material | PM_
-Particle System | PS_
-Physics Asset | Phys_
-Materials | M_
-Material Instances | MI_
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+What File 								|	Prefix
+Blueprint								|	BP_
+Widget Blueprint                    	|	WBP_
+Blueprint Interface                 	|	BPI_
+Enumeration                         	|	E_
+Structure                           	|	S_
+Function Library                    	|	FL_
+Macro Library                       	|	ML_
+Components (Blueprint/Actor)        	|	Comp_
+CurveFloat/LinearColor/Table/Vector 	|	Curve_
+DataTable                           	|	DT_
+PhysicalMaterial                    	|	PM
+ParticleSystem                      	|	PS_
+PhysicsAsset                        	|	Phys_
+Materials 								|	M_
+Material Instances 						|	MI_
 
 </div></div>
 <hr data-start="648" data-end="651">

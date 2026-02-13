@@ -58,3 +58,71 @@ Gisteren:
 Vandaag: 
 * Verder gaan met concepten maken voor UI designs: Level intro
 * Research doen op Monument Valley UI
+## 13/02/2025
+### Jilenko
+Gisteren: 
+* ziek
+
+Vandaag:
+* Even kijken naar het mist effect om te kijken of dat nog beter kan voor sprint 1
+* De main character texturen (en research doen naar de Arcane style en misschien shader)
+* Misschien de sneeuw en mist particles in de main scene krijgen voor sprint 1 (?)
+
+### Dylan
+Gisteren:
+* Merge request feedback verwerkt
+* Merge Feedback gegeven
+* vragen stellen aan erwin over wat precies de bedoeling is
+* DoD gemaakt
+* Nieuwe userstories gemaakt
+* Trello gemaakt
+
+Vandaag:
+* Verder met scrum uitbrijden en alles voorberijden dat we alles goed kunnen inleveren
+
+### Isaac
+Gisteren:
+* Aan het grid-systeem gewerkt
+* Gewerkt aan de player movement met A* gemaakt
+* Vragen gesteld aan Erwin
+* Gewerkt aan het aanpassen alles naar Trello
+
+Vandaag:
+* Verder met Trello
+* Player movement
+* Engels/Nederlands om 13:15
+
+### Wessel
+Gisteren:
+* Start gemaakt aan de interaction van de rotatable actor
+
+Vandaag:
+* Doorwerken aan de rotatable actor
+
+### Wies
+Gisteren:
+* Research gedaan op Monument Valley UI
+* Research gedaan op Menu & Pause screens in Unreal Engine
+* Concepten van UI: Level Intro afgemaakt
+
+Vandaag:
+* Werken aan de Storyboard voor Idle Animation van het karakter
+
+### Vash
+Gisteren:
+* Grid Environmet meshes gemaakt en een groep van gemaakt in Unreal
+
+Vandaag:
+* Player model riggen
+* Beginnen aan de walkcycle en idle animation in 3d uitblocken
+* Sound effects voor walking en object interactie maken
+
+### Olesia
+Gisteren:
+* Design van tweede toren (visual)
+* Onderzoek van walkcycle 
+
+Vandaag:
+* Verder met design van tweede toren (visual) afmaken
+* Verder aan de walkcycle sketch 
+## 16/02/026

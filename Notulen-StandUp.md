@@ -1,5 +1,5 @@
 # Standup
-Hier staat per dag wat ierdereen de dag er voor en de dag gaan doen.
+Hier staat per dag wat iedereen de dag ervoor heeft gedaan en wat ze die dag gaan doen.
 
 ## 12/02/026
 ### Isaac

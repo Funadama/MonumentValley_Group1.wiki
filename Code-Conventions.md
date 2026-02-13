@@ -47,7 +47,7 @@ The lines between nodes should be clear for other developers and should immediat
 
 **Good example:**
 
-![Good example](<img width="1372" height="392" alt="image" src="https://github.com/user-attachments/assets/d3641dee-63eb-40de-ac42-c673f3f3123e" />)
+![Good example](https://github.com/user-attachments/assets/d3641dee-63eb-40de-ac42-c673f3f3123e)
 
 **Bad example:**
 

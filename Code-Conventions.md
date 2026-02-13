@@ -12,7 +12,7 @@ Unreal assets presets
 * Components (Blueprint/Actor)        	|	Comp_
 * CurveFloat/LinearColor/Table/Vector 	|	Curve_
 * DataTable                           	|	DT_
-* PhysicalMaterial                    	|	PM
+* PhysicalMaterial                    	|	PM_
 * ParticleSystem                      	|	PS_
 * PhysicsAsset                        	|	Phys_
 * Materials 							|	M_

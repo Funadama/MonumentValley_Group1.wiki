@@ -49,8 +49,6 @@ The lines between nodes should be clear for other developers and should immediat
 
 ![Good example](https://github.com/user-attachments/assets/d3641dee-63eb-40de-ac42-c673f3f3123e)
 
-<img width="1372" height="384" alt="image" src="https://github.com/user-attachments/assets/e64fd2d5-df0c-4d52-84ab-1cc8e4c3c5ff" />
-
 **Bad example:**
 
 ![Bad example](https://github.com/user-attachments/assets/45d54c34-96f1-4b64-9b9e-f6a409000e83)

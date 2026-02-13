@@ -17,12 +17,37 @@
 * Materials 							|	M_
 * Material Instances 					|	MI_
 
-## 2. Lines Between Nodes
+## 2. Variable Naming Conventions
+
+* Use **PascalCase** for all variable names.
+* Make variable names descriptive and meaningful; avoid vague names like Temp1, TestVar, etc.
+* **Local Variables Prefix:** L_
+* **Constants / Magic Numbers:** All constants should have descriptive variable names
+
+### Examples:
+```
+L_PlayerStats
+```
+
+
+## 3. Commenting Guidelines
+
+* **All code should be in comments**.
+* **Comment Colors:**
+  - Red = Delete / Deprecated Code
+  - Yellow = Temporary / Work in Progress
+  - Grey = Default / Standard Comments
+  - Black = Comment inside comment
+
+### Examples:
+
+
+## 4. Lines Between Nodes
 The lines between nodes should be clear for other developers and should immediately show which node they connect to. Try to avoid line crossings as much as possible and try to go through as few nodes as possible with the lines. Make sure the nodes are readable and aligned from left to right.
 
 **Good example:**
 
-![Good example](https://github.com/user-attachments/assets/5e103f4f-9696-4ea2-b6a1-1d2d1090007c)
+![Good example](<img width="1371" height="395" alt="image" src="https://github.com/user-attachments/assets/7efc06fe-57f6-4e6a-ae93-2fd7516531b3" />)
 
 **Bad example:**
 

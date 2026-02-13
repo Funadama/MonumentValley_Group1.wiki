@@ -76,11 +76,15 @@ The branch you create should always match the trello todo. There are a few prede
 <p data-start="1768" data-end="1780">MR template:</p>
 </li>
 </ul>
-<pre class="overflow-visible! px-0!" data-start="1782" data-end="1907"><div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary"><div class="sticky top-[calc(var(--sticky-padding-top)+9*var(--spacing))]"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span><span class="hljs-selector-tag">Trello</span></span><span> </span><span><span class="hljs-selector-tag">Link</span></span><span>: </span><span><span class="hljs-selector-attr">[link to the Trello card]</span></span><span>
+<pre class="overflow-visible! px-0!" data-start="1782" data-end="1907"><div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary"><div class="sticky top-[calc(var(--sticky-padding-top)+9*var(--spacing))]"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span><span class="hljs-selector-tag"> </span><span><span class="hljs-selector-attr">[link to the Trello card]</span></span><span>
 
-</span><span><span class="hljs-selector-tag">Description</span></span><span>: </span><span><span class="hljs-selector-attr">[what you did]</span></span><span>
+</span><span><span class="hljs-selector-tag">
+What's New</span></span><span>:
+</span><span><span class="hljs-selector-attr">[what you did]
+</span></span><span>
 
-</span><span><span class="hljs-selector-tag">Testing</span></span><span> </span><span><span class="hljs-selector-tag">Instructions</span></span><span>: </span><span><span class="hljs-selector-attr">[how to test your changes]</span></span><span>
+</span><span><span class="hljs-selector-tag">How to Test:</span></span><span>
+<span><span class="hljs-selector-attr">[how to test your changes]</span></span><span>
 </span></span></code></div></div></pre>
 <ul data-start="1909" data-end="2063">
 <li data-start="1909" data-end="1955">

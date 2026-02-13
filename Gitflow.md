@@ -6,7 +6,7 @@ The branch you create should always match the Trello todo. There are a few prede
 - `art/`
 - `release/`
 
-After the category, you should add `_` followed by the user story number and the issue name (all lowercase, with spaces replaced by dashes).
+After the category, you should add `_` followed by the user story number and the issue name (snake_case).
 
 **Example branch names:**
 

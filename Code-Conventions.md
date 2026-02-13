@@ -68,4 +68,5 @@ The lines between nodes should be clear for other developers and should immediat
 ![Bad example](https://github.com/user-attachments/assets/45d54c34-96f1-4b64-9b9e-f6a409000e83)
 
 ## 5. Event Dispatchers
-* Event Dispatchers should always start with 'On'
+* Event Dispatchers should always start with 'On'.
+* They should have names that clearly indicate their purpose.

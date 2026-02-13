@@ -22,15 +22,28 @@
 * Use **PascalCase** for all variable names.
 * Make variable names descriptive and meaningful; avoid vague names like Temp1, TestVar, etc.
 * **Local Variables Prefix:** L_
-* **Constants / Magic Numbers:** All constants should have descriptive variable names
 
 ### Examples:
 ```
 L_PlayerStats
 ```
 
+## 3. Magic Variables
 
-## 3. Commenting Guidelines
+* Create variables for values that make sense depending on the context.
+* Name variables clearly to indicate their purpose.
+* Examples of magic variables that should be replaced:
+```
+Speed in a character
+Offset in a position
+```
+* Examples of magic variables that are fine:
+```
+Variables in a print string
+Math that doesn’t get changed
+```
+
+## 4. Commenting Guidelines
 
 * **All code should be in comments**.
 * **Comment Colors:**
@@ -43,7 +56,7 @@ L_PlayerStats
 ![Good example](https://github.com/user-attachments/assets/31f308b8-8de3-4dc1-8d5c-c25bf4efd7b8)
 
 
-## 4. Lines Between Nodes
+## 5. Lines Between Nodes
 The lines between nodes should be clear for other developers and should immediately show which node they connect to. Try to avoid line crossings as much as possible and try to go through as few nodes as possible with the lines. Make sure the nodes are readable and aligned from left to right.
 
 **Good example:**

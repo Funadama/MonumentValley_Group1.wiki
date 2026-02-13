@@ -1,7 +1,7 @@
 # Standup
 Hier staat per dag wat iedereen de dag ervoor heeft gedaan en wat ze die dag gaan doen.
 
-## 12/02/026
+## 12/02/2026
 ### Isaac
 Gisteren:
 * Issues gemaakt, uren daarbij genoteerd
@@ -125,4 +125,4 @@ Gisteren:
 Vandaag:
 * Verder met design van tweede toren (visual) afmaken
 * Verder aan de walkcycle sketch 
-## 16/02/026
+## 16/02/2026

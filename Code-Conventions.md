@@ -34,7 +34,7 @@ L_PlayerStats
 * Name variables clearly to indicate their purpose.
 ### Examples of magic variables that should be replaced:
 ```
-Speed in a character
+Speed of a character
 Offset in a position
 ```
 ### Examples of magic variables that are fine:

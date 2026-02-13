@@ -1,5 +1,5 @@
 Reference
-Unreal assets presets
+# Unreal assets presets
 
 * What File 							|	Prefix
 * Blueprint								|	BP_
@@ -17,11 +17,11 @@ Unreal assets presets
 * PhysicsAsset                        	|	Phys_
 * Materials 							|	M_
 * Material Instances 					|	MI_
+
+# Lines Between Nodes
 <body>
 <html>
 </div></div>
-<hr data-start="648" data-end="651">
-<p data-start="1049" data-end="1369"><strong data-start="1049" data-end="1072">Lines Between Nodes</strong><br data-start="1072" data-end="1075">
 The lines between nodes should be clear for other developers and should immediately show which node they connect to. Try to avoid line crossings as much as possible and try to go through as few nodes as possible with the lines. Make sure the nodes are readable and aligned from left to right.</p>
 <p data-start="1371" data-end="1402"><strong data-start="1371" data-end="1388">Good example:</strong><br data-start="1388" data-end="1391">
 <img width="1530" height="582" alt="image" src="https://github.com/user-attachments/assets/5e103f4f-9696-4ea2-b6a1-1d2d1090007c" /></p>

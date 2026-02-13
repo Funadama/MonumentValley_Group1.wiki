@@ -32,12 +32,12 @@ L_PlayerStats
 
 * Create variables for values that make sense depending on the context.
 * Name variables clearly to indicate their purpose.
-* Examples of magic variables that should be replaced:
+### Examples of magic variables that should be replaced:
 ```
 Speed in a character
 Offset in a position
 ```
-* Examples of magic variables that are fine:
+### Examples of magic variables that are fine:
 ```
 Variables in a print string
 Math that doesn’t get changed

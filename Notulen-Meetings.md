@@ -1,6 +1,6 @@
 Hier staan alle meetings die we hebben gedaan.
 ## 9/02/2025
-### Opzet
+### Opzet van het project
 
 **Members**
 > Isaac, Wessel, Vash, Olesia, Jilenko en dylan

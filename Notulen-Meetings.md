@@ -5,8 +5,10 @@ Hier staan alle meetings die we hebben gedaan.
 **Members**
 > Isaac, Wessel, Vash, Olesia, Jilenko en dylan
 
-Overlegt over welke game we gaan kiezen tussen Monument Vally, Stumble Guys en Diner DASH Adventures. Wij hebben gekozen voor Monument Valley wij vonden dit een leuke en interesante game om te maken voor mobile.
+We hebben overlegd welke game we gaan kiezen tussen Monument Valley, Stumble Guys en Diner DASH Adventures. Uiteindelijk hebben we gekozen voor Monument Valley, omdat wij dit een leuke en interessante game vinden om te maken voor mobile.
 
-We hebben gekozen om unreal engine 5.7.2 te gebruiken als game engine. Dit is voral gekozen door Isaac, Wessel en dylan Die hebben al veel unreal ervaring en wouden graag verder er in werken.
+We hebben gekozen om Unreal Engine 5.7.2 te gebruiken als game engine. Deze keuze is vooral gemaakt door Isaac, Wessel en Dylan. Zij hebben al veel ervaring met Unreal en wilden hier graag verder in werken.
 
-We hebben overlegt welke Scrum/planning tool we gaan gebruiken. Hierbij hadden we 2 in gedachten: Obsidian en GitHub Issues. Dit was om alle taken en informatie over de taken op te schrijven. We hebben meteen to dos gemaakt voor alle dingen die wij denken wat nodig zijn voor de game. ook hebben we een discord gemaakt waar we veel dingen gaan opschrijven zoals standup, belangerijke links, belangerijke information over examen en work progress.
+Daarnaast hebben we overlegd welke Scrum-/planningtool we gaan gebruiken. We hadden twee opties in gedachten: Obsidian en GitHub Issues. Deze tools willen we gebruiken om alle taken en informatie overzichtelijk bij te houden. We hebben alvast to-do’s gemaakt voor alle onderdelen waarvan wij denken dat ze nodig zijn voor de game.
+
+Ook hebben we een Discord-server aangemaakt. Hierin gaan we belangrijke zaken bijhouden, zoals stand-ups, belangrijke links, belangrijke informatie over het examen en onze work progress.

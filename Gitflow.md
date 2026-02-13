@@ -1,6 +1,6 @@
+## 1. Categories
 <html>
 <body>
-<h2 data-start="1108" data-end="1124">1. Categories</h2>
 The branch you create should always match the trello todo. There are a few predefined categories a branch could fall under. These are:</p>
 <ul data-start="837" data-end="888">
 <li data-start="837" data-end="851">

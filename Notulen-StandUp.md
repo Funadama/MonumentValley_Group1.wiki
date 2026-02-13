@@ -58,7 +58,8 @@ Gisteren:
 Vandaag: 
 * Verder gaan met concepten maken voor UI designs: Level intro
 * Research doen op Monument Valley UI
-## 13/02/2025
+
+## 13/02/2026
 ### Jilenko
 Gisteren: 
 * ziek

@@ -1,6 +1,6 @@
 Hier laat iedereen per dag wat zien wat die dag gamaakt is met screenshot.
 
-## 13/02/2025
+## 13/02/2026
 ### Isaac
 Ik heb gewerkt aan het klaarzetten van de Git-wiki voor de requirements van de opdracht, de Gitflow, de Code Conventions en de pipeline.
 

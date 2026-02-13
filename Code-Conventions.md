@@ -70,3 +70,8 @@ The lines between nodes should be clear for other developers and should immediat
 ## 5. Event Dispatchers
 * Event Dispatchers should always start with 'On'.
 * They should have names that clearly indicate their purpose.
+
+## 6. Extra's
+* Macros | Try not to use them.
+* Sequence nodes | Try not to use them, and only in macros if necessary.
+* Collapsed nodes | Never use them.

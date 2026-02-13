@@ -39,7 +39,7 @@ L_PlayerStats
   - Grey = Default / Standard Comments
   - Black = Comment inside comment
 
-### Examples:
+### Example:
 ![Good example](https://github.com/user-attachments/assets/31f308b8-8de3-4dc1-8d5c-c25bf4efd7b8)
 
 

@@ -1,6 +1,6 @@
 <html>
 <body>
-<p data-start="653" data-end="836"><strong data-start="653" data-end="667">Categories</strong><br data-start="667" data-end="670">
+<h2 data-start="1108" data-end="1124">1. Categories</h2>
 The branch you create should always match the trello todo. There are a few predefined categories a branch could fall under. These are:</p>
 <ul data-start="837" data-end="888">
 <li data-start="837" data-end="851">
@@ -96,21 +96,9 @@ The branch you create should always match the trello todo. There are a few prede
 <li data-start="2085" data-end="2148">
 <p data-start="2087" data-end="2148">Each commit must include a <strong data-start="2114" data-end="2145">description of what you did</strong>.</p>
 </li>
-<li data-start="2149" data-end="2180">
-<p data-start="2151" data-end="2180">Use conventional structure:</p>
 </li>
 </ul>
-<pre class="overflow-visible! px-0!" data-start="2182" data-end="2249"><div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary"><div class="sticky top-[calc(var(--sticky-padding-top)+9*var(--spacing))]"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span><span class="language-xml"><span class="hljs-tag">
 
-explanation of code.
-</span></span></code></div></div></pre>
-<ul data-start="2251" data-end="2332">
-<li data-start="2251" data-end="2332">
-<p data-start="2253" data-end="2332">Include the <strong data-start="2265" data-end="2301">user story number and issue name</strong> in the commit if applicable.</p>
-</li>
-</ul>
-<p data-start="2334" data-end="2348"><strong data-start="2334" data-end="2346">Example:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="2350" data-end="2423"><div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary"><div class="sticky top-[calc(var(--sticky-padding-top)+9*var(--spacing))]"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span><span class="hljs-section">feature/15_player-movement: Implement player movement grid system</span></span><span>
 </span></span></code></div></div></pre>
 <hr data-start="2425" data-end="2428">
 <h2 data-start="2430" data-end="2454">6. Trello Integration</h2>
@@ -156,6 +144,6 @@ explanation of code.
 <p data-start="2882" data-end="2915">Tag the release version in Git.</p>
 </li>
 <li data-start="2916" data-end="2972">
-<p data-start="2919" data-end="2972">Merge back into <code data-start="2935" data-end="2944">develop</code> if hotfixes were applied.</p></li></ol><!--EndFragment-->
+<p data-start="2919" data-end="2972">Write down bugs<code data-start="2935" data-end="2944">develop</code> if hotfixes were applied.</p></li></ol><!--EndFragment-->
 </body>
 </html>

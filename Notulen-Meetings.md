@@ -79,6 +79,6 @@ Als Scrum Master had ik de artists herinnerd om story points voor elke todo in t
 **Members**
 > Isaac, Wessel, en Dylan
 
-Besproken over de stijl en het kleurenpalet van de sheets. We hebben besloten: naam links onder, titel boven, achtergrond wit, hoofdkleur grijs, met afgeronde hoeken.
+Besproken over de stijl en het kleurenpalet van de sheets. We hebben besloten: naam links onder, titel boven, achtergrond wit, text wit, hoofdkleur grijs, met afgeronde hoeken.
 
 ***

@@ -6,6 +6,9 @@ Voor de eesrte sprint willen wij maken.
 * Player movement
 ## Sprint 2
 Dit word ingevulled tijdens de tweede sprint planning
-# Meetings
+
 # Sprint review
+Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd. 
+
 # Sprint retro
+Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We bespreken wat goed ging, wat beter kan en welke verbeteringen we willen doorvoeren. De focus ligt op processen en systemen buiten de game zelf, zodat we als team efficiënter en effectiever kunnen samenwerken in de volgende sprint.

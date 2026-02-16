@@ -57,3 +57,4 @@ Ik wou nog prop concepten verder gaan maken voor level design, maar had daar nie
 gewerkt aan referense animatie, eerst sketch en later met de diteils. 
 nieuwe ontwerp voor character en nieuwe gameplay idee
 ![Sketch_lopen_animatie](https://github.com/user-attachments/assets/a8bb571c-2d98-455d-be2d-59eb711758dc)
+![Loop_animatie_](https://github.com/user-attachments/assets/3e442f3e-8185-4113-8cdb-897275fb6219)

@@ -59,4 +59,4 @@ nieuwe ontwerp voor character en nieuwe gameplay idee
 ![Sketch_lopen_animatie](https://github.com/user-attachments/assets/a8bb571c-2d98-455d-be2d-59eb711758dc)
 
 ![Loop_animatie_](https://github.com/user-attachments/assets/3e442f3e-8185-4113-8cdb-897275fb6219)
-<img width="2732" height="2048" alt="image" src="https://github.com/user-attachments/assets/ede75e7e-9634-4646-ab01-162fdf14b34a" />
+<img width="1732" height="1048" alt="image" src="https://github.com/user-attachments/assets/ede75e7e-9634-4646-ab01-162fdf14b34a" />

@@ -44,8 +44,8 @@ Ook gestart met de BP_MovableActor
 
 Wat is niet gelukt:
 BP_MovableActor volledig functioneel te maken
-<img width="1118" height="284" alt="image" src="https://github.com/user-attachments/assets/92cdcb1e-6c1f-4bd4-af58-31a6bef52e8b" />
-<img width="1174" height="563" alt="image" src="https://github.com/user-attachments/assets/6532782e-ca9d-472d-ab40-0abd406673fc" />
+<img width="818" height="184" alt="image" src="https://github.com/user-attachments/assets/92cdcb1e-6c1f-4bd4-af58-31a6bef52e8b" />
+<img width="874" height="363" alt="image" src="https://github.com/user-attachments/assets/6532782e-ca9d-472d-ab40-0abd406673fc" />
 
 ### Wies
 Ik heb gewerkt aan een storyboard voor de idle animation voor het karakter. Verder heb ik ook kleine aanpassingen gemaakt voor de kleuren pallet van het karakter. 

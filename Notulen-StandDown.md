@@ -56,4 +56,4 @@ Ik wou nog prop concepten verder gaan maken voor level design, maar had daar nie
 ### Olseia
 gewerkt aan referense animatie, eerst sketch en later met de diteils. 
 nieuwe ontwerp voor character en nieuwe gameplay idee
-https://cdn.discordapp.com/attachments/1471832821080264758/1471879756428480757/Sketch_lopen_animatie.gif?ex=6993d618&is=69928498&hm=5953001636cb3d2645b1d83a6a68aa4d9fd922d83f7752478fcb8ffa544634bf&
+![Alt text](https://cdn.discordapp.com/attachments/1471832821080264758/1471879756428480757/Sketch_lopen_animatie.gif?ex=6993d618&is=69928498&hm=5953001636cb3d2645b1d83a6a68aa4d9fd922d83f7752478fcb8ffa544634bf&)

@@ -3,7 +3,7 @@ Hier staan alle meetings die we hebben gedaan.
 ### Meeting: Opzet van het project
 
 **Members**
-> Isaac, Wessel, Vash, Olesia, Jilenko en dylan
+> Isaac, Wessel, Vash, Olesia, Jilenko en Dylan
 
 We hebben overlegd welke game we gaan kiezen tussen Monument Valley, Stumble Guys en Diner DASH Adventures. Uiteindelijk hebben we gekozen voor Monument Valley, omdat wij dit een leuke en interessante game vinden om te maken voor mobile.
 

@@ -73,3 +73,12 @@ hebben ook een iedee gekregen hoe we goed ons werkproces kunnen laten zien. hier
 Als Scrum Master had ik de artists herinnerd om story points voor elke todo in te plannen en descriptions toe te voegen, en ze in de correcte column te zetten als ze eraan werkten. Ik had namelijk gezien dat niet iedereen dit had gedaan. Ook had ik hen herinnerd aan de pipeline voor de artists en twee voorbeelden gestuurd.
 
 ***
+
+### Meeting: Visual Sheet Design
+
+**Members**
+> Isaac, Wessel, en Dylan
+
+Besproken over de stijl en het kleurenpalet van de sheets. We hebben besloten: naam links onder, titel boven, achtergrond wit, hoofdkleur grijs, met afgeronde hoeken.
+
+***

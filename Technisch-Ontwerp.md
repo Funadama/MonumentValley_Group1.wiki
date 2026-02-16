@@ -23,9 +23,6 @@ Networking / multiplayer setup
 Performance considerations
 (optimizing textures, LODs, etc.)
 
-Release or deployment plan
-(how to package and deliver the game to the client)
-
 👉 It answers:
 
 “How are we going to build it?”

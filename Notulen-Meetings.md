@@ -9,9 +9,11 @@ We hebben overlegd welke game we gaan kiezen tussen Monument Valley, Stumble Guy
 
 We hebben gekozen om Unreal Engine 5.7.2 te gebruiken als game engine. Deze keuze is vooral gemaakt door Isaac, Wessel en Dylan. Zij hebben al veel ervaring met Unreal en wilden hier graag verder in werken.
 
-Daarnaast hebben we overlegd welke Scrum-/planningtool we gaan gebruiken. We hadden twee opties in gedachten: Obsidian en GitHub Issues. Deze tools willen we gebruiken om alle taken en informatie overzichtelijk bij te houden. We hebben alvast to-do’s gemaakt voor alle onderdelen waarvan wij denken dat ze nodig zijn voor de game.
+Daarnaast hebben we overlegd welke Scrum-/planningtool we gaan gebruiken. We hadden twee opties in gedachten: Obsidian en GitHub Issues. Deze tools willen we gebruiken om alle taken en informatie overzichtelijk bij te houden. We hebben alvast to-do’s gemaakt voor alle onderdelen waarvan wij denken dat ze nodig zijn voor de game, we hadden ook besloten dat Isaac de scrum master gaat zijn.
 
 Ook hebben we een Discord-server aangemaakt. Hierin gaan we belangrijke zaken bijhouden, zoals stand-ups, belangrijke links, belangrijke informatie over het examen en onze work progress.
+
+
 
 
 ***

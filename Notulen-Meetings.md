@@ -13,6 +13,10 @@ Daarnaast hebben we overlegd welke Scrum-/planningtool we gaan gebruiken. We had
 
 Ook hebben we een Discord-server aangemaakt. Hierin gaan we belangrijke zaken bijhouden, zoals stand-ups, belangrijke links, belangrijke informatie over het examen en onze work progress.
 
+
+***
+
+
 ### Meeting: Setup Github Issues
 **Members**
 > Isaac en Dylan

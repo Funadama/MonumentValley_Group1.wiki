@@ -29,8 +29,8 @@ nieuwe to dos gemaakt voor de interaction user story
 Wat is niet gelukt:
 nog niet alle tabs zijn af in de wiki
 en wou meer meetings die we gedaan hebben in de meetings tab zeten 
-<img width="1054" height="427" alt="image" src="https://github.com/user-attachments/assets/914d0a72-991c-45f9-8022-7fd7400fe72c" />
-<img width="283" height="612" alt="image" src="https://github.com/user-attachments/assets/58b8d345-e276-4e84-a935-62f764b82b69" />
+<img width="1054" height="327" alt="image" src="https://github.com/user-attachments/assets/914d0a72-991c-45f9-8022-7fd7400fe72c" />
+<img width="183" height="512" alt="image" src="https://github.com/user-attachments/assets/58b8d345-e276-4e84-a935-62f764b82b69" />
 
 ### Vash
 Gewerkt aan sound effects voor de character (Walk sound on stone and snow) en ook aan object interactions.

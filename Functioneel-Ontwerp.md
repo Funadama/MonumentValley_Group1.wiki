@@ -35,7 +35,6 @@ Het doel van Valley Of Monument is om de speler een puzzel-avontuur te laten bel
 - Levels bestaan uit meerdere puzzel-elementen
 - Er zijn optische illusies
 - Progressie van eenvoudig naar complex
-- Visuele aanwijzingen om speler te begeleiden zonder tekst
 
 ### 4.4 Visuele en Auditieve Feedback
 - Animaties laten zien wanneer een object beweegt of wordt geactiveerd

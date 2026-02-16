@@ -41,6 +41,7 @@ Het personageconcept is gebaseerd op een low-poly 3D-model voor een mobile game.
 ### Meeting: Vragen lijst vragen aan erwin
 **Members**
 > Ewrin, Isaac en Dylan
+
 **List**
 Stand-ups en stand-downs – vertellen wat we gisteren hebben gedaan en wat we vandaag gaan doen. hoe we dit moeten oplsaan?
 GitHub: uren loggen en time estimates bijhouden.

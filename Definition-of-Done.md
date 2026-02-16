@@ -1,11 +1,13 @@
-This document is for checking the when a user story is defined DONE.
+This document is for checking when a user story is defined as DONE.  
 These are the requirements:
 
-* alle to dos zijn implemeted
-* Er is getest voor bugs of andere issues
-* Er is documentatie geschreven dit houd in:
-> * Technisch ontwerp van de feature
-> * hoe je de feature werkt/gebruikt
-> * Schetsen
-> * Thumbnails
-* Er zijn tests gedaan met mensen buiten de groep en nieuwe to dos gemaakt als er neiuwe dingen zijn bij gekomen
+* All to-dos are implemented  
+* The feature has been tested for bugs or other issues  
+* Code follows the project’s conventions and passes code review
+* Documentation has been written, which includes:  
+  > * Technical design of the feature  
+  > * How the feature works/is used  
+  > * Sketches  
+  > * Thumbnails  
+* Tests have been conducted with people outside the group, and new to-dos have been created if new issues or ideas were found.
+

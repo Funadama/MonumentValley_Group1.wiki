@@ -15,8 +15,8 @@ Vooral verder gewerkt aan de character model, en het unwrappen ervan. Verder heb
 
 Wat is niet gelukt:
 Ik wou gaan texturen vandaag, maar ik had er geen tijd voor, dus dat komt maandag. 
-<img width="636" height="631" alt="image" src="https://github.com/user-attachments/assets/b2f1cce4-2647-4a69-a4ef-c46d94214046" />
-<img width="610" height="606" alt="image" src="https://github.com/user-attachments/assets/d55d77a6-ffab-4282-a670-84790848df85" />
+<img width="336" height="331" alt="image" src="https://github.com/user-attachments/assets/b2f1cce4-2647-4a69-a4ef-c46d94214046" />
+<img width="310" height="306" alt="image" src="https://github.com/user-attachments/assets/d55d77a6-ffab-4282-a670-84790848df85" />
 
 ### Dylan
 Gewerkt aan de Git-wiki op zeten verschillende tabs gemaakt ervoor.

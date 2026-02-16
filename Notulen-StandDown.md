@@ -10,6 +10,50 @@ Wat is niet gelukt:
 <img width="360" height="630" alt="image" src="https://github.com/user-attachments/assets/60e3f826-62d6-4bcb-9868-e9cfad3109d4" />
 <img width="360" height="600" alt="image" src="https://github.com/user-attachments/assets/5f34c1bb-3f5a-4617-b321-519891c6140d" />
 
+### Jilenko
+Vooral verder gewerkt aan de character model, en het unwrappen ervan. Verder heb ik nog even met Felis overlegd over een mogelijke backpack met een glow erin, zodat de player character wat meer visueel uitsteekt van de achtergrond.
 
+Wat is niet gelukt:
+Ik wou gaan texturen vandaag, maar ik had er geen tijd voor, dus dat komt maandag. 
+<img width="636" height="631" alt="image" src="https://github.com/user-attachments/assets/b2f1cce4-2647-4a69-a4ef-c46d94214046" />
+<img width="610" height="606" alt="image" src="https://github.com/user-attachments/assets/d55d77a6-ffab-4282-a670-84790848df85" />
 
+### Dylan
+Gewerkt aan de Git-wiki op zeten verschillende tabs gemaakt ervoor.
+meetings tab aan gemaakt waar we elke meeting gaan opschrijven wat er verteld is in die meeting
+Daily Stand up/Down waar we per dag de stand up/down invullen.
+Neuiwe wiki tabs gechecked die Isaac gemaakt hebt of ze goed zijn
+Overlegt over nieuwe mechanic.
+nieuwe to dos gemaakt voor de interaction user story
 
+Wat is niet gelukt:
+nog niet alle tabs zijn af in de wiki
+en wou meer meetings die we gedaan hebben in de meetings tab zeten 
+<img width="1854" height="727" alt="image" src="https://github.com/user-attachments/assets/914d0a72-991c-45f9-8022-7fd7400fe72c" />
+<img width="383" height="712" alt="image" src="https://github.com/user-attachments/assets/58b8d345-e276-4e84-a935-62f764b82b69" />
+
+### Vash
+Gewerkt aan sound effects voor de character (Walk sound on stone and snow) en ook aan object interactions.
+
+Wat is niet gelukt:
+Object interaction sound effects zijn nog niet klaar om te gebruiken
+
+### Wessel
+Gewerkt aan de RotatableActor, Merge Request is gemaakt en ik heb een build gemaakt/opgeslagen met de nieuwe features.
+Ook gestart met de BP_MovableActor
+
+Wat is niet gelukt:
+BP_MovableActor volledig functioneel te maken
+<img width="1118" height="284" alt="image" src="https://github.com/user-attachments/assets/92cdcb1e-6c1f-4bd4-af58-31a6bef52e8b" />
+<img width="1174" height="563" alt="image" src="https://github.com/user-attachments/assets/6532782e-ca9d-472d-ab40-0abd406673fc" />
+
+### Wies
+Ik heb gewerkt aan een storyboard voor de idle animation voor het karakter. Verder heb ik ook kleine aanpassingen gemaakt voor de kleuren pallet van het karakter. 
+
+Wat is niet gelukt
+Ik wou nog prop concepten verder gaan maken voor level design, maar had daar niet genoeg tijd voor. Dus ik ga verder op maandag. 
+
+### Olseia
+gewerkt aan referense animatie, eerst sketch en later met de diteils. 
+nieuwe ontwerp voor character en nieuwe gameplay idee
+https://cdn.discordapp.com/attachments/1471832821080264758/1471879756428480757/Sketch_lopen_animatie.gif?ex=6993d618&is=69928498&hm=5953001636cb3d2645b1d83a6a68aa4d9fd922d83f7752478fcb8ffa544634bf&

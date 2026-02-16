@@ -5,3 +5,5 @@ De button heeft een component die een array bijhoudt van actors die moeten reage
 
 Omdat de logica in een component zit, kan je die op meerdere triggering objects zetten (zoals meerdere knoppen of hendels). Elke trigger kan zijn eigen array van actors hebben, maar gebruikt dezelfde herbruikbare logica. Daardoor is het systeem modulair, flexibel en makkelijk uitbreidbaar zonder harde koppelingen of casts.
 
+## Deur/Portal
+De speler kan door de deur lopen en wordt geteleporteerd naar de andere deur die aan de originele deur gekoppeld is. De deur heeft ook de component om andere actors te activeren, waardoor er een event kan worden getriggerd wanneer de speler erdoorheen loopt.

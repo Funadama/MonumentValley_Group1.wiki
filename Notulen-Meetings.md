@@ -35,3 +35,30 @@ Het personageconcept is gebaseerd op een low-poly 3D-model voor een mobile game.
 
 
 ***
+
+## 12/02/2026
+
+### Meeting: Vragen lijst vragen aan erwin
+**Members**
+> Ewrin, Isaac en Dylan
+**List**
+Stand-ups en stand-downs – vertellen wat we gisteren hebben gedaan en wat we vandaag gaan doen. hoe we dit moeten oplsaan?
+GitHub: uren loggen en time estimates bijhouden.
+Discord in plaats van Teams.
+Wat houden de werkprocessen in?
+Optimalisatie van user stories.
+
+hier uit hebben we veel meer informatie gekregen van Erwin en op welke manier handig is om ons werk te formuleren.
+
+Erwin heeft verteld hoe we de stand up/down opslaan. hierbij hebben wij gekozen om in GitHub in de wiki per dag iedereenze standup te zetten.
+
+Ook hebben we overgehat om de uren te loggen waneer je er aan gewerkt hebt. Erwin zij dat het niet nodig was om examen goed af te ronden.
+
+Ook vertelde we hoe onze discord nu opgezet is om informatie op te slaan. Erwin zei dat het verstandig was om veel in github gaan zetten.
+
+We hebben gevraagt wat Optimalisatie van user stories betekend wat in de PvB staat. hiebij vertelde hij ons dat we de user story/mechenic aan mensen buiten het team moet laten zien en uit deze test nieuwe to dos maken.
+
+hebben ook een iedee gekregen hoe we goed ons werkproces kunnen laten zien. hier hebben we gekozen om dat in de github wiki te zeten.
+
+
+***

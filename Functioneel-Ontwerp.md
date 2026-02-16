@@ -33,7 +33,7 @@ Het doel van Valley Of Monument is om de speler een puzzel-avontuur te laten bel
 
 ### 4.3 Level Design
 - Levels bestaan uit meerdere puzzel-elementen
-- Optische illusies en architecturale manipulatie zijn kernmechanieken
+- Er zijn optische illusies
 - Progressie van eenvoudig naar complex
 - Visuele aanwijzingen om speler te begeleiden zonder tekst
 

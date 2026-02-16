@@ -11,3 +11,5 @@ Wat is niet gelukt:
 <img width="360" height="600" alt="image" src="https://github.com/user-attachments/assets/5f34c1bb-3f5a-4617-b321-519891c6140d" />
 
 
+
+

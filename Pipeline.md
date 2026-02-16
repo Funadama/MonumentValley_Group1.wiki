@@ -1,17 +1,42 @@
-# NOT done
+# Unreal Scripts Pipeline
 
-Omschrijf in de pipeline voor alle typen assets welke route deze afleggen voor dat deze in de game zitten. Wie is waar verantwoordelijk voor?
+## 1. Setup & Preparation
+- **Pull the latest develop branch**
+  
+  The developer checks Trello to see which task needs to be done.  
+  Then they open SourceTree and check out the `develop` branch.  
+  The developer ensures there are no uncommitted changes, if there are, they discard them.  
+  After that, they pull the latest changes so they can start working on a new branch.
+  
+- **Create a new branch**
+  
+  The developer follows the [Naming Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Gitflow) for the branch name,  
+  using the corresponding user story number or name.
+  
+## 2. Development Phase
 
-Bij Character animaties:
+### Code (C++ / Blueprints)
 
-Pietje maakt de models in Maya, en plaatst deze in de art branch Henkie doet het riggen in Maya Frits maakt textures en levert deze aan in de unity map. Per character is er een aarte map waarin alle onderdelen van dit character zitten..
+The developer then follows the [Code Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Code-Conventions) 
+to implement the required changes in C++ or Blueprints.
 
-etc...
+## 3. Testing
 
-Voeg eventueel ook screenshots toe
+The developer tests their changes locally in **Play-In-Editor (PIE)** 
+and verifies that everything works as expected.
 
-Denk ook aan implementatie van de animaties , bijhorende effecten en scripts
+## 4. Commit & Push
 
-Is er nog een lead artist die controleert of het juist in de game zit??
+The developer commits their work using the correct commit [message format](https://github.com/Funadama/MonumentValley_Group1/wiki/Gitflow#5-commits),
+ensuring only relevant files are included.
 
-etc...
+## 5. Merge Request (MR)
+
+The developer then creates a Merge Request with the [required information](https://github.com/Funadama/MonumentValley_Group1/wiki/Gitflow#4-merge-requests--code-review),
+including a description of what was added or changed.
+
+###  Conflicts
+
+The developer who created the **Merge Request** is responsible for resolving any conflicts.
+After resolving them, they must always test the project in Unreal to confirm everything works correctly.
+

@@ -40,7 +40,7 @@ including a description of what was added or changed.
 The developer who created the **Merge Request** is responsible for resolving any conflicts.
 After resolving them, they must always test the project in Unreal to confirm everything works correctly.
 
-# Art Pipeline Documentation
+# Art Pipeline
 
 In this document we describe the route that all art assets take before they are implemented into the game, including responsibilities and final approval.
 Our team works with Blender (3D modeling, rigging, animation), Substance Painter (texturing) and Unreal Engine (implementation and testing).

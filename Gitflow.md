@@ -79,7 +79,7 @@ How to Test:
 
 ---
 
-## 7. Weekly Release Process
+## 7. Bi-Weekly Release Process
 
 1. At the end of the sprint, create a **release branch** from `develop`:
 ```

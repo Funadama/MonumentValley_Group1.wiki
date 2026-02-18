@@ -81,3 +81,49 @@ The UI process starts with designing the main menu, logo, typography and interac
 UI elements are exported and imported into Unreal Engine. Widgets are created and connected via Blueprints together with the programmers.
 
 The UI is tested in Editor and in a build, checked for readability and functionality before approval.
+
+# Roles & Responsibilities
+## Olesia – Lead Artist / Concept Artist
+
+* Defines overall visual direction
+* Creates character concept art
+* Creates environment concept art
+* Writes short backstory
+* Creates animation reference sketches
+* Conducts visual research
+* Performs final visual approval before merge
+
+## Wies – UI & Color Designer
+
+* Designs main menu
+* Creates logo and typography
+* Designs interactive buttons
+* Creates character color variations
+* Refines small visual details
+
+## Jilenko – 3D Artist / VFX Artist
+
+* Creates moodboard and color palette
+* Models characters and environment assets in Blender
+* Performs UV unwrapping
+* Creates textures in Substance Painter
+* Implements snow particle system in Unreal
+
+## Vash – Technical Artist / Animator / Audio
+
+* Creates gameplay layout
+* Performs rigging in Blender
+* Creates character animations
+* Imports assets into Unreal
+* Sets up materials and Animation Blueprints
+* Implements sound effects and music
+
+## Lead Artist Control
+Before any asset is merged into the develop branch, the Lead Artist verifies:
+
+* Visual consistency with the style guide
+* Correct scale and proportions
+* Proper material setup
+* Animation quality
+* Correct implementation in Unreal Engine
+* Only after approval is the asset considered production-ready.

@@ -121,6 +121,7 @@ The UI is tested in Editor and in a build, checked for readability and functiona
 ## Isaac - Developer / Scrum master
 * Plans Sprint retrospective
 * Starts Daily scrum
+* Informs the team about the scrum princeples
 ## Wessel - Developer
 ## Dylan - Developer
 

@@ -1,21 +1,22 @@
 ## 1. Unreal assets presets
 
-* What File 							|	Prefix
-* Blueprint								|	BP_
-* Widget Blueprint                    	|	WBP_
-* Blueprint Interface                 	|	BPI_
-* Enumeration                         	|	E_
-* Structure                           	|	S_
-* Function Library                    	|	FL_
-* Macro Library                       	|	ML_
-* Components (Blueprint/Actor)        	|	Comp_
-* CurveFloat/LinearColor/Table/Vector 	|	Curve_
-* DataTable                           	|	DT_
-* PhysicalMaterial                    	|	PM_
-* ParticleSystem                      	|	PS_
-* PhysicsAsset                        	|	Phys_
-* Materials 							|	M_
-* Material Instances 					|	MI_
+|WhatFile|Prefix|
+|-|-|
+|Blueprint|BP_|
+|Widget Blueprint|WBP_|
+|Blueprint Interface|BPI_|
+|Enumeration|E_|
+|Structure|S_|
+|Function Library|FL_|
+|Macro Library|ML_|
+|Components(Blueprint/Actor)|Comp_|
+|Curve Float/Linear Color/Table/Vector|Curve_|
+|Data Table|DT_|
+|Physical Material|PM_|
+|Particle System|PS_|
+|Physics Asset|Phys_|
+|Materials|M_|
+|Material Instances|MI_
 
 ## 2. Variable Naming Conventions
 

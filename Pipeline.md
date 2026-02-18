@@ -54,11 +54,15 @@ Each asset type (Character, Environment, UI, VFX) has its own folder inside the 
 
 ## Character Asset Pipeline
 
-For character assets, the process starts with concept development. The character concept and visual direction are created first and approved by the Lead Artist.
-After approval, the 3D model is created in Blender. The model is checked for clean topology and correct scale. The character is then UV unwrapped and textured in Substance Painter. Texture maps (BaseColor, Normal, Roughness, Metallic if needed) are exported and saved in the correct character folder.
-Next, the character is rigged in Blender and animations are created. These animations are exported as .FBX files.
-After this, the character model, textures and animations are imported into Unreal Engine. Materials are set up, an Animation Blueprint is created and connected to the Character Blueprint. Sound effects and particle effects are implemented where needed.
-The asset is tested in Play-In-Editor (PIE). The Lead Artist performs a final quality check before the asset is merged.
+1. For character assets, the process starts with concept development. The character concept and visual direction are created first and approved by the Lead Artist.
+
+2. After approval, the 3D model is created in Blender. The model is checked for clean topology and correct scale. The character is then UV unwrapped and textured in Substance Painter. Texture maps (BaseColor, Normal, Roughness, Metallic if needed) are exported and saved in the correct character folder.
+
+3. Next, the character is rigged in Blender and animations are created. These animations are exported as .FBX files.
+
+4. After this, the character model, textures and animations are imported into Unreal Engine. Materials are set up, an Animation Blueprint is created and connected to the Character Blueprint. Sound effects and particle effects are implemented where needed.
+
+5. The asset is tested in Editor and in a build. The Lead Artist performs a final quality check before the asset is merged.
 
 ## Environment Asset Pipeline
 
@@ -68,7 +72,7 @@ Environment models are created in Blender, UV unwrapped and textured in Substanc
 
 The models are then imported into Unreal Engine. Materials are assigned, assets are placed in the level and lighting is adjusted. The snow particle system is implemented in Unreal to match the winter setting.
 
-The level is tested in PIE. After visual and technical verification by the Lead Artist, the assets are approved.
+The level is tested in Editor and in a build. After visual and technical verification by the Lead Artist, the assets are approved.
 
 ## UI Pipeline
 
@@ -76,4 +80,4 @@ The UI process starts with designing the main menu, logo, typography and interac
 
 UI elements are exported and imported into Unreal Engine. Widgets are created and connected via Blueprints together with the programmers.
 
-The UI is tested in PIE and checked for readability and functionality before approval.
+The UI is tested in Editor and in a build, checked for readability and functionality before approval.

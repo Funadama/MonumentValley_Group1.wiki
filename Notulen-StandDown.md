@@ -70,7 +70,7 @@ nieuwe ontwerp voor character en nieuwe gameplay idee
 
 Niet gelukt:
 * Had nog geen tijd voor PowerPoint 
-<img width="1736" height="1526" alt="image" src="https://github.com/user-attachments/assets/e0dcd57c-2a37-47e3-b5de-7ebb8cadfa37" />
+<img width="600" height="526" alt="image" src="https://github.com/user-attachments/assets/e0dcd57c-2a37-47e3-b5de-7ebb8cadfa37" />
 
 ### Wies
 Vandaag heb ik het prop design voor het clickable toggling object gemaakt. Daarna ben ik verder gegaan met het volgende prop design voor nog een clickable knop.
@@ -79,8 +79,8 @@ Wat is niet gelukt
 Ik wilde vandaag verder werken aan het storyboard voor de idle animation. Helaas heb ik deze taak door problemen met Procreate en andere technische problemen moeten doorgeven aan Felis.
 
 Ik wilde ook het prop design afronden, maar daar had ik niet genoeg tijd voor. Dinsdag/Woensdag ga ik hier verder aan werken. 
-<img width="1620" height="2160" alt="image" src="https://github.com/user-attachments/assets/696cbdeb-1bf7-4586-a50f-56b51c0292cc" />
-<img width="1620" height="2160" alt="image" src="https://github.com/user-attachments/assets/eb82f073-01e9-4d80-a326-637e56f18cd3" />
+<img width="420" height="660" alt="image" src="https://github.com/user-attachments/assets/696cbdeb-1bf7-4586-a50f-56b51c0292cc" />
+<img width="420" height="660" alt="image" src="https://github.com/user-attachments/assets/eb82f073-01e9-4d80-a326-637e56f18cd3" />
 
 ### Jilenko
 Ik heb gewerkt aan de texture en uv unwrapping van de player character, wat dingen gefixed aan de model.

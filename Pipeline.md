@@ -118,7 +118,14 @@ The UI is tested in Editor and in a build, checked for readability and functiona
 * Sets up materials and Animation Blueprints
 * Implements sound effects and music
 
-## Lead Artist Control
+## Isaac - Developer / Scrum master
+* Plans Sprint retrospective
+* Starts Daily scrum
+## Wessel - Developer
+## Dylan - Developer
+
+
+# Lead Artist Control
 Before any asset is merged into the develop branch, the Lead Artist verifies:
 
 * Visual consistency with the style guide

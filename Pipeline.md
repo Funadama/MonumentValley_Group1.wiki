@@ -83,8 +83,8 @@ UI elements are exported and imported into Unreal Engine. Widgets are created an
 The UI is tested in Editor and in a build, checked for readability and functionality before approval.
 
 # Roles & Responsibilities
-## Olesia – Lead Artist / Concept Artist
 
+## Olesia – Lead Artist / Concept Artist
 * Defines overall visual direction
 * Creates character concept art
 * Creates environment concept art
@@ -94,7 +94,6 @@ The UI is tested in Editor and in a build, checked for readability and functiona
 * Performs final visual approval before merge
 
 ## Wies – UI & Color Designer
-
 * Designs main menu
 * Creates logo and typography
 * Designs interactive buttons
@@ -102,7 +101,6 @@ The UI is tested in Editor and in a build, checked for readability and functiona
 * Refines small visual details
 
 ## Jilenko – 3D Artist / VFX Artist
-
 * Creates moodboard and color palette
 * Models characters and environment assets in Blender
 * Performs UV unwrapping
@@ -110,7 +108,6 @@ The UI is tested in Editor and in a build, checked for readability and functiona
 * Implements snow particle system in Unreal
 
 ## Vash – Technical Artist / Animator / Audio
-
 * Creates gameplay layout
 * Performs rigging in Blender
 * Creates character animations
@@ -122,8 +119,16 @@ The UI is tested in Editor and in a build, checked for readability and functiona
 * Plans Sprint retrospective
 * Starts Daily scrum
 * Informs the team about the scrum princeples
+* Develops features into the game
+* Actively gives merge request feedback 
+
 ## Wessel - Developer
+* Develops features into the game
+* Actively gives merge request feedback 
+
 ## Dylan - Developer
+* Develops features into the game
+* Actively gives merge request feedback 
 
 
 # Lead Artist Control

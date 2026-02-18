@@ -60,3 +60,57 @@ nieuwe ontwerp voor character en nieuwe gameplay idee
 
 ![Loop_animatie_](https://github.com/user-attachments/assets/3e442f3e-8185-4113-8cdb-897275fb6219)
 <img width="732" height="548" alt="image" src="https://github.com/user-attachments/assets/ede75e7e-9634-4646-ab01-162fdf14b34a" />
+
+## 16/02/2026
+### Olesia
+* Tweede toren (visual) afgemaakt✅
+* Consept van level (met nieuwe gameplay bij als voorbeeld) afgemaakt✅
+* Eerste textures voor path geprobeerd
+* Verhaal consept van de wereld en character en sfeer klaar✅
+
+Niet gelukt:
+* Had nog geen tijd voor PowerPoint 
+<img width="1736" height="1526" alt="image" src="https://github.com/user-attachments/assets/e0dcd57c-2a37-47e3-b5de-7ebb8cadfa37" />
+
+### Wies
+Vandaag heb ik het prop design voor het clickable toggling object gemaakt. Daarna ben ik verder gegaan met het volgende prop design voor nog een clickable knop.
+
+Wat is niet gelukt
+Ik wilde vandaag verder werken aan het storyboard voor de idle animation. Helaas heb ik deze taak door problemen met Procreate en andere technische problemen moeten doorgeven aan Felis.
+
+Ik wilde ook het prop design afronden, maar daar had ik niet genoeg tijd voor. Dinsdag/Woensdag ga ik hier verder aan werken. 
+<img width="1620" height="2160" alt="image" src="https://github.com/user-attachments/assets/696cbdeb-1bf7-4586-a50f-56b51c0292cc" />
+<img width="1620" height="2160" alt="image" src="https://github.com/user-attachments/assets/eb82f073-01e9-4d80-a326-637e56f18cd3" />
+
+### Jilenko
+Ik heb gewerkt aan de texture en uv unwrapping van de player character, wat dingen gefixed aan de model.
+Zal binnenkort wel af zijn, moet nog even de lijntjes doen.
+
+Wat is niet gelukt
+Eigenlijk was alles wel gelukt en op schema vandaag, ik maak de texture verder af voor de komende dagen.
+<img width="633" height="675" alt="image" src="https://github.com/user-attachments/assets/52ba5c94-17ce-4151-bf2a-ecf1f595e0e8" />
+
+### Wessel
+BP_MoveableActor functioneel gemaakt, pull request aangemaakt en feedback verwerkt
+Visual Sheet gemaakt van BP_RotatableActor
+FL_VectorMath aangemaakt om een paar functies te vervangen die gebruikt worden door beide Moveable- en RotatableActor blueprints
+
+Wat is niet gelukt
+Visual sheet maken voor BP_MoveableActor
+
+### Dylan
+Verder aan documatie
+Merge request feedback gegeven
+
+### Vash
+Character gerigged en "fake" physics voor de  Ushanka en scarf gemaakt
+
+niet gelukt
+
+sfx voor object interaction (niet gelukt door focus op het rigging gedeelte
+
+### Isaac
+Documentatie geschreven
+Verder aan de A*
+
+## 19/02/2026

@@ -18,4 +18,4 @@ Story points are shown at the bottom of a card; one point represents approximate
 
 ## Trello Backups
 ### 18/02/2026
-<img alt="Trello" src="https://github.com/user-attachments/assets/0bbc3f77-d878-4729-bc53-def5c83e8ce1" />
+<img width="622" height="385" alt="Trello" src="https://github.com/user-attachments/assets/0bbc3f77-d878-4729-bc53-def5c83e8ce1" />

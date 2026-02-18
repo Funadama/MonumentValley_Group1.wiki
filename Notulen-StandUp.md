@@ -191,3 +191,56 @@ Vorige keer:
 Vandaag:
 * Meer documentatie schrijven in de wiki(Pipeline, Technisch-Ontwerp, Functioneel-Ontwerp, en de home) en hopelijk afmaken voordat de review van Erwin woensdag komt.
 * Ook hopelijk verder aan de player movement werken.
+
+## 19/02/2026
+### Jilenko
+Vorige keer:
+* Klein beetje gewerkt aan de textures voor de character, vooral de zwarte lijntjes rondom de verschillende parts
+
+Vandaag:
+* Verder werken aan de lijntjes waar ik gister mee was gestart, en dan de rest van de texture afmaken, die vandaag wel af zou zijn
+* Mocht ik eerder klaar zijn, zal ik even kijken wat ik dan kan doen via Trello
+
+### Isaac
+Vorige keer:
+* Documentatie geschreven en verder gewerkt aan de player movement.
+
+Vandaag:
+* Player movement.
+* Meeting met Dylan en Erwin over de documentatie.
+ 
+### Vash
+Vorige keer:
+* Rig weight paints af gemaakt
+
+Vandaag:
+* Beginen met walkcycle keyframen en als tijd over is, geluid maken voor de interactable objects
+
+### Wessel
+Vorige keer:
+* Kleine fix gedaan in de calculatie van de MovableActor
+
+vandaag:
+* Hopelijk een pull request voor de MovableActor mergen
+* Visual sheet maken voor de MovableActor 
+
+### Dylan
+Vorige keer:
+* Verder aan documentation van de wiki.
+* merge request feedback gegeven.
+* begonnen aan readme voor project
+ 
+Vandaag:
+* Slidable object mergen
+* readme finishen
+* merge feedback geven over grid system
+* meer documentatie maken.
+* technish ontwerk over rune finding 
+
+### Olesia
+Vorige keer:
+* Pipeline geschreven
+
+Vandaag: 
+* Presentatie van fusualizatie
+* Texturing voor path geprobeerd

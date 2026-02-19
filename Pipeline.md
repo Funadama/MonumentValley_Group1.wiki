@@ -15,7 +15,7 @@
   
 **2. Development Phase**
 
-### Code (C++ / Blueprints)
+### Code (C++ / Blueprints) [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 The developer then follows the [Code Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Code-Conventions) 
 to implement the required changes in C++ or Blueprints.
@@ -35,12 +35,12 @@ ensuring only relevant files are included.
 The developer then creates a Merge Request with the [required information](https://github.com/Funadama/MonumentValley_Group1/wiki/Gitflow#4-merge-requests--code-review),
 including a description of what was added or changed.
 
-###  Conflicts
+###  Conflicts [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 The developer who created the **Merge Request** is responsible for resolving any conflicts.
 After resolving them, they must always test the project in Unreal to confirm everything works correctly.
 
-# Art Pipeline
+# Art Pipeline [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 All assets follow a structured production route before being implemented into the game:
 
@@ -48,7 +48,7 @@ All assets follow a structured production route before being implemented into th
 
 Depending on the asset type, the production phase may include modeling, UV unwrapping, texturing, rigging and animation.
 
-## Character Asset Pipeline
+## Character Asset Pipeline [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 **Character Route**
 
@@ -64,7 +64,7 @@ Next, the character model, skeleton and animations are imported into Unreal Engi
 
 The asset is tested in the Unreal Editor and in a build. The Lead Artist performs a final quality check before approval. After approval, the asset can be merged into the develop branch.
 
-## Environment Asset Pipeline
+## Environment Asset Pipeline [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 **Environment Route**
 
@@ -77,7 +77,8 @@ Based on the concept, gameplay layout is created. Environment assets are modeled
 The assets are then imported into Unreal Engine. Materials are assigned, assets are placed in the level and lighting is adjusted. The snow particle system is implemented to support the winter atmosphere.
 
 The level is tested in the Unreal Editor and in a build. After visual and technical verification by the Lead Artist, the assets are approved and merged.
-## UI Pipeline
+
+## UI Pipeline [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 **UI Route**
 
@@ -89,7 +90,7 @@ UI elements are exported and imported into Unreal Engine. Widgets are created an
 
 The UI is tested in the Editor and in a build to ensure readability, usability and correct functionality. After final approval by the Lead Artist, the UI assets are merged into the develop branch.
 
-## VFX Pipeline
+## VFX Pipeline [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 **VFX Route**
 
@@ -105,7 +106,7 @@ The VFX is tested in the Unreal Editor and in a build to ensure correct performa
 
 After approval, the VFX asset is merged into the develop branch.
 
-# Roles & Responsibilities
+# Roles & Responsibilities [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 **Olesia – Lead Artist / Concept Artist**
 * Defines overall visual direction

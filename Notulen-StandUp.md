@@ -2,7 +2,8 @@
 Hier staat per dag wat iedereen de dag ervoor heeft gedaan en wat ze die dag gaan doen.
 
 ## 12/02/2026
-### Isaac
+
+**Isaac**
 Vorige keer: 
 * Issues gemaakt, uren daarbij genoteerd
 * Wiki gemaakt met basis codeconventies
@@ -12,7 +13,7 @@ Vandaag:
 * Verder werken aan player movement
 * Vragen stellen aan de docent?
 
-### Dylan
+**Dylan**
 Vorige keer: 
 * Issues aangemaakt en meer overzight gemaakt met isaac.
 * Button gemaakt en merge request van gemaakt
@@ -21,7 +22,7 @@ Vandaag:
 * Merge request Feedback verwerken en geven
 * Beginnen aan de moveable object
 
-### Vash
+**Vash**
 Vorige keer: 
 * Level Design van de eerste tower gemaakt en uitgeblocked in 3D
 * Verzorgt dat de paths op de grid staat
@@ -32,7 +33,7 @@ Vandaag:
 * Mapstructuur duidelijk maken
 * Starten met Environment props maken
 
-### Olesia
+**Olesia**
 Vorige keer: 
 * Level visual design van eerte toren
 * Kort proef sketch van loop animatie van character (2d)
@@ -40,7 +41,7 @@ Vorige keer:
 Vandaag:
 * Design van tweede toren (visual)
 
-### Wessel
+**Wessel**
 Vorige keer: 
 * Mobile Input
 * Location van de input naar world space projecteren
@@ -49,7 +50,7 @@ Vandaag:
 * Pull Requests
 * Rotatable Actor maken
 
-### Wies
+**Wies**
 Vorige keer: 
 * Kleuren pallet concepten voor karakter afgemaakt
 * Begonnen aan concepten voor UI designs: Level intro
@@ -60,7 +61,8 @@ Vandaag:
 * Research doen op Monument Valley UI
 
 ## 13/02/2026
-### Jilenko
+
+**Jilenko**
 Vorige keer: 
 * ziek
 
@@ -69,7 +71,7 @@ Vandaag:
 * De main character texturen (en research doen naar de Arcane style en misschien shader)
 * Misschien de sneeuw en mist particles in de main scene krijgen voor sprint 1 (?)
 
-### Dylan
+**Dylan**
 Vorige keer: 
 * Merge request feedback verwerkt
 * Merge Feedback gegeven
@@ -81,7 +83,7 @@ Vorige keer:
 Vandaag:
 * Verder met scrum uitbrijden en alles voorberijden dat we alles goed kunnen inleveren
 
-### Isaac
+**Isaac**
 Vorige keer: 
 * Aan het grid-systeem gewerkt
 * Gewerkt aan de player movement met A* gemaakt
@@ -93,14 +95,14 @@ Vandaag:
 * Player movement
 * Engels/Nederlands om 13:15
 
-### Wessel
+**Wessel**
 Vorige keer: 
 * Start gemaakt aan de interaction van de rotatable actor
 
 Vandaag:
 * Doorwerken aan de rotatable actor
 
-### Wies
+**Wies**
 Vorige keer: 
 * Research gedaan op Monument Valley UI
 * Research gedaan op Menu & Pause screens in Unreal Engine
@@ -109,7 +111,7 @@ Vorige keer:
 Vandaag:
 * Werken aan de Storyboard voor Idle Animation van het karakter
 
-### Vash
+**Vash**
 Vorige keer: 
 * Grid Environmet meshes gemaakt en een groep van gemaakt in Unreal
 
@@ -118,7 +120,7 @@ Vandaag:
 * Beginnen aan de walkcycle en idle animation in 3d uitblocken
 * Sound effects voor walking en object interactie maken
 
-### Olesia
+**Olesia**
 Vorige keer: 
 * Design van tweede toren (visual)
 * Onderzoek van walkcycle 
@@ -129,7 +131,7 @@ Vandaag:
 
 ## 16/02/2026
 
-### Wessel
+**Wessel**
 Vorige keer: 
 * BP_RotatableActor functioneel gemaakt met dispatcher voor states
 * Gestart met BP_MoveableActor 
@@ -137,7 +139,7 @@ Vorige keer:
 Vandaag:
 * verder met BP_MoveableActor 
 
-### Olesia
+**Olesia**
 Vorige keer: 
 * Walkcycle sketch reference
 * tweede toren (visual)
@@ -149,7 +151,7 @@ Vandaag:
 * Eerste textures voor path
 * Beginnen voorbereiden voor de sprint, PowerPoint met visuele idee en blokuit (artisten)
 
-### Jilenko
+**Jilenko**
 Vorige keer: 
 * Gewerkt aan de player model en het unwrappen ervan, met name de backpack en wat ideeen overlegd over de backpack met Felis
 
@@ -157,7 +159,7 @@ Vandaag:
 * Werken aan de textures van de player model en experimenteren met de material in Substance Painter
 * Daarnaast even kijken wat voor taken er open staan zodat ik daarmee verder kan
 
-### Vash
+**Vash**
 Vorige keer: 
 * Gewerkt aan soundeffects voor player zoals footsteps en object interaction.
 
@@ -165,7 +167,7 @@ vandaag:
 * Werken aan de character rig en animaties
 * Path interaction sfx maken
 
-### Wies
+**Wies**
 Vorige keer:
 * Ik heb gewerkt aan een storyboard voor de idle animation voor het karakter. Verder heb ik ook kleine aanpassingen gemaakt voor de kleuren pallet van het karakter.
 * Begonnen aan de prop concepten maken voor level design
@@ -174,7 +176,7 @@ Vandaag
 * Ik ga verder werken aan de prop concepten maken voor de level design
 * En verder werken en hopelijk de storyboard van de idle animation afmaken
 
-### Dylan
+**Dylan**
 Vorige keer:
 * Verder gegaan aan de github wiki documentatie. Stand down, standup en meetings page gemaakt en templates ervoor.
 * Merge request feedback verwerkt en gegeven.
@@ -184,7 +186,7 @@ Vandaag:
 * Verder met meetings en standup in wiki zeten.
 * Werken aan technish ontwerp en functioneel ontwerp
 
-### Isaac
+**Isaac**
 Vorige keer:
 * De hele dag documentatie schrijven voor de developers.
 
@@ -192,8 +194,9 @@ Vandaag:
 * Meer documentatie schrijven in de wiki(Pipeline, Technisch-Ontwerp, Functioneel-Ontwerp, en de home) en hopelijk afmaken voordat de review van Erwin woensdag komt.
 * Ook hopelijk verder aan de player movement werken.
 
-## 19/02/2026
-### Jilenko
+## 18/02/2026
+
+**Jilenko**
 Vorige keer:
 * Klein beetje gewerkt aan de textures voor de character, vooral de zwarte lijntjes rondom de verschillende parts
 
@@ -201,7 +204,7 @@ Vandaag:
 * Verder werken aan de lijntjes waar ik gister mee was gestart, en dan de rest van de texture afmaken, die vandaag wel af zou zijn
 * Mocht ik eerder klaar zijn, zal ik even kijken wat ik dan kan doen via Trello
 
-### Isaac
+**Isaac**
 Vorige keer:
 * Documentatie geschreven en verder gewerkt aan de player movement.
 
@@ -209,14 +212,14 @@ Vandaag:
 * Player movement.
 * Meeting met Dylan en Erwin over de documentatie.
  
-### Vash
+**Vash**
 Vorige keer:
 * Rig weight paints af gemaakt
 
 Vandaag:
 * Beginen met walkcycle keyframen en als tijd over is, geluid maken voor de interactable objects
 
-### Wessel
+**Wessel**
 Vorige keer:
 * Kleine fix gedaan in de calculatie van de MovableActor
 
@@ -224,7 +227,7 @@ vandaag:
 * Hopelijk een pull request voor de MovableActor mergen
 * Visual sheet maken voor de MovableActor 
 
-### Dylan
+**Dylan**
 Vorige keer:
 * Verder aan documentation van de wiki.
 * merge request feedback gegeven.
@@ -237,7 +240,7 @@ Vandaag:
 * meer documentatie maken.
 * technish ontwerk over rune finding 
 
-### Olesia
+**Olesia**
 Vorige keer:
 * Pipeline geschreven
 

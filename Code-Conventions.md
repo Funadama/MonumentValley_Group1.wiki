@@ -84,6 +84,12 @@ The lines between nodes should be clear for other developers and should immediat
 * If the functions belong together
 * If the function is callable in the editor
 ```
+Example:
+
+<img width="165" height="162" alt="image" src="https://github.com/user-attachments/assets/511c0be8-953d-42ba-9859-847c02d47b7c" />
+<img width="192" height="181" alt="image" src="https://github.com/user-attachments/assets/f347508b-98d9-4fc2-841c-ba7334493482" />
+
+
 
 ## 7. Extra's
 * Macros | Only if it can't be a function.

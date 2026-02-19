@@ -54,7 +54,7 @@ Math that doesn’t get changed
   - Black = Comment inside comment
 
 ### Example:
-![Good example](https://github.com/user-attachments/assets/31f308b8-8de3-4dc1-8d5c-c25bf4efd7b8)
+<img width="750" height="164" alt="image" src="https://github.com/user-attachments/assets/e55ac39d-cffc-4de0-bd81-c71e66839109" />)
 
 
 ## 5. Lines Between Nodes
@@ -62,11 +62,11 @@ The lines between nodes should be clear for other developers and should immediat
 
 **Good example:**
 
-![Good example](https://github.com/user-attachments/assets/d3641dee-63eb-40de-ac42-c673f3f3123e)
+<img width="750" height="214" alt="image" src="https://github.com/user-attachments/assets/29a3a7d6-ad30-4a5d-beb6-06e827a530d5" />)
 
 **Bad example:**
 
-![Bad example](https://github.com/user-attachments/assets/45d54c34-96f1-4b64-9b9e-f6a409000e83)
+<img width="500" height="320" alt="image" src="https://github.com/user-attachments/assets/ba26b9c6-0d77-446f-9a7a-84efa0f29f4f" />)
 
 ## 5. Event Dispatchers
 * Event Dispatchers should always start with 'On'.
@@ -95,3 +95,9 @@ Example:
 * Macros | Only if it can't be a function.
 * Sequence nodes | Try not to use them, only if necessary (Don't use them for code cleanup).
 * Collapsed nodes | Never use them.
+
+Example:
+
+<img width="508" height="198" alt="image" src="https://github.com/user-attachments/assets/f5c704a8-0575-441b-9f72-fb3869a635b4" />
+<img width="385" height="198" alt="image" src="https://github.com/user-attachments/assets/74456ad9-a96d-4d6b-b9db-29ce6c716a94" />
+

@@ -121,7 +121,7 @@ Once a base sample/instrument is chosen, Effects are added and the sound is tune
 
 Once Approved, the SFX is then imported to Unreal 
 
-(Research needed for further steps like getting it to work along with aninations for the SFX) 
+`(Research needed for further steps like getting it to work along with aninations for the SFX) `
 
 # Roles & Responsibilities [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 

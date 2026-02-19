@@ -2,8 +2,11 @@ This document is for checking when a user story is defined as DONE.
 These are the requirements:
 
 * All to-dos are implemented  
-* The feature has been tested for bugs or other issues  
-* Code follows the project’s conventions and passes code review
+  > * Alles in gemaakt zoals de beschrijving zegt in trello
+  > * To do is getest in build
+  > * geen errors en bugs
+  > * Merge request gemaakt met feedback verwerkt
+* Code follows the project’s [conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Code-Conventions) and passes code review
 * Documentation has been written, which includes:  
   > * Technical design of the feature  
   > * How the feature works/is used  

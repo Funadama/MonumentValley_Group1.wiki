@@ -107,7 +107,7 @@ De visuele stijl van Valley of Monument is gebaseerd op minimalistische architec
 
 De vormen in de game zijn strak en symmetrisch. We gebruiken veel geometrische figuren zoals driehoeken, cirkels en rechthoeken. Trappen, bogen en platforms vormen samen architecturale constructies die optische illusies mogelijk maken. Alles heeft een duidelijke structuur en balans.
 
-<img width="475" height="547" alt="image" src="https://github.com/user-attachments/assets/71874ed7-918e-4052-960c-0f40c57d305a" />
+<img width="275" height="347" alt="image" src="https://github.com/user-attachments/assets/71874ed7-918e-4052-960c-0f40c57d305a" />
 
 De kleuren zijn zacht en harmonieus. Denk aan pastelkleuren, warme beige- en zandtinten met subtiele gouden of bronzen accenten. Felle of verzadigde kleuren worden vermeden. Kleur wordt functioneel ingezet, bijvoorbeeld om interactieve objecten licht te benadrukken.
 
@@ -115,4 +115,4 @@ Animaties zijn langzaam en vloeiend. Rotaties en bewegingen moeten duidelijk lee
 
 Ook de UI volgt dezelfde stijlrichtlijnen. Er worden dunne lijnen, geometrische kaders en minimalistische iconen gebruikt. De interface mag de sfeer van de game niet verstoren, maar moet deze juist versterken.
 
-<img width="573" height="471" alt="image" src="https://github.com/user-attachments/assets/f670108c-6ed1-4654-adec-60c225623f1f" />
+<img width="473" height="371" alt="image" src="https://github.com/user-attachments/assets/f670108c-6ed1-4654-adec-60c225623f1f" />

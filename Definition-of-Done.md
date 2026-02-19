@@ -6,7 +6,7 @@ These are the requirements:
   > * To do is getest in build
   > * geen errors en bugs
   > * [Merge request](https://github.com/Funadama/MonumentValley_Group1/wiki/Gitflow#4-merge-requests--code-review) gemaakt met feedback verwerkt
-* Follows the project’s [Code Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Code-Conventions) and Art Conventions
+* Follows the project’s [Code Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Code-Conventions) and [Art Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Art-Conventions)
 * Documentation has been written, which includes:  
   > * [Technical design](https://github.com/Funadama/MonumentValley_Group1/wiki/Technisch-Ontwerp) of the feature  
   > * How the feature works/is used  

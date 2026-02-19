@@ -155,7 +155,7 @@ After approval, the VFX asset is merged into the develop branch.
 * Actively gives merge request feedback 
 
 
-# Lead Artist Control [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
+# Lead Artist [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 Before any asset is merged into the develop branch, the Lead Artist verifies:
 
 * Visual consistency with the style guide

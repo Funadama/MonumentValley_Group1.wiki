@@ -1,7 +1,8 @@
 Hier laat iedereen per dag zien wat er die dag is gemaakt, soms met een screenshot als bewijs of verduidelijking. Ook geven we aan wanneer iets die dag niet is gelukt.
 
 ## 13/02/2026
-### Isaac
+
+**Isaac**
 Ik heb gewerkt aan het klaarzetten van de Git-wiki voor de requirements van de opdracht, de Gitflow, de Code Conventions en de pipeline.
 
 Wat is niet gelukt:
@@ -10,7 +11,7 @@ Wat is niet gelukt:
 <img width="360" height="630" alt="image" src="https://github.com/user-attachments/assets/60e3f826-62d6-4bcb-9868-e9cfad3109d4" />
 <img width="360" height="600" alt="image" src="https://github.com/user-attachments/assets/5f34c1bb-3f5a-4617-b321-519891c6140d" />
 
-### Jilenko
+**Jilenko**
 Vooral verder gewerkt aan de character model, en het unwrappen ervan. Verder heb ik nog even met Felis overlegd over een mogelijke backpack met een glow erin, zodat de player character wat meer visueel uitsteekt van de achtergrond.
 
 Wat is niet gelukt:
@@ -18,7 +19,7 @@ Ik wou gaan texturen vandaag, maar ik had er geen tijd voor, dus dat komt maanda
 <img width="336" height="331" alt="image" src="https://github.com/user-attachments/assets/b2f1cce4-2647-4a69-a4ef-c46d94214046" />
 <img width="310" height="306" alt="image" src="https://github.com/user-attachments/assets/d55d77a6-ffab-4282-a670-84790848df85" />
 
-### Dylan
+**Dylan**
 Gewerkt aan de Git-wiki op zeten verschillende tabs gemaakt ervoor.
 meetings tab aan gemaakt waar we elke meeting gaan opschrijven wat er verteld is in die meeting
 Daily Stand up/Down waar we per dag de stand up/down invullen.
@@ -32,13 +33,13 @@ en wou meer meetings die we gedaan hebben in de meetings tab zeten
 <img width="1054" height="327" alt="image" src="https://github.com/user-attachments/assets/914d0a72-991c-45f9-8022-7fd7400fe72c" />
 <img width="183" height="312" alt="image" src="https://github.com/user-attachments/assets/58b8d345-e276-4e84-a935-62f764b82b69" />
 
-### Vash
+**Vash**
 Gewerkt aan sound effects voor de character (Walk sound on stone and snow) en ook aan object interactions.
 
 Wat is niet gelukt:
 Object interaction sound effects zijn nog niet klaar om te gebruiken
 
-### Wessel
+**Wessel**
 Gewerkt aan de RotatableActor, Merge Request is gemaakt en ik heb een build gemaakt/opgeslagen met de nieuwe features.
 Ook gestart met de BP_MovableActor
 
@@ -47,13 +48,13 @@ BP_MovableActor volledig functioneel te maken
 <img width="818" height="184" alt="image" src="https://github.com/user-attachments/assets/92cdcb1e-6c1f-4bd4-af58-31a6bef52e8b" />
 <img width="874" height="363" alt="image" src="https://github.com/user-attachments/assets/6532782e-ca9d-472d-ab40-0abd406673fc" />
 
-### Wies
+**Wies**
 Ik heb gewerkt aan een storyboard voor de idle animation voor het karakter. Verder heb ik ook kleine aanpassingen gemaakt voor de kleuren pallet van het karakter. 
 
 Wat is niet gelukt
 Ik wou nog prop concepten verder gaan maken voor level design, maar had daar niet genoeg tijd voor. Dus ik ga verder op maandag. 
 
-### Olseia
+**Olseia**
 gewerkt aan referense animatie, eerst sketch en later met de diteils. 
 nieuwe ontwerp voor character en nieuwe gameplay idee
 ![Sketch_lopen_animatie](https://github.com/user-attachments/assets/a8bb571c-2d98-455d-be2d-59eb711758dc)
@@ -62,7 +63,8 @@ nieuwe ontwerp voor character en nieuwe gameplay idee
 <img width="732" height="548" alt="image" src="https://github.com/user-attachments/assets/ede75e7e-9634-4646-ab01-162fdf14b34a" />
 
 ## 16/02/2026
-### Olesia
+
+**Olesia**
 * Tweede toren (visual) afgemaakt✅
 * Consept van level (met nieuwe gameplay bij als voorbeeld) afgemaakt✅
 * Eerste textures voor path geprobeerd
@@ -72,7 +74,7 @@ Niet gelukt:
 * Had nog geen tijd voor PowerPoint 
 <img width="600" height="526" alt="image" src="https://github.com/user-attachments/assets/e0dcd57c-2a37-47e3-b5de-7ebb8cadfa37" />
 
-### Wies
+**Wies**
 Vandaag heb ik het prop design voor het clickable toggling object gemaakt. Daarna ben ik verder gegaan met het volgende prop design voor nog een clickable knop.
 
 Wat is niet gelukt
@@ -82,7 +84,7 @@ Ik wilde ook het prop design afronden, maar daar had ik niet genoeg tijd voor. D
 <img width="420" height="660" alt="image" src="https://github.com/user-attachments/assets/696cbdeb-1bf7-4586-a50f-56b51c0292cc" />
 <img width="420" height="660" alt="image" src="https://github.com/user-attachments/assets/eb82f073-01e9-4d80-a326-637e56f18cd3" />
 
-### Jilenko
+**Jilenko**
 Ik heb gewerkt aan de texture en uv unwrapping van de player character, wat dingen gefixed aan de model.
 Zal binnenkort wel af zijn, moet nog even de lijntjes doen.
 
@@ -90,7 +92,7 @@ Wat is niet gelukt
 Eigenlijk was alles wel gelukt en op schema vandaag, ik maak de texture verder af voor de komende dagen.
 <img width="633" height="675" alt="image" src="https://github.com/user-attachments/assets/52ba5c94-17ce-4151-bf2a-ecf1f595e0e8" />
 
-### Wessel
+**Wessel**
 BP_MoveableActor functioneel gemaakt, pull request aangemaakt en feedback verwerkt
 Visual Sheet gemaakt van BP_RotatableActor
 FL_VectorMath aangemaakt om een paar functies te vervangen die gebruikt worden door beide Moveable- en RotatableActor blueprints
@@ -98,19 +100,19 @@ FL_VectorMath aangemaakt om een paar functies te vervangen die gebruikt worden d
 Wat is niet gelukt
 Visual sheet maken voor BP_MoveableActor
 
-### Dylan
+**Dylan**
 Verder aan documatie
 Merge request feedback gegeven
 
-### Vash
+**Vash**
 Character gerigged en "fake" physics voor de  Ushanka en scarf gemaakt
 
 niet gelukt
 
 sfx voor object interaction (niet gelukt door focus op het rigging gedeelte
 
-### Isaac
+**Isaac**
 Documentatie geschreven
 Verder aan de A*
 
-## 19/02/2026
+## 18/02/2026

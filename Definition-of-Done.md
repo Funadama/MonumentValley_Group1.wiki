@@ -2,7 +2,7 @@ This document is for checking when a user story is defined as DONE.
 These are the requirements:
 
 * All to-dos are implemented  
-  > * Alles in gemaakt zoals de beschrijving zegt in trello
+  > * Alles is gemaakt zoals de beschrijving zegt van de to do in trello
   > * To do is getest in build
   > * geen errors en bugs
   > * Merge request gemaakt met feedback verwerkt

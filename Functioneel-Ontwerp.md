@@ -1,6 +1,6 @@
 # Game Design Document – Valley of Monument
 
-## 1. Game Overview
+## 1. Game Overview [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 **Titel:** Valley of Monument  
 **Genre:** Puzzle / Adventure  
 **Platform:** Mobile  
@@ -22,7 +22,7 @@ Concept Art:
 
 ---
 
-## 2. Gameplay Mechanics
+## 2. Gameplay Mechanics [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 
 ### 2.1 Navigatie
 - **Beweging:** Tik op een locatie om het karakter daarheen te laten lopen  
@@ -35,7 +35,7 @@ Example:
 
 ---
 
-### 2.2 Interacties
+### 2.2 Interacties [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 **Interactieve Objecten:**  
 
 1. **Draaien**  
@@ -52,7 +52,7 @@ Example:
 
 ---
 
-### 2.3 Level Design
+### 2.3 Level Design [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 - Levels opgebouwd uit meerdere puzzel-elementen  
 - Optische illusies en onmogelijke architectuur centraal  
 - Progressie van eenvoudig naar complex: introductie van nieuwe mechanieken per level  
@@ -60,7 +60,7 @@ Example:
 
 ---
 
-### 2.4 Visuele en Auditieve Feedback
+### 2.4 Visuele en Auditieve Feedback [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 - **Visueel:** Animaties bij beweging, interacties en leveltransformaties  
 - **Audio:** Geluidseffecten voor interacties en levelcompletion  
 - **Sfeer:** Achtergrondmuziek versterkt de visuele ervaring  
@@ -71,7 +71,7 @@ https://github.com/user-attachments/assets/cb45f737-a77b-4e64-b5b7-9294ebb44978
 
 ---
 
-## 3. User Interface (UI)
+## 3. User Interface (UI) [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 
 De User Interface ondersteunt de gameplay zonder de speler af te leiden van de omgeving. Het doel van de UI is om duidelijk, minimalistisch en intuïtief te zijn. De interface moet logisch aanvoelen en visueel aansluiten bij de architecturale stijl van de game.
 
@@ -101,7 +101,7 @@ De animatie moet subtiel en rustig zijn, bijvoorbeeld een langzaam bewegend geom
 
 ---
 
-## 4. Art & Style Guidelines
+## 4. Art & Style Guidelines [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 
 De visuele stijl van Valley of Monument is gebaseerd op minimalistische architectuur en geometrische composities. De wereld moet surrealistisch aanvoelen, maar tegelijk helder en overzichtelijk blijven. De speler mag nooit visueel overweldigd worden.
 

@@ -3,7 +3,7 @@ Hier komen onze video’s te staan. Deze video’s bevatten een screen recording
 
 Voorafgaand aan de test krijgt de gebruiker een vragenlijst om in te vullen. Hiermee kunnen we gerichtere en nauwkeurigere feedback verzamelen.
 
-## Standard Vragenlijst
+## Vragen Voorbeelden
 Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragenlijst
 
 * Wat viel je als eerste op (visueel of qua gameplay)?

@@ -72,7 +72,20 @@ The lines between nodes should be clear for other developers and should immediat
 * Event Dispatchers should always start with 'On'.
 * They should have names that clearly indicate their purpose.
 
-## 6. Extra's
+## 6. Categories
+* Variables  
+```
+* If more than 3 variables aren’t in a category
+* Local variables: if there are more than 5, they should be in a category
+* If public or editable in the editor
+```
+* Functions
+```
+* If the functions belong together
+* If the function is callable in the editor
+```
+
+## 7. Extra's
 * Macros | Only if it can't be a function.
 * Sequence nodes | Try not to use them, only if necessary (Don't use them for code cleanup).
 * Collapsed nodes | Never use them.

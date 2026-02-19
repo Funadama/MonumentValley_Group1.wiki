@@ -8,7 +8,7 @@ These are the requirements:
   > * [Merge request](https://github.com/Funadama/MonumentValley_Group1/wiki/Gitflow#4-merge-requests--code-review) gemaakt met feedback verwerkt
 * Code follows the project’s [conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Code-Conventions) and passes code review
 * Documentation has been written, which includes:  
-  > * Technical design of the feature  
+  > * [Technical design](https://github.com/Funadama/MonumentValley_Group1/wiki/Technisch-Ontwerp) of the feature  
   > * How the feature works/is used  
   > * Sketches  
   > * Thumbnails  
@@ -18,4 +18,5 @@ These are the requirements:
   > * Alle interacties werken zoals bedoeld
   > * Level is oplosbaar zonder bugs
   > * Visuele illusies werken correct en zijn consistent
+  > * Test footage and Questionnaire are placed in the [Test Page](https://github.com/Funadama/MonumentValley_Group1/wiki/Testfootage)
 

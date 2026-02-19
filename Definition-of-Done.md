@@ -5,7 +5,7 @@ These are the requirements:
   > * Alles is gemaakt zoals de beschrijving zegt van de to do in trello
   > * To do is getest in build
   > * geen errors en bugs
-  > * Merge request gemaakt met feedback verwerkt
+  > * [Merge request](https://github.com/Funadama/MonumentValley_Group1/wiki/Gitflow#4-merge-requests--code-review) gemaakt met feedback verwerkt
 * Code follows the project’s [conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Code-Conventions) and passes code review
 * Documentation has been written, which includes:  
   > * Technical design of the feature  

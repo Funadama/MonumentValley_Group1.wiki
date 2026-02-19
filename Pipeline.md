@@ -107,7 +107,7 @@ After approval, the VFX asset is merged into the develop branch.
 
 # Roles & Responsibilities
 
-## Olesia – Lead Artist / Concept Artist
+**Olesia – Lead Artist / Concept Artist**
 * Defines overall visual direction
 * Creates character concept art
 * Creates environment concept art
@@ -116,21 +116,21 @@ After approval, the VFX asset is merged into the develop branch.
 * Conducts visual research
 * Performs final visual approval before merge
 
-## Wies – UI & Color Designer
+**Wies – UI & Color Designer**
 * Designs main menu
 * Creates logo and typography
 * Designs interactive buttons
 * Creates character color variations
 * Refines small visual details
 
-## Jilenko – 3D Artist / VFX Artist
+**Jilenko – 3D Artist / VFX Artist**
 * Creates moodboard and color palette
 * Models characters and environment assets in Blender
 * Performs UV unwrapping
 * Creates textures in Substance Painter
 * Implements snow particle system in Unreal
 
-## Vash – Technical Artist / Animator / Audio
+**Vash – Technical Artist / Animator / Audio**
 * Creates gameplay layout
 * Performs rigging in Blender
 * Creates character animations
@@ -138,18 +138,18 @@ After approval, the VFX asset is merged into the develop branch.
 * Sets up materials and Animation Blueprints
 * Implements sound effects and music
 
-## Isaac - Developer / Scrum master
+**Isaac - Developer / Scrum master**
 * Plans Sprint retrospective
 * Starts Daily scrum
 * Informs the team about the scrum princeples
 * Develops features into the game
 * Actively gives merge request feedback 
 
-## Wessel - Developer
+**Wessel - Developer**
 * Develops features into the game
 * Actively gives merge request feedback 
 
-## Dylan - Developer
+**Dylan - Developer**
 * Develops features into the game
 * Actively gives merge request feedback 
 

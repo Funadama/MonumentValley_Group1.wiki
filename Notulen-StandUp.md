@@ -14,6 +14,8 @@ Vandaag:
 * Verder werken aan player movement
 * Vragen stellen aan de docent?
 
+***
+
 **Dylan**
 
 Vorige keer: 
@@ -23,6 +25,8 @@ Vorige keer:
 Vandaag:
 * Merge request Feedback verwerken en geven
 * Beginnen aan de moveable object
+
+***
 
 **Vash**
 
@@ -36,6 +40,8 @@ Vandaag:
 * Mapstructuur duidelijk maken
 * Starten met Environment props maken
 
+***
+
 **Olesia**
 
 Vorige keer: 
@@ -44,6 +50,8 @@ Vorige keer:
 
 Vandaag:
 * Design van tweede toren (visual)
+
+***
 
 **Wessel**
 
@@ -54,6 +62,8 @@ Vorige keer:
 Vandaag:
 * Pull Requests
 * Rotatable Actor maken
+
+***
 
 **Wies**
 
@@ -78,6 +88,8 @@ Vandaag:
 * De main character texturen (en research doen naar de Arcane style en misschien shader)
 * Misschien de sneeuw en mist particles in de main scene krijgen voor sprint 1 (?)
 
+***
+
 **Dylan**
 
 Vorige keer: 
@@ -90,6 +102,8 @@ Vorige keer:
 
 Vandaag:
 * Verder met scrum uitbrijden en alles voorberijden dat we alles goed kunnen inleveren
+
+***
 
 **Isaac**
 
@@ -104,6 +118,8 @@ Vandaag:
 * Player movement
 * Engels/Nederlands om 13:15
 
+***
+
 **Wessel**
 
 Vorige keer: 
@@ -111,6 +127,8 @@ Vorige keer:
 
 Vandaag:
 * Doorwerken aan de rotatable actor
+
+***
 
 **Wies**
 
@@ -122,6 +140,8 @@ Vorige keer:
 Vandaag:
 * Werken aan de Storyboard voor Idle Animation van het karakter
 
+***
+
 **Vash**
 
 Vorige keer: 
@@ -131,6 +151,8 @@ Vandaag:
 * Player model riggen
 * Beginnen aan de walkcycle en idle animation in 3d uitblocken
 * Sound effects voor walking en object interactie maken
+
+***
 
 **Olesia**
 
@@ -153,6 +175,8 @@ Vorige keer:
 Vandaag:
 * verder met BP_MoveableActor 
 
+***
+
 **Olesia**
 
 Vorige keer: 
@@ -166,6 +190,8 @@ Vandaag:
 * Eerste textures voor path
 * Beginnen voorbereiden voor de sprint, PowerPoint met visuele idee en blokuit (artisten)
 
+***
+
 **Jilenko**
 
 Vorige keer: 
@@ -174,6 +200,8 @@ Vorige keer:
 Vandaag:
 * Werken aan de textures van de player model en experimenteren met de material in Substance Painter
 * Daarnaast even kijken wat voor taken er open staan zodat ik daarmee verder kan
+
+***
 
 **Vash**
 
@@ -184,6 +212,8 @@ vandaag:
 * Werken aan de character rig en animaties
 * Path interaction sfx maken
 
+***
+
 **Wies**
 
 Vorige keer:
@@ -193,6 +223,8 @@ Vorige keer:
 Vandaag
 * Ik ga verder werken aan de prop concepten maken voor de level design
 * En verder werken en hopelijk de storyboard van de idle animation afmaken
+
+***
 
 **Dylan**
 
@@ -205,6 +237,8 @@ Vandaag:
 * Verder met meetings en standup in wiki zeten.
 * Werken aan technish ontwerp en functioneel ontwerp
 
+***
+
 **Isaac**
 
 Vorige keer:
@@ -216,6 +250,8 @@ Vandaag:
 
 ## 18/02/2026
 
+***
+
 **Jilenko**
 
 Vorige keer:
@@ -224,6 +260,8 @@ Vorige keer:
 Vandaag:
 * Verder werken aan de lijntjes waar ik gister mee was gestart, en dan de rest van de texture afmaken, die vandaag wel af zou zijn
 * Mocht ik eerder klaar zijn, zal ik even kijken wat ik dan kan doen via Trello
+
+***
 
 **Isaac**
 
@@ -234,6 +272,8 @@ Vandaag:
 * Player movement.
 * Meeting met Dylan en Erwin over de documentatie.
  
+***
+
 **Vash**
 
 Vorige keer:
@@ -241,6 +281,8 @@ Vorige keer:
 
 Vandaag:
 * Beginen met walkcycle keyframen en als tijd over is, geluid maken voor de interactable objects
+
+***
 
 **Wessel**
 
@@ -250,6 +292,8 @@ Vorige keer:
 vandaag:
 * Hopelijk een pull request voor de MovableActor mergen
 * Visual sheet maken voor de MovableActor 
+
+***
 
 **Dylan**
 
@@ -265,6 +309,8 @@ Vandaag:
 * meer documentatie maken.
 * technish ontwerk over rune finding 
 
+***
+
 **Olesia**
 
 Vorige keer:
@@ -273,6 +319,8 @@ Vorige keer:
 Vandaag: 
 * Presentatie van fusualizatie
 * Texturing voor path geprobeerd
+
+***
 
 **Wies**
 
@@ -297,6 +345,8 @@ Vandaag:
 * Documentatie verder verbeteren.
 * Hopelijk verder met de player movement, maar waarschijnlijk niet door de documentatie.
 
+***
+
 **Dylan**
 
 Vorige keer:
@@ -311,9 +361,11 @@ Vandaag:
 * Sprint review powerpoint afmaken
 * Documentatie updaten met de feedback die we gekregen hebben van erwin
 
+***
+
 **Wessel**
 
-Gisteren:
+Vorige keer:
 * Pull Request voor MovableActor afgemaakt
 * Verandering in CameraOrigin en CameraPawn zodat er een preview is in de editor zonder te hoeven spelen
 * Gestart aan MovableActor visual sheet
@@ -323,9 +375,11 @@ Vandaag:
 * RotatableActor aanpassen zodat het werkt met een ortographic camera type
 * Showcase map afmaken, build maken en gifs maken voor showcase presentatie
 
+***
+
 **Olesia**
 
-Gisteren:
+Vorige keer:
 * Prezentatie van fusualizatie
 * Texturing voor path proef
 * Idle animation sketch
@@ -334,4 +388,41 @@ Vandaag:
 * PowerPoint afmaken voor de sprint
 * Verder aan idle animatie references
 
+***
+
 **Jilenko**
+
+Vorige keer:
+* Textures van de player character afgemaakt, met lineart
+* Het wiel/lever/crank model gemaakt gebaseert op alle concept art die er voor was, en besproken wat er veranderd aan kan worden (op de muur, of op de grond)
+
+Vandaag:
+* De texture slightly aanpassen zodat er geen verts zijn die een andere kleur hebben
+* De model van de wiel/lever/crank afmaken, samen met de tandwielen die er in komen, en die animeren
+* Kijken of sommige assets in de eerste build kunnen komen (met name de particle system en de character met texture)
+
+***
+
+**Vash**
+
+Vorige keer:
+* Walk cycle animatie gedaan
+* Textured path in Unreal geimporteerd (moet nog gechecked)
+
+Vandaag:
+* Idle Animatie in 3D opzetten
+* Sfx maken
+* Walk Cycle aanpassen/polishen
+* SFX exporten naar mp3 of wav file
+
+***
+
+**Wies**
+
+Vorige keer:
+* Gewerkt aan clickable object design
+* research gedaan voor Rune designs
+
+Vandaag:
+* clickable object design afmaken
+* bespreken waar ik verder kan werken

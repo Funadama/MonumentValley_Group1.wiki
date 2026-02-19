@@ -1,5 +1,5 @@
 # UserTesting
-Hier komen onze video’s te staan. Deze video’s bevatten een screen recording, een webcam-opname van de gebruiker en audio van zowel de game als de microfoon.
+Hier komen onze video’s te staan. Deze video’s bevatten een screen recording, een video opnamen van de gebruiker en hun handen en audio van zowel de game als de microfoon.
 
 Voorafgaand aan de test krijgt de gebruiker een vragenlijst om in te vullen. Hiermee kunnen we gerichtere en nauwkeurigere feedback verzamelen.
 

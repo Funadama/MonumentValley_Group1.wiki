@@ -45,13 +45,6 @@ After resolving them, they must always test the project in Unreal to confirm eve
 In this document we describe the route that all art assets take before they are implemented into the game, including responsibilities and final approval.
 Our team works with Blender (3D modeling, rigging, animation), Substance Painter (texturing) and Unreal Engine (implementation and testing).
 
-## Asset Route
-All assets follow the same structured pipeline:
-
-Concept → 3D Modeling → UV Unwrapping → Texturing → Rigging/Animation (if needed) → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch.
-
-Each asset type (Character, Environment, UI, VFX) has its own folder inside the Art directory. Every asset is placed in its correct folder and committed to the art branch before being merged.
-
 ## Character Asset Pipeline
 
 **Character Route**

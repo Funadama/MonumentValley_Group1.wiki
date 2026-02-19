@@ -3,7 +3,9 @@ Hier laat iedereen per dag zien wat er die dag is gemaakt, soms met een screensh
 ## 13/02/2026
 
 **Isaac**
-Ik heb gewerkt aan het klaarzetten van de Git-wiki voor de requirements van de opdracht, de Gitflow, de Code Conventions en de pipeline.
+
+Vandaag:
+* Ik heb gewerkt aan het klaarzetten van de Git-wiki voor de requirements van de opdracht, de Gitflow, de Code Conventions en de pipeline.
 
 Wat is niet gelukt:
 * Ik heb geprobeerd Trello beter te laten werken voor Scrum.
@@ -12,51 +14,65 @@ Wat is niet gelukt:
 <img width="360" height="600" alt="image" src="https://github.com/user-attachments/assets/5f34c1bb-3f5a-4617-b321-519891c6140d" />
 
 **Jilenko**
-Vooral verder gewerkt aan de character model, en het unwrappen ervan. Verder heb ik nog even met Felis overlegd over een mogelijke backpack met een glow erin, zodat de player character wat meer visueel uitsteekt van de achtergrond.
+
+Vandaag:
+* Vooral verder gewerkt aan de character model, en het unwrappen ervan. 
+* Ik nog even met Felis overlegd over een mogelijke backpack met een glow erin, zodat de player character wat meer visueel uitsteekt van de achtergrond.
 
 Wat is niet gelukt:
-Ik wou gaan texturen vandaag, maar ik had er geen tijd voor, dus dat komt maandag. 
+* Ik wou gaan texturen vandaag, maar ik had er geen tijd voor, dus dat komt maandag. 
 <img width="336" height="331" alt="image" src="https://github.com/user-attachments/assets/b2f1cce4-2647-4a69-a4ef-c46d94214046" />
 <img width="310" height="306" alt="image" src="https://github.com/user-attachments/assets/d55d77a6-ffab-4282-a670-84790848df85" />
 
 **Dylan**
-Gewerkt aan de Git-wiki op zeten verschillende tabs gemaakt ervoor.
-meetings tab aan gemaakt waar we elke meeting gaan opschrijven wat er verteld is in die meeting
-Daily Stand up/Down waar we per dag de stand up/down invullen.
-Neuiwe wiki tabs gechecked die Isaac gemaakt hebt of ze goed zijn
-Overlegt over nieuwe mechanic.
-nieuwe to dos gemaakt voor de interaction user story
+
+Vandaag:
+* Gewerkt aan de Git-wiki op zeten verschillende tabs gemaakt ervoor.
+* Meetings tab aan gemaakt waar we elke meeting gaan opschrijven wat er verteld is in die meeting
+* Daily Stand up/Down waar we per dag de stand up/down invullen.
+* Neuiwe wiki tabs gechecked die Isaac gemaakt hebt of ze goed zijn
+* Overlegt over nieuwe mechanic.
+* Nieuwe to dos gemaakt voor de interaction user story
 
 Wat is niet gelukt:
-nog niet alle tabs zijn af in de wiki
-en wou meer meetings die we gedaan hebben in de meetings tab zeten 
+* Nog niet alle tabs zijn af in de wiki
+* Wou meer meetings die we gedaan hebben in de meetings tab zeten 
 <img width="1054" height="327" alt="image" src="https://github.com/user-attachments/assets/914d0a72-991c-45f9-8022-7fd7400fe72c" />
 <img width="183" height="312" alt="image" src="https://github.com/user-attachments/assets/58b8d345-e276-4e84-a935-62f764b82b69" />
 
 **Vash**
-Gewerkt aan sound effects voor de character (Walk sound on stone and snow) en ook aan object interactions.
+
+Vandaag:
+* Gewerkt aan sound effects voor de character (Walk sound on stone and snow) en ook aan object interactions.
 
 Wat is niet gelukt:
-Object interaction sound effects zijn nog niet klaar om te gebruiken
+* Object interaction sound effects zijn nog niet klaar om te gebruiken
 
 **Wessel**
-Gewerkt aan de RotatableActor, Merge Request is gemaakt en ik heb een build gemaakt/opgeslagen met de nieuwe features.
-Ook gestart met de BP_MovableActor
+
+Vandaag:
+* Gewerkt aan de RotatableActor, Merge Request is gemaakt en ik heb een build gemaakt/opgeslagen met de nieuwe features.
+* Ook gestart met de BP_MovableActor
 
 Wat is niet gelukt:
-BP_MovableActor volledig functioneel te maken
+* BP_MovableActor volledig functioneel te maken
 <img width="818" height="184" alt="image" src="https://github.com/user-attachments/assets/92cdcb1e-6c1f-4bd4-af58-31a6bef52e8b" />
 <img width="874" height="363" alt="image" src="https://github.com/user-attachments/assets/6532782e-ca9d-472d-ab40-0abd406673fc" />
 
 **Wies**
-Ik heb gewerkt aan een storyboard voor de idle animation voor het karakter. Verder heb ik ook kleine aanpassingen gemaakt voor de kleuren pallet van het karakter. 
+
+Vandaag:
+* Ik heb gewerkt aan een storyboard voor de idle animation voor het karakter. 
+* Ik heb ook kleine aanpassingen gemaakt voor de kleuren pallet van het karakter. 
 
 Wat is niet gelukt
-Ik wou nog prop concepten verder gaan maken voor level design, maar had daar niet genoeg tijd voor. Dus ik ga verder op maandag. 
+* Ik wou nog prop concepten verder gaan maken voor level design, maar had daar niet genoeg tijd voor. Dus ik ga verder op maandag. 
 
 **Olseia**
-gewerkt aan referense animatie, eerst sketch en later met de diteils. 
-nieuwe ontwerp voor character en nieuwe gameplay idee
+
+Vandaag:
+* gewerkt aan referense animatie, eerst sketch en later met de diteils. 
+* nieuwe ontwerp voor character en nieuwe gameplay idee
 ![Sketch_lopen_animatie](https://github.com/user-attachments/assets/a8bb571c-2d98-455d-be2d-59eb711758dc)
 
 ![Loop_animatie_](https://github.com/user-attachments/assets/3e442f3e-8185-4113-8cdb-897275fb6219)
@@ -65,6 +81,8 @@ nieuwe ontwerp voor character en nieuwe gameplay idee
 ## 16/02/2026
 
 **Olesia**
+
+Vandaag:
 * Tweede toren (visual) afgemaakt✅
 * Consept van level (met nieuwe gameplay bij als voorbeeld) afgemaakt✅
 * Eerste textures voor path geprobeerd
@@ -75,44 +93,121 @@ Niet gelukt:
 <img width="600" height="526" alt="image" src="https://github.com/user-attachments/assets/e0dcd57c-2a37-47e3-b5de-7ebb8cadfa37" />
 
 **Wies**
-Vandaag heb ik het prop design voor het clickable toggling object gemaakt. Daarna ben ik verder gegaan met het volgende prop design voor nog een clickable knop.
+
+Vandaag:
+* Heb ik het prop design voor het clickable toggling object gemaakt. 
+* Daarna ben ik verder gegaan met het volgende prop design voor nog een clickable knop.
 
 Wat is niet gelukt
-Ik wilde vandaag verder werken aan het storyboard voor de idle animation. Helaas heb ik deze taak door problemen met Procreate en andere technische problemen moeten doorgeven aan Felis.
+* Ik wilde vandaag verder werken aan het storyboard voor de idle animation. Helaas heb ik deze taak door problemen met Procreate en andere technische problemen moeten doorgeven aan Felis.
 
 Ik wilde ook het prop design afronden, maar daar had ik niet genoeg tijd voor. Dinsdag/Woensdag ga ik hier verder aan werken. 
 <img width="420" height="660" alt="image" src="https://github.com/user-attachments/assets/696cbdeb-1bf7-4586-a50f-56b51c0292cc" />
 <img width="420" height="660" alt="image" src="https://github.com/user-attachments/assets/eb82f073-01e9-4d80-a326-637e56f18cd3" />
 
 **Jilenko**
-Ik heb gewerkt aan de texture en uv unwrapping van de player character, wat dingen gefixed aan de model.
-Zal binnenkort wel af zijn, moet nog even de lijntjes doen.
+
+Vandaag:
+* Ik heb gewerkt aan de texture en uv unwrapping van de player character, wat dingen gefixed aan de model.
+* Zal binnenkort wel af zijn, moet nog even de lijntjes doen.
 
 Wat is niet gelukt
-Eigenlijk was alles wel gelukt en op schema vandaag, ik maak de texture verder af voor de komende dagen.
+* Eigenlijk was alles wel gelukt en op schema vandaag, ik maak de texture verder af voor de komende dagen.
 <img width="633" height="675" alt="image" src="https://github.com/user-attachments/assets/52ba5c94-17ce-4151-bf2a-ecf1f595e0e8" />
 
 **Wessel**
-BP_MoveableActor functioneel gemaakt, pull request aangemaakt en feedback verwerkt
-Visual Sheet gemaakt van BP_RotatableActor
-FL_VectorMath aangemaakt om een paar functies te vervangen die gebruikt worden door beide Moveable- en RotatableActor blueprints
+
+Vandaag:
+* BP_MoveableActor functioneel gemaakt, pull request aangemaakt en feedback verwerkt
+* Visual Sheet gemaakt van BP_RotatableActor
+* FL_VectorMath aangemaakt om een paar functies te vervangen die gebruikt worden door beide Moveable- en RotatableActor blueprints
 
 Wat is niet gelukt
-Visual sheet maken voor BP_MoveableActor
+* Visual sheet maken voor BP_MoveableActor
 
 **Dylan**
-Verder aan documatie
-Merge request feedback gegeven
+
+Vandaag:
+* Verder aan documatie
+* Merge request feedback gegeven
 
 **Vash**
-Character gerigged en "fake" physics voor de  Ushanka en scarf gemaakt
+
+Vandaag:
+* Character gerigged en "fake" physics voor de  Ushanka en scarf gemaakt
 
 niet gelukt
-
-sfx voor object interaction (niet gelukt door focus op het rigging gedeelte
+* sfx voor object interaction (niet gelukt door focus op het rigging gedeelte
 
 **Isaac**
-Documentatie geschreven
-Verder aan de A*
+
+Vandaag:
+* Documentatie geschreven
+* Verder aan de A*
 
 ## 18/02/2026
+
+**Jilenko**
+
+Vandaag:
+* De player character is helemaal getextured! Verder heb ik gewerkt aan de lever/crank gebaseert op beide concepten die gemaakt waren, die ik morgen even aan ga aanpassen.
+
+Niet gelukt
+* Alles ging wel prima eigenlijk 
+
+**Olesia**
+
+Vandaag:
+* Presentatie van visualizatie
+* Texturing voor path proef
+* idle animation sketch
+
+**Vash**
+
+Vandaag:
+* De player kan lopen, er moet nog een paar aanpassingen gedaan voor de wakcycle
+
+niet gelukt
+* Niet echt tijd voor de sfx gehaad
+
+**Wies**
+
+Vandaag:
+* Verder gewerkt aan clickable object design
+* Research gedaan voor Rune design
+
+Niet gelukt
+* Clickable object design afmaken en inleveren
+* Werken aan Rune design concepten
+
+**Isaac**
+
+Vandaag:
+* Merge request gemaakt van het grid-systeem en A* pathfinding.
+* Review gehad met Erwin over de documentatie.
+
+Niet gelukt:
+* Player movement
+* alle feedback verwerken in de wiki
+
+**Wessel**
+
+Vandaag:
+* MovableObject afgemaakt en merged
+* Camera origin aangepast zodat de camera een active preview kan hebben i.p.v. dat hij bij de BeginPlay ingespawned wordt
+
+Niet gelukt:
+* Visual sheet voor MovableObject
+
+**Dylan**
+
+Vandaag:
+* Verder gegaan aan documatie.
+* Merge requests feedback geven.
+* Sprint power point updaten dat dev werk er ik in gaat zitten.
+* Erwin gevraagt om de GitHub en trello te bekijken en feedback geven.
+
+Niet gelukt:
+* Meeting met Erwin in wiki kunnen zeten.
+
+## 19/02/2026

@@ -1,5 +1,7 @@
 # UserTesting
-Hier gaan onze videos staan. deze videos hebben een screen recording en webcam van de user met audio van de game en microfone. voor de test krijgt de user een vragenlijst om in te vullen hiermij kunnen we acurater feedback krijgen.
+Hier komen onze video’s te staan. Deze video’s bevatten een screen recording, een webcam-opname van de gebruiker en audio van zowel de game als de microfoon.
+
+Voorafgaand aan de test krijgt de gebruiker een vragenlijst om in te vullen. Hiermee kunnen we gerichtere en nauwkeurigere feedback verzamelen.
 
 ## Standard Vragenlijst
 Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragenlijst
@@ -14,3 +16,5 @@ Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragen
 * Helpen geluidseffecten om feedback te geven?
 * Wat vond je het leukste onderdeel?
 * Wat vond je het minst leuke onderdeel?
+
+## Test Videos

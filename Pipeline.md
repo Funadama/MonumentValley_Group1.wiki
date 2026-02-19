@@ -42,42 +42,68 @@ After resolving them, they must always test the project in Unreal to confirm eve
 
 # Art Pipeline
 
-In this document we describe the route that all art assets take before they are implemented into the game, including responsibilities and final approval.
-Our team works with Blender (3D modeling, rigging, animation), Substance Painter (texturing) and Unreal Engine (implementation and testing).
+All assets follow a structured production route before being implemented into the game:
+
+`Concept → Lead Artist Approval → Production (3D / UI / VFX) → Unreal Implementation → Testing → Lead Artist Approval → Merge into develop branch`
+
+Depending on the asset type, the production phase may include modeling, UV unwrapping, texturing, rigging and animation.
 
 ## Character Asset Pipeline
 
 **Character Route**
 
-`Concept → Lead Artist Approval → 3D Modeling → UV Unwrapping → Texturing → Rigging → Animation → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch.`
+`Concept → Lead Artist Approval → 3D Modeling → UV Unwrapping → Texturing → Rigging → Animation → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch`
 
-1. For character assets, the process starts with concept development. The character concept and visual direction are created first and approved by the Lead Artist.
+For character assets, the process begins with concept development. The character design and visual direction are created and reviewed by the Lead Artist. Only after approval does production begin.
 
-2. After approval, the 3D model is created in Blender. The model is checked for clean topology and correct scale. The character is then UV unwrapped and textured in Substance Painter. Texture maps (BaseColor, Normal, Roughness, Metallic if needed) are exported and saved in the correct character folder.
+The 3D model is created in Blender with correct scale and clean topology. The model is then UV unwrapped and textured in Substance Painter. Texture maps (BaseColor, Normal, Roughness, and Metallic if required) are exported and stored in the correct character folder inside the Art branch.
 
-3. Next, the character is rigged in Blender and animations are created. These animations are exported as .FBX files.
+After texturing, the character is rigged in Blender and animations are created. The animations are exported as .FBX files and placed in the character folder.
 
-4. After this, the character model, textures and animations are imported into Unreal Engine. Materials are set up, an Animation Blueprint is created and connected to the Character Blueprint. Sound effects and particle effects are implemented where needed.
+Next, the character model, skeleton and animations are imported into Unreal Engine. Materials are set up and textures assigned. An Animation Blueprint is created and connected to the Character Blueprint. Sound effects and particle effects are implemented where necessary.
 
-5. The asset is tested for bugs and errors in Editor and in a build. The Lead Artist performs a final quality check before the asset is merged.
+The asset is tested in the Unreal Editor and in a build. The Lead Artist performs a final quality check before approval. After approval, the asset can be merged into the develop branch.
 
 ## Environment Asset Pipeline
 
-The environment starts with a 2D concept of the level. Based on this concept, the gameplay layout is created.
+**Environment Route**
 
-Environment models are created in Blender, UV unwrapped and textured in Substance Painter. The assets are exported as .FBX files and placed in the correct folder.
+`Concept → Lead Artist Approval → 3D Modeling → UV Unwrapping → Texturing → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch`
 
-The models are then imported into Unreal Engine. Materials are assigned, assets are placed in the level and lighting is adjusted. The snow particle system is implemented in Unreal to match the winter setting.
+The environment production starts with a 2D level concept created and approved by the Lead Artist.
 
-The level is tested in Editor and in a build. After visual and technical verification by the Lead Artist, the assets are approved.
+Based on the concept, gameplay layout is created. Environment assets are modeled in Blender, UV unwrapped and textured in Substance Painter. The models are exported as .FBX files and placed in the appropriate environment folders.
 
+The assets are then imported into Unreal Engine. Materials are assigned, assets are placed in the level and lighting is adjusted. The snow particle system is implemented to support the winter atmosphere.
+
+The level is tested in the Unreal Editor and in a build. After visual and technical verification by the Lead Artist, the assets are approved and merged.
 ## UI Pipeline
 
-The UI process starts with designing the main menu, logo, typography and interactive buttons.
+**UI Route**
 
-UI elements are exported and imported into Unreal Engine. Widgets are created and connected via Blueprints together with the programmers.
+`Concept → Lead Artist Approval → UI Design → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch`
 
-The UI is tested in Editor and in a build, checked for readability and functionality before approval.
+The UI process starts with designing the main menu, logo, typography and interactive buttons. The visual style is approved by the Lead Artist before implementation.
+
+UI elements are exported and imported into Unreal Engine. Widgets are created and connected through Blueprints in collaboration with the programmers.
+
+The UI is tested in the Editor and in a build to ensure readability, usability and correct functionality. After final approval by the Lead Artist, the UI assets are merged into the develop branch.
+
+## VFX Pipeline
+
+**VFX Route**
+
+`Concept → Lead Artist Approval → VFX Creation → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch`
+
+The VFX process starts with defining the visual intention of the effect. The style, intensity and purpose of the effect (for example snow particles in a winter environment) are discussed and approved by the Lead Artist to ensure consistency with the overall visual direction.
+
+After approval, the effect is created directly in Unreal Engine using the particle system. The visual behaviour, scale, opacity and performance are adjusted to match the game atmosphere.
+
+If the effect interacts with animations or gameplay elements, it is connected to the appropriate Blueprints in collaboration with the programmers.
+
+The VFX is tested in the Unreal Editor and in a build to ensure correct performance and visual quality. The Lead Artist performs a final visual review to verify that the effect fits the environment style and does not negatively affect performance.
+
+After approval, the VFX asset is merged into the develop branch.
 
 # Roles & Responsibilities
 

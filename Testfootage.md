@@ -7,10 +7,10 @@ Voorafgaand aan de test krijgt de gebruiker een vragenlijst om in te vullen. Hie
 Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragenlijst
 
 * Wat viel je als eerste op (visueel of qua gameplay)?
-* Waren de controls intuïtief?
 * Was het meteen duidelijk wat je moest doen?
-* Reageerde de wereld zoals je verwachtte wanneer je iets draaide of verschoof?
+* Waren de controls intuïtief?
 * Waren er momenten waarop je niet wist wat interactief was?
+* Reageerde de wereld zoals je verwachtte wanneer je iets draaide of verschoof?
 * Hoe voelde de sfeer van de game?
 * Past de muziek bij de ervaring?
 * Helpen geluidseffecten om feedback te geven?

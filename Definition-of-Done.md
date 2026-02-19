@@ -10,4 +10,9 @@ These are the requirements:
   > * Sketches  
   > * Thumbnails  
 * Tests have been conducted with people outside the group, and new to-dos have been created if new issues or ideas were found.
+  > * Gameplay moet vloeiend en zonder vertraging zijn
+  > * Perspectief manipulatie moet intuitief en responsief zijn
+  > * Alle interacties werken zoals bedoeld
+  > * Level is oplosbaar zonder bugs
+  > * Visuele illusies werken correct en zijn consistent
 

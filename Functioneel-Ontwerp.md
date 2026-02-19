@@ -16,7 +16,9 @@ De speler navigeert een karakter door surrealistische 3D-omgevingen vol optische
 4. Bereik het einde van het level  
 5. Ontvang visuele en auditieve feedback  
 
-*Afbeelding*: schets van een level met isometrisch perspectief en puzzelobjecten (concept art / diagram)  
+Concept Art:
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/564f916d-a7e3-4c49-bba5-8321530248cc" />
 
 ---
 
@@ -54,9 +56,7 @@ Example:
 - Levels opgebouwd uit meerdere puzzel-elementen  
 - Optische illusies en onmogelijke architectuur centraal  
 - Progressie van eenvoudig naar complex: introductie van nieuwe mechanieken per level  
-- Elk level moet één einde hebben dat bereikbaar is via perspectief-manipulatie  
-
-*Afbeelding*: overzicht van een beginner, medium en expert level layout (schetsen)  
+- Elk level moet een einde hebben dat bereikbaar is via perspectief-manipulatie  
 
 ---
 
@@ -65,21 +65,22 @@ Example:
 - **Audio:** Geluidseffecten voor interacties en levelcompletion  
 - **Sfeer:** Achtergrondmuziek versterkt de visuele ervaring  
 
-[Ambient track #1_v02.mp3](https://github.com/user-attachments/files/25416106/Ambient.track.1_v02.mp3)
+![Recording_2026-02-18_153805-ezgif com-optimize](https://github.com/user-attachments/assets/6cad7904-f9f6-4cc2-94f0-2884b660e863) 
 
+https://github.com/user-attachments/assets/cb45f737-a77b-4e64-b5b7-9294ebb44978
 
 ---
 
 ## 3. User Interface (UI)
 - UI Types: Pauze, HomeMenu, Loading Screen
 
-<img width="2009" height="1030" alt="image" src="https://github.com/user-attachments/assets/7baf3079-a505-4eb6-b406-5a1a09669c58" />
+Concept Art:
 
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/7baf3079-a505-4eb6-b406-5a1a09669c58" />
 
 ---
 
 ## 4. Art & Style Guidelines
 
 
-<img width="750" height="750" alt="image" src="https://github.com/user-attachments/assets/564f916d-a7e3-4c49-bba5-8321530248cc" />
 <img width="750" height="281" alt="image" src="https://github.com/user-attachments/assets/9bf3ef01-6458-4a36-bceb-9d32a5c136b8" />

@@ -1,7 +1,7 @@
 # Standup
 Hier staat per dag wat iedereen de dag ervoor heeft gedaan en wat ze die dag gaan doen.
 
-## 12/02/2026
+## 12/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
 
 **Isaac**
 
@@ -76,7 +76,7 @@ Vandaag:
 * Verder gaan met concepten maken voor UI designs: Level intro
 * Research doen op Monument Valley UI
 
-## 13/02/2026
+## 13/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
 
 **Jilenko**
 
@@ -164,7 +164,7 @@ Vandaag:
 * Verder met design van tweede toren (visual) afmaken
 * Verder aan de walkcycle sketch 
 
-## 16/02/2026
+## 16/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
 
 **Wessel**
 
@@ -248,7 +248,7 @@ Vandaag:
 * Meer documentatie schrijven in de wiki(Pipeline, Technisch-Ontwerp, Functioneel-Ontwerp, en de home) en hopelijk afmaken voordat de review van Erwin woensdag komt.
 * Ook hopelijk verder aan de player movement werken.
 
-## 18/02/2026
+## 18/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
 
 ***
 
@@ -333,7 +333,7 @@ Vandaag:
 * Verder werken aan clickable object design
 * Verder research doen op rune design
 
-## 19/02/2026
+## 19/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
 
 **Isaac**
 

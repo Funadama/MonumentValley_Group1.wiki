@@ -38,7 +38,6 @@ L_PlayerStats
 ```
 Speed of a character
 Offset in a position
-
 ```
 ### Examples of magic variables that are fine:
 ```

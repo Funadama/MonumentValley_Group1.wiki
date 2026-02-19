@@ -1,5 +1,6 @@
 Hier staan alle meetings die we hebben gedaan.
 ## 9/02/2026
+
 ### Meeting: Opzet van het project
 
 **Members**
@@ -13,13 +14,10 @@ Daarnaast hebben we overlegd welke Scrum-/planningtool we gaan gebruiken. We had
 
 Ook hebben we een Discord-server aangemaakt. Hierin gaan we belangrijke zaken bijhouden, zoals stand-ups, belangrijke links, belangrijke informatie over het examen en onze work progress.
 
-
-
-
 ***
 
-
 ### Meeting: Setup Github Issues
+
 **Members**
 > Isaac en Dylan
 
@@ -34,7 +32,6 @@ Hadden we overlegd hoe we time spent en estimated time gaan bijhouden en welke l
 We hadden overlegd over hoe we de artstyle gingen doen, onze grootste inspiratie was Marvel Rivals en Arcane. De combinatie van de flat 2D look en de handpainted look van die show en game. We hebben ook inspiratie gehaald van Dmitry Klyushkin (https://www.artstation.com/klyushkin), waarbij we vooral naar het gevoel en kleurgebruik gekeken. Aangezien het een koud en winters thema heeft, hebben we besloten om het als gameplay te gebruiken waarbij sneeuw op het personage valt of ermee in interactie treedt.
 
 Het personageconcept is gebaseerd op een low-poly 3D-model voor een mobile game. De omgeving zorgt dat hij contrasteerde met de achtergrond. Hij is een beetje verdwaald en moe, maar wel heel warm gekleed, wat erop wijst dat hij voorbereid is op de strenge winter. Dit laat de player het gevoel krijgen van eenzaamheid, waar hij voorbereid is op de winter in een dystopisch landschap.
-
 
 ***
 
@@ -63,10 +60,10 @@ We hebben gevraagt wat Optimalisatie van user stories betekend wat in de PvB sta
 
 hebben ook een iedee gekregen hoe we goed ons werkproces kunnen laten zien. hier hebben we gekozen om dat in de github wiki te zeten.
 
-
 ***
 
 ## 16/02/2026 
+
 ### Meeting: Reminder artists todo's en pipeline
 
 **Members**
@@ -86,9 +83,12 @@ Besproken over de stijl en het kleurenpalet van de sheets. We hebben besloten: n
 ***
 
 ## 18/02/2026
+
 ### Meeting: Feedback vragen over trello en onzo git documentatie
+
 **Members**
 > Ewrin, Isaac en Dylan
+
 We hebben onze Trello-board laten zien aan Erwin. Hij gaf aan dat sommige user stories nog niet specifiek genoeg waren. Bij de UI user story wilde hij bijvoorbeeld liever aparte user stories zien voor het startmenu, loading screen en pause screen, in plaats van alles in een user Story te combineren.
 Hij wilt ook graag screenshots zien per sprint/week van de trello in de agile planning
 

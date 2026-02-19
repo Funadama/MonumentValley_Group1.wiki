@@ -13,6 +13,8 @@ Wat is niet gelukt:
 <img width="360" height="630" alt="image" src="https://github.com/user-attachments/assets/60e3f826-62d6-4bcb-9868-e9cfad3109d4" />
 <img width="360" height="600" alt="image" src="https://github.com/user-attachments/assets/5f34c1bb-3f5a-4617-b321-519891c6140d" />
 
+***
+
 **Jilenko**
 
 Vandaag:
@@ -23,6 +25,8 @@ Wat is niet gelukt:
 * Ik wou gaan texturen vandaag, maar ik had er geen tijd voor, dus dat komt maandag. 
 <img width="336" height="331" alt="image" src="https://github.com/user-attachments/assets/b2f1cce4-2647-4a69-a4ef-c46d94214046" />
 <img width="310" height="306" alt="image" src="https://github.com/user-attachments/assets/d55d77a6-ffab-4282-a670-84790848df85" />
+
+***
 
 **Dylan**
 
@@ -40,6 +44,8 @@ Wat is niet gelukt:
 <img width="1054" height="327" alt="image" src="https://github.com/user-attachments/assets/914d0a72-991c-45f9-8022-7fd7400fe72c" />
 <img width="183" height="312" alt="image" src="https://github.com/user-attachments/assets/58b8d345-e276-4e84-a935-62f764b82b69" />
 
+***
+
 **Vash**
 
 Vandaag:
@@ -47,6 +53,8 @@ Vandaag:
 
 Wat is niet gelukt:
 * Object interaction sound effects zijn nog niet klaar om te gebruiken
+
+***
 
 **Wessel**
 
@@ -59,6 +67,8 @@ Wat is niet gelukt:
 <img width="818" height="184" alt="image" src="https://github.com/user-attachments/assets/92cdcb1e-6c1f-4bd4-af58-31a6bef52e8b" />
 <img width="874" height="363" alt="image" src="https://github.com/user-attachments/assets/6532782e-ca9d-472d-ab40-0abd406673fc" />
 
+***
+
 **Wies**
 
 Vandaag:
@@ -67,6 +77,8 @@ Vandaag:
 
 Wat is niet gelukt
 * Ik wou nog prop concepten verder gaan maken voor level design, maar had daar niet genoeg tijd voor. Dus ik ga verder op maandag. 
+
+***
 
 **Olseia**
 
@@ -92,6 +104,8 @@ Niet gelukt:
 * Had nog geen tijd voor PowerPoint 
 <img width="600" height="526" alt="image" src="https://github.com/user-attachments/assets/e0dcd57c-2a37-47e3-b5de-7ebb8cadfa37" />
 
+***
+
 **Wies**
 
 Vandaag:
@@ -105,6 +119,8 @@ Ik wilde ook het prop design afronden, maar daar had ik niet genoeg tijd voor. D
 <img width="420" height="660" alt="image" src="https://github.com/user-attachments/assets/696cbdeb-1bf7-4586-a50f-56b51c0292cc" />
 <img width="420" height="660" alt="image" src="https://github.com/user-attachments/assets/eb82f073-01e9-4d80-a326-637e56f18cd3" />
 
+***
+
 **Jilenko**
 
 Vandaag:
@@ -114,6 +130,8 @@ Vandaag:
 Wat is niet gelukt
 * Eigenlijk was alles wel gelukt en op schema vandaag, ik maak de texture verder af voor de komende dagen.
 <img width="633" height="675" alt="image" src="https://github.com/user-attachments/assets/52ba5c94-17ce-4151-bf2a-ecf1f595e0e8" />
+
+***
 
 **Wessel**
 
@@ -125,11 +143,15 @@ Vandaag:
 Wat is niet gelukt
 * Visual sheet maken voor BP_MoveableActor
 
+***
+
 **Dylan**
 
 Vandaag:
 * Verder aan documatie
 * Merge request feedback gegeven
+
+***
 
 **Vash**
 
@@ -138,6 +160,8 @@ Vandaag:
 
 niet gelukt
 * sfx voor object interaction (niet gelukt door focus op het rigging gedeelte
+
+***
 
 **Isaac**
 
@@ -155,12 +179,16 @@ Vandaag:
 Niet gelukt
 * Alles ging wel prima eigenlijk 
 
+***
+
 **Olesia**
 
 Vandaag:
 * Presentatie van visualizatie
 * Texturing voor path proef
 * idle animation sketch
+
+***
 
 **Vash**
 
@@ -169,6 +197,8 @@ Vandaag:
 
 niet gelukt
 * Niet echt tijd voor de sfx gehaad
+
+***
 
 **Wies**
 
@@ -180,6 +210,8 @@ Niet gelukt
 * Clickable object design afmaken en inleveren
 * Werken aan Rune design concepten
 
+***
+
 **Isaac**
 
 Vandaag:
@@ -190,6 +222,8 @@ Niet gelukt:
 * Player movement
 * alle feedback verwerken in de wiki
 
+***
+
 **Wessel**
 
 Vandaag:
@@ -198,6 +232,8 @@ Vandaag:
 
 Niet gelukt:
 * Visual sheet voor MovableObject
+
+***
 
 **Dylan**
 

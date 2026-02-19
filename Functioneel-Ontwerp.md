@@ -113,4 +113,4 @@ Animaties zijn langzaam en vloeiend. Rotaties en bewegingen moeten duidelijk lee
 
 Ook de UI volgt dezelfde stijlrichtlijnen. Er worden dunne lijnen, geometrische kaders en minimalistische iconen gebruikt. De interface mag de sfeer van de game niet verstoren, maar moet deze juist versterken.
 
-<img width="750" height="281" alt="image" src="https://github.com/user-attachments/assets/9bf3ef01-6458-4a36-bceb-9d32a5c136b8" />
+<img width="573" height="471" alt="image" src="https://github.com/user-attachments/assets/f670108c-6ed1-4654-adec-60c225623f1f" />

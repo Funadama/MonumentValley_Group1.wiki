@@ -92,14 +92,18 @@ Example:
 <img width="239" height="162" alt="image" src="https://github.com/user-attachments/assets/2b2becc0-3ba9-4787-a2fd-52c0a71d019d" />
 
 
-
-## 7. Extra's
+## 8. Extra's
+* Collapsed nodes | Never use them.
 * Macros | Only if it can't be a function.
 * Sequence nodes | Try not to use them, only if necessary (Don't use them for code cleanup).
-* Collapsed nodes | Never use them.
 
 Example:
 
 <img width="508" height="198" alt="image" src="https://github.com/user-attachments/assets/f5c704a8-0575-441b-9f72-fb3869a635b4" />
 <img width="385" height="198" alt="image" src="https://github.com/user-attachments/assets/74456ad9-a96d-4d6b-b9db-29ce6c716a94" />
 
+* Functions should always end with an return node
+
+Example:
+
+<img width="750" height="181" alt="Example" src="https://github.com/user-attachments/assets/d66f7c5c-a6c8-460d-b045-c79b2c399ddc" />

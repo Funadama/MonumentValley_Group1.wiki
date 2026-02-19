@@ -1,6 +1,6 @@
 Hier laat iedereen per dag zien wat er die dag is gemaakt, soms met een screenshot als bewijs of verduidelijking. Ook geven we aan wanneer iets die dag niet is gelukt.
 
-## 13/02/2026
+## 13/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
 
 **Isaac**
 
@@ -90,7 +90,7 @@ Vandaag:
 ![Loop_animatie_](https://github.com/user-attachments/assets/3e442f3e-8185-4113-8cdb-897275fb6219)
 <img width="732" height="548" alt="image" src="https://github.com/user-attachments/assets/ede75e7e-9634-4646-ab01-162fdf14b34a" />
 
-## 16/02/2026
+## 16/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
 
 **Olesia**
 
@@ -171,7 +171,7 @@ Vandaag:
 * Documentatie geschreven
 * Verder aan de A*
 
-## 18/02/2026
+## 18/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
 
 **Jilenko**
 
@@ -248,4 +248,4 @@ Vandaag:
 Niet gelukt:
 * Meeting met Erwin in wiki kunnen zeten.
 
-## 19/02/2026
+## 19/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)

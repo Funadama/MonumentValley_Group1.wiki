@@ -87,7 +87,7 @@ The lines between nodes should be clear for other developers and should immediat
 Example:
 
 <img width="165" height="162" alt="image" src="https://github.com/user-attachments/assets/511c0be8-953d-42ba-9859-847c02d47b7c" />
-<img width="192" height="181" alt="image" src="https://github.com/user-attachments/assets/f347508b-98d9-4fc2-841c-ba7334493482" />
+<img width="239" height="162" alt="image" src="https://github.com/user-attachments/assets/2b2becc0-3ba9-4787-a2fd-52c0a71d019d" />
 
 
 

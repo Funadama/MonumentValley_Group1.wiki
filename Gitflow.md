@@ -60,6 +60,11 @@ How to Test:
 - Only after approval, merge into `develop`.  
 - **Release branches** are created weekly from `develop`. All changes in that sprint go into the release.
 
+### Code Review
+
+- The code reviewer checks all changed files to ensure that all the [Code Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Code-Conventions) and Git Flow conventions are correctly implemented. If not, they comment on the merge request to have it fixed.  
+- When something is wrong in a file, they leave a comment on the file via “Files changed.”  
+- When the review is finished, it’s sent back, and the assignee must fix the issues and request a new review afterward.
 ---
 
 ## 5. Commits

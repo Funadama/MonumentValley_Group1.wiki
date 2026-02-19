@@ -77,7 +77,7 @@ De User Interface ondersteunt de gameplay zonder de speler af te leiden van de o
 
 **HomeMenu**
 
-Het HomeMenu is het eerste scherm dat de speler ziet bij het opstarten van de game. Hier kan de speler het spel starten, een level selecteren of de instellingen aanpassen. De opbouw van dit scherm moet eenvoudig en overzichtelijk zijn, zodat de speler meteen begrijpt waar hij moet klikken.
+Het HomeMenu is het eerste scherm dat de speler ziet bij het opstarten van de game. Hier kan de speler het spel starten. De opbouw van dit scherm moet eenvoudig en overzichtelijk zijn, zodat de speler meteen begrijpt waar hij moet klikken.
 
 Het design van het menu volgt dezelfde visuele stijl als de game: strakke lijnen, geometrische vormen en rustige kleuren. De knoppen zijn duidelijk zichtbaar, maar niet te dominant. Het menu moet professioneel en rustig aanvoelen.
 

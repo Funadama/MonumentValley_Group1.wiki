@@ -66,6 +66,10 @@ How to Test:
 
 - Each commit must include a **description of what you did**.
 
+Example:
+```
+Fixed missing categories, and spelling mistakes
+```
 ---
 
 ## 6. Trello Integration

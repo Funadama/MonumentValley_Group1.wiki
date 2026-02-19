@@ -44,20 +44,15 @@ After resolving them, they must always test the project in Unreal to confirm eve
 
 All assets follow a structured production route before being implemented into the game:
 
-```
-Concept → Lead Artist Approval → Production (3D / UI / VFX)
-→ Unreal Implementation → Testing → Lead Artist Approval → Merge into develop branch
-```
+`Concept → Lead Artist Approval → Production (3D / UI / VFX)→ Unreal Implementation → Testing → Lead Artist Approval → Merge into develop branch`
+
 Depending on the asset type, the production phase may include modeling, UV unwrapping, texturing, rigging and animation.
 
 ## Character Asset Pipeline [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 **Character Route**
 
-```
-Concept → Lead Artist Approval → 3D Modeling → UV Unwrapping → Texturing 
-→ Rigging → Animation → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch
-```
+`Concept → Lead Artist Approval → 3D Modeling → UV Unwrapping → Texturing → Rigging → Animation → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch`
 
 For character assets, the process begins with concept development. The character design and visual direction are created and reviewed by the Lead Artist. Only after approval does production begin.
 
@@ -73,10 +68,7 @@ The asset is tested in the Unreal Editor and in a build. The Lead Artist perform
 
 **Environment Route**
 
-```
-Concept → Lead Artist Approval → 3D Modeling → UV Unwrapping → Texturing 
-→ Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch
-```
+`Concept → Lead Artist Approval → 3D Modeling → UV Unwrapping → Texturing → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch`
 
 The environment production starts with a 2D level concept created and approved by the Lead Artist.
 
@@ -90,10 +82,7 @@ The level is tested in the Unreal Editor and in a build. After visual and techni
 
 **UI Route**
 
-```
-Concept → Lead Artist Approval → UI Design → Implementation in Unreal 
-→ Testing → Lead Artist Approval → Merge into develop branch
-```
+`Concept → Lead Artist Approval → UI Design → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch`
 
 The UI process starts with designing the main menu, logo, typography and interactive buttons. The visual style is approved by the Lead Artist before implementation.
 
@@ -105,10 +94,7 @@ The UI is tested in the Editor and in a build to ensure readability, usability a
 
 **VFX Route**
 
-```
-Concept → Lead Artist Approval → VFX Creation → Implementation in Unreal 
-→ Testing → Lead Artist Approval → Merge into develop branch
-```
+`Concept → Lead Artist Approval → VFX Creation → Implementation in Unreal → Testing → Lead Artist Approval → Merge into develop branch`
 
 The VFX process starts with defining the visual intention of the effect. The style, intensity and purpose of the effect (for example snow particles in a winter environment) are discussed and approved by the Lead Artist to ensure consistency with the overall visual direction.
 

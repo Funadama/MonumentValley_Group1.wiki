@@ -106,6 +106,23 @@ The VFX is tested in the Unreal Editor and in a build to ensure correct performa
 
 After approval, the VFX asset is merged into the develop branch.
 
+## SFX Pipeline
+
+**SFX Route**
+
+`SFX request → SFX Creation → Lead Art/Dev Approval → Implementation in Unreal → Testing → Lead Art/Dev Approval → Merge into develop branch`
+
+The SFX process begins with the request of the needed sound for a certain action like: Footsteps for player when walking or Background music/Main theme.  Next is looking for a close enough sound in either an SFX sample library or through a DAW program(FL STUDIO), using MIDI instruments as its basis. 
+
+Once a base sample/instrument is chosen, Effects are added and the sound is tuned to mimic the requested sfx. The Lead Artist and Lead Dev is then in charge of approving the SFX. 
+
+(In terms of BG Music, Composition is done by starting out with a Melody pattern before any Rhythm is added, then percussions, and after that as a final pass, accents are added. Once composition is done, the track is then mastered and EQ-ed)
+
+
+Once Approved, the SFX is then imported to Unreal 
+
+(Research needed for further steps like getting it to work along with aninations for the SFX) 
+
 # Roles & Responsibilities [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 
 **Olesia – Lead Artist / Concept Artist**

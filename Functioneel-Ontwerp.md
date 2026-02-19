@@ -72,15 +72,45 @@ https://github.com/user-attachments/assets/cb45f737-a77b-4e64-b5b7-9294ebb44978
 ---
 
 ## 3. User Interface (UI)
-- UI Types: Pauze, HomeMenu, Loading Screen
 
-Concept Art:
+De User Interface ondersteunt de gameplay zonder de speler af te leiden van de omgeving. Het doel van de UI is om duidelijk, minimalistisch en intuïtief te zijn. De interface moet logisch aanvoelen en visueel aansluiten bij de architecturale stijl van de game.
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/7baf3079-a505-4eb6-b406-5a1a09669c58" />
+**HomeMenu**
+
+Het HomeMenu is het eerste scherm dat de speler ziet bij het opstarten van de game. Hier kan de speler het spel starten, een level selecteren of de instellingen aanpassen. De opbouw van dit scherm moet eenvoudig en overzichtelijk zijn, zodat de speler meteen begrijpt waar hij moet klikken.
+
+Het design van het menu volgt dezelfde visuele stijl als de game: strakke lijnen, geometrische vormen en rustige kleuren. De knoppen zijn duidelijk zichtbaar, maar niet te dominant. Het menu moet professioneel en rustig aanvoelen.
+
+**Pauze Menu**
+
+Tijdens het spelen kan de speler het spel pauzeren. Het Pauze menu verschijnt als een semi-transparante overlay boven het level. Dit zorgt ervoor dat de speler nog steeds de spelomgeving ziet, maar duidelijk merkt dat het spel tijdelijk is gestopt.
+
+In dit menu kan de speler verder spelen, het level opnieuw starten of teruggaan naar het hoofdmenu. De vormgeving blijft minimalistisch en consistent met de rest van de game. De nadruk ligt op leesbaarheid en gebruiksgemak.
+
+**Loading Screen**
+
+Het Loading Screen wordt gebruikt tussen levels of bij het laden van een nieuwe scène. Dit scherm zorgt voor een vloeiende overgang zonder de speler uit de sfeer te halen.
+
+De animatie moet subtiel en rustig zijn, bijvoorbeeld een langzaam bewegend geometrisch element dat past bij de architectuur van de game. Het doel is om wachttijd aangenaam te maken en de visuele stijl consistent te houden.
+
+**Concept Art:**
+
+<img width="813" height="275" alt="image" src="https://github.com/user-attachments/assets/afe9aabe-99bd-4c6a-ab8f-dad61ce9009e" />
+
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/7baf3079-a505-4eb6-b406-5a1a09669c58" />
 
 ---
 
 ## 4. Art & Style Guidelines
 
+De visuele stijl van Valley of Monument is gebaseerd op minimalistische architectuur en geometrische composities. De wereld moet surrealistisch aanvoelen, maar tegelijk helder en overzichtelijk blijven. De speler mag nooit visueel overweldigd worden.
+
+De vormen in de game zijn strak en symmetrisch. We gebruiken veel geometrische figuren zoals driehoeken, cirkels en rechthoeken. Trappen, bogen en platforms vormen samen architecturale constructies die optische illusies mogelijk maken. Alles heeft een duidelijke structuur en balans.
+
+De kleuren zijn zacht en harmonieus. Denk aan pastelkleuren, warme beige- en zandtinten met subtiele gouden of bronzen accenten. Felle of verzadigde kleuren worden vermeden. Kleur wordt functioneel ingezet, bijvoorbeeld om interactieve objecten licht te benadrukken.
+
+Animaties zijn langzaam en vloeiend. Rotaties en bewegingen moeten duidelijk leesbaar zijn en mogen nooit abrupt aanvoelen. De overgang tussen staten (bijvoorbeeld wanneer een platform draait) moet natuurlijk en elegant verlopen.
+
+Ook de UI volgt dezelfde stijlrichtlijnen. Er worden dunne lijnen, geometrische kaders en minimalistische iconen gebruikt. De interface mag de sfeer van de game niet verstoren, maar moet deze juist versterken.
 
 <img width="750" height="281" alt="image" src="https://github.com/user-attachments/assets/9bf3ef01-6458-4a36-bceb-9d32a5c136b8" />

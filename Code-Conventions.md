@@ -55,7 +55,7 @@ Math that doesn’t get changed
   - Black = Comment inside comment
 
 ### Example:
-<img width="750" height="164" alt="image" src="https://github.com/user-attachments/assets/e55ac39d-cffc-4de0-bd81-c71e66839109" />)
+<img width="750" height="164" alt="image" src="https://github.com/user-attachments/assets/e55ac39d-cffc-4de0-bd81-c71e66839109" />
 
 
 ## 5. Lines Between Nodes
@@ -63,11 +63,11 @@ The lines between nodes should be clear for other developers and should immediat
 
 **Good example:**
 
-<img width="750" height="214" alt="image" src="https://github.com/user-attachments/assets/29a3a7d6-ad30-4a5d-beb6-06e827a530d5" />)
+<img width="750" height="214" alt="image" src="https://github.com/user-attachments/assets/29a3a7d6-ad30-4a5d-beb6-06e827a530d5" />
 
 **Bad example:**
 
-<img width="500" height="320" alt="image" src="https://github.com/user-attachments/assets/ba26b9c6-0d77-446f-9a7a-84efa0f29f4f" />)
+<img width="500" height="320" alt="image" src="https://github.com/user-attachments/assets/ba26b9c6-0d77-446f-9a7a-84efa0f29f4f" />
 
 ## 5. Event Dispatchers
 * Event Dispatchers should always start with 'On'.

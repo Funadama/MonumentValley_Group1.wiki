@@ -84,3 +84,26 @@ Als Scrum Master had ik de artists herinnerd om story points voor elke todo in t
 Besproken over de stijl en het kleurenpalet van de sheets. We hebben besloten: naam links onder, titel boven, achtergrond wit, text wit, hoofdkleur grijs, met afgeronde hoeken.
 
 ***
+
+## 18/02/2026
+### Meeting: Feedback vragen over trello en onzo git documentatie
+**Members**
+> Ewrin, Isaac en Dylan
+We hebben onze Trello-board laten zien aan Erwin. Hij gaf aan dat sommige user stories nog niet specifiek genoeg waren. Bij de UI user story wilde hij bijvoorbeeld liever aparte user stories zien voor het startmenu, loading screen en pause screen, in plaats van alles in een user Story te combineren.
+Hij wilt ook graag screenshots zien per sprint/week van de trello in de agile planning
+
+Ook gaf hij feedback op onze button-user story. Het “triggeren van events” vond hij te vaag geformuleerd. Hij adviseerde om duidelijk te beschrijven wat er precies gebeurt wanneer een event wordt getriggerd om hiervoor een aparte user story aan te maken.
+
+Daarnaast vertelde Erwin dat het verstandig is om een Definition of Done toe te voegen aan onze to-do’s, in combinatie met de pipeline. Zo is duidelijk wanneer een taak echt afgerond is.
+
+We moeten ook meer documentatie schrijven over specifieke art-richtlijnen, zoals resolutie, schaal en het gridsysteem (bijvoorbeeld dat 1 unit gelijk staat aan 1m x 1m x 1m).
+
+Erwin heeft zijn [GitHub](https://github.com/erwinhenraat/Galactic_Ricochet) met ons gedeeld voor referentie, zodat we kunnen zien hoe we onze wiki beter en overzichtelijker kunnen inrichten.
+
+Verder legde hij uit hoe we tests beter kunnen voorbereiden, bijvoorbeeld met een vragenlijst en duidelijke video-opnames van de testmomenten.
+
+Onze pipeline vond hij op zich goed, maar hij wil meer concrete voorbeelden zien van elke stap in het proces en hoe de volledige route van niets naar Unreal Engine eruitziet. Hij wou ook dat de randvoorwaarden en testcriteria naar DoD gaat.
+
+Ook de Functioneel ontwerp concreter maken en veel voorbeelden er in doen.
+
+Tot slot gaf hij als tip om op grotere wiki-pagina’s navigatielinks te plaatsen, zodat je snel terug kunt naar het begin van de pagina.

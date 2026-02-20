@@ -427,7 +427,7 @@ Vandaag:
 * clickable object design afmaken
 * bespreken waar ik verder kan werken
 
-## 20/02/2026
+## 20/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
 
 **Dylan**
 
@@ -461,7 +461,7 @@ Vandaag:
 
 **Wies**
 
-Gisteren:
+Vorige keer:
 * Gewerkt aan (button) clickable prop design en afgemaakt
 * Gewerkt aan 3D modellen van props (gears) voor level design.
 
@@ -474,7 +474,7 @@ Vandaag:
 
 **Olesia**
 
-Gisteren 
+Vorige keer:
 * PowerPoint afmaken voor de sprint
 * idle animatie reference afgemaak
 * verder gewerkt aan Pipeline
@@ -489,21 +489,21 @@ Vandaag:
 
 **Vash**
 
-Gisteren
+Vorige keer:
 * Animaties gepolished en sfx gemaakt
 
-vandaag
+vandaag:
 * Taken verdelen en bespreken met art team over volgende stapen en prio
 
 ***
 
 **Jilenko**
 
-Gisteren
+Vorige keer:
 * Gewerkt aan de lever texture
 * De player texture slightly aangepast
 
-Vandaag
+Vandaag:
 * Taken verdeeld en een meeting gehad erover, en in de trello zetten
 * Wat kleine texture related dingen geschreven voor de wiki
 

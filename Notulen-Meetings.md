@@ -1,5 +1,5 @@
 Hier staan alle meetings die we hebben gedaan.
-## 9/02/2026
+## 9/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
 
 ### Meeting: Opzet van het project
 
@@ -35,7 +35,7 @@ Het personageconcept is gebaseerd op een low-poly 3D-model voor een mobile game.
 
 ***
 
-## 12/02/2026
+## 12/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
 
 ### Meeting: Vragen lijst vragen aan erwin
 **Members**
@@ -62,7 +62,7 @@ hebben ook een iedee gekregen hoe we goed ons werkproces kunnen laten zien. hier
 
 ***
 
-## 16/02/2026 
+## 16/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
 
 ### Meeting: Reminder artists todo's en pipeline
 
@@ -82,7 +82,7 @@ Besproken over de stijl en het kleurenpalet van de sheets. We hebben besloten: n
 
 ***
 
-## 18/02/2026
+## 18/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
 
 ### Meeting: Feedback vragen over trello en onzo git documentatie
 
@@ -108,7 +108,7 @@ Ook de Functioneel ontwerp concreter maken en veel voorbeelden er in doen.
 
 Tot slot gaf hij als tip om op grotere wiki-pagina’s navigatielinks te plaatsen, zodat je snel terug kunt naar het begin van de pagina.
 
-## 20/02/2026
+## 20/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
 
 ***
 

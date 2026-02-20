@@ -112,7 +112,8 @@ Tot slot gaf hij als tip om op grotere wiki-pagina’s navigatielinks te plaatse
 
 ***
 
-### Meeting: Sprint 3 Debriefing
+### Meeting: Sprint 1 Debriefing
+
 **Members**
 > Isaac, Dylan, Wessel, Jilenko, Vash, Olesia, Wies
 

@@ -7,3 +7,13 @@ Omdat de logica in een component zit, kan je die op meerdere triggering objects 
 
 ## Deur/Portal
 De speler kan door de deur/Portal lopen en wordt geteleporteerd naar de andere deur die aan de originele deur/Portal gekoppeld is. De deur/Portal heeft ook de component om andere actors te activeren, waardoor er een event kan worden getriggerd wanneer de speler erdoorheen loopt.
+
+<h2>MovableActor</h2>
+De MovableActor is een actor waarmee de speler kan interacteren en naar links/rechts of boven/onder kan slepen afhankelijk van hoe het ingesteld staat. <br><br>
+
+Visual sheet:
+<img alt="VS_MovableObject" src="https://github.com/user-attachments/assets/f700ef0f-cffe-45b9-b6cd-82d4913d425b" />
+
+
+<h4>Gebruikte bronnen voor vector wiskunde</h4>
+[Link naar Forum Post](https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector)

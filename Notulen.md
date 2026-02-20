@@ -2,11 +2,18 @@
 Hier word verteld per sprint welke user stories geplanned zijn. en changes die we maken.
 
 ## Sprint 1
+
 Voor de eesrte sprint willen wij maken.
+
 * Interaction
 * Player movement
 ## Sprint 2
-Dit word ingevulled tijdens de tweede sprint planning
+
+Na de sprint review is het team gaan zitten om te bespreken op welke user stories we de nieuwe prioriteiten gaan maken, dit is wat eruit is gekomen
+
+* We gaan meer focus leggen op de environment en level design zodat de optische illusies een grotere impact hebben op de game.
+* We gaan de finishing touches afmaken op de player movement.
+* We gaan de art voor het interacteren met de wereld in de game implementeren.
 
 # Sprint review
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.

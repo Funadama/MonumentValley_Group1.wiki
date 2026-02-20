@@ -40,6 +40,7 @@ Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We
 * Prioriteit bepalen binnen de user stories (welke zijn het belangrijkst om eerst op te pakken?).
 * Een duidelijk voorbeeld hebben van hoe de presentatie eruit moet zien.
 * Een beter en concreet voorbeeld van hoe we Trello en GitHub optimaal kunnen gebruiken en inrichten.
+* willen graag een tweede beeldscherm
 
 **Wat willen we niet meer doen:**
 * We hebben niet goed voorbereid hoe we de presentatie willen presenteren.

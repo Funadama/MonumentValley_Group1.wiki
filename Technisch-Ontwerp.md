@@ -18,4 +18,5 @@ Visual sheet:
 <img alt="VS_MovableObject" src="https://github.com/user-attachments/assets/f700ef0f-cffe-45b9-b6cd-82d4913d425b" />
 
 <h4>Gebruikte bronnen voor vector wiskunde</h4>
-https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector
+
+[Link naar MathWorks.com forum post](https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector)

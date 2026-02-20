@@ -426,3 +426,97 @@ Vorige keer:
 Vandaag:
 * clickable object design afmaken
 * bespreken waar ik verder kan werken
+
+## 20/02/2026
+
+**Dylan**
+
+Vorige keer:
+* Documentatie van pipeline, user testing Verder geschreven
+* Videos gemaakt voor de presentatie
+* QoL features toe gevoegt aan de documentatie
+
+Vandaag:
+* Sprint 1 presentatie
+* documentatie van sprint planing, retrospective en meetings
+* Neiuwe to dos maken
+* Inplementing node conections met movable objects
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Gifs maken voor presentatie
+* Manier gevonden om Blender FBX files te kunnen importeren zonder Import errors bij het builden
+* Showcase map afgemaakt
+* Android building werkend maken voor Felis
+
+Vandaag:
+* Sprint review
+* Meetings voor sprint planning
+* Visual sheets/technocal documentation voor Rotatable-/MovableActors afmaken
+
+***
+
+**Wies**
+
+Gisteren:
+* Gewerkt aan (button) clickable prop design en afgemaakt
+* Gewerkt aan 3D modellen van props (gears) voor level design.
+
+Vandaag:
+* Sprint review 1 doen
+* Meeting na feedback van sprint review
+* Verder werken aan UV-unwrappen en modellen van gears in Blender
+
+***
+
+**Olesia**
+
+Gisteren 
+* PowerPoint afmaken voor de sprint
+* idle animatie reference afgemaak
+* verder gewerkt aan Pipeline
+* android-studio-panda en unreal klaar maken en instaleren met de hulp van Wessel
+
+Vandaag:
+* Taken verdelen en in trello zetten voor volgende sprint
+* lowpoly control van props
+* Bespreken over volgende sprint met art team wat onze volgende stapen zijn
+
+***
+
+**Vash**
+
+Gisteren
+* Animaties gepolished en sfx gemaakt
+
+vandaag
+* Taken verdelen en bespreken met art team over volgende stapen en prio
+
+***
+
+**Jilenko**
+
+Gisteren
+* Gewerkt aan de lever texture
+* De player texture slightly aangepast
+
+Vandaag
+* Taken verdeeld en een meeting gehad erover, en in de trello zetten
+* Wat kleine texture related dingen geschreven voor de wiki
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge request feedback gegeven
+* Feedback van de documentatie verwerkt
+* Verder gewerkt aan movement
+
+Vandaag:
+* Presentatie sprint review
+* Sprint retrospective
+* Werken aan player movement

@@ -12,11 +12,23 @@ De speler kan door de deur/Portal lopen en wordt geteleporteerd naar de andere d
 De MovableActor is een actor waarmee de speler kan interacteren en naar links/rechts of boven/onder kan slepen afhankelijk van hoe het ingesteld staat. <br><br>
 
 In de Config van de actor kan je aangeven welke richting je de speler in wilt laten gaan, hoeveel stappen je naar voren of achter wilt gaan en hoe groot deze stappen zijn (default is 100). <br>
-<img width="590" height="174" alt="image" src="https://github.com/user-attachments/assets/d059f4c4-c09f-4732-894a-97e114bd603c" />
+![Config of MovableActor](https://github.com/user-attachments/assets/d059f4c4-c09f-4732-894a-97e114bd603c)
 
 Visual sheet:
-<img alt="VS_MovableObject" src="https://github.com/user-attachments/assets/f700ef0f-cffe-45b9-b6cd-82d4913d425b" />
+<!-- jank as fuck way to have a clickable image that opens itself up in another tab, I am not sorry -->
+
+[![wee](https://github.com/user-attachments/assets/515c0e5c-13bb-4677-ac61-4526f567f66a)](https://github.com/user-attachments/assets/515c0e5c-13bb-4677-ac61-4526f567f66a)
 
 <h4>Gebruikte bronnen voor vector wiskunde</h4>
 
 [Link naar MathWorks.com forum post](https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector)
+
+<h3>RotatableActor</h3>
+De RotatableActor is een actor waarmee de speler kan interacteren en om een ingestelde as kan draaien (Roll, Pitch of Yaw)
+
+In de Config kan je aanpassen om welke as de actor draait en hoeveel graden elke stap is waar de actor naar terug draait wanneer hij losgelaten wordt.<br>
+![Config tab of the RotatableActor](https://github.com/user-attachments/assets/4e22982a-6084-47bb-8bf0-f8415f6694ab)
+
+Visual Sheet:
+
+[![wee](https://github.com/user-attachments/assets/e598e655-fa2c-45b5-807b-0edea47e621f)](https://github.com/user-attachments/assets/e598e655-fa2c-45b5-807b-0edea47e621f)

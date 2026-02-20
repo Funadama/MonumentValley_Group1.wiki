@@ -110,6 +110,8 @@ Tot slot gaf hij als tip om op grotere wiki-pagina’s navigatielinks te plaatse
 
 ## 20/02/2026
 
+***
+
 ### Meeting: Sprint 3 Debriefing
 **Members**
 > Isaac, Dylan, Wessel, Jilenko, Vash, Olesia, Wies

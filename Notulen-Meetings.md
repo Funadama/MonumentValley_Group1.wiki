@@ -107,3 +107,16 @@ Onze pipeline vond hij op zich goed, maar hij wil meer concrete voorbeelden zien
 Ook de Functioneel ontwerp concreter maken en veel voorbeelden er in doen.
 
 Tot slot gaf hij als tip om op grotere wiki-pagina’s navigatielinks te plaatsen, zodat je snel terug kunt naar het begin van de pagina.
+
+## 20/02/2026
+
+### Meeting: Sprint 3 Debriefing
+**Members**
+> Isaac, Dylan, Wessel, Jilenko, Vash, Olesia, Wies
+
+We hebben de debriefing gedaan over de sprint review, waar we het gehad hebben over de prioriteiten en wat er nog moet gebeuren. De focus gaat vooral liggen op de environment, player movement en level design van de game voor volgende sprint.
+
+De begeleiders zeiden ook bij de sprint dat we de assets die we niet voor die sprint hebben gemaakt, ook moeten laten zien. En het product/build als eerste laten zien in de presentatie. Ze wouden ook meer zien van de "illusies" en de interactions in de game.
+
+Bij de presentatie hadden we ook wat feedback gekregen over de presentatie zelf, waaronder onszelf voorstellen aan het begin van de presentatie.
+Ook moeten we beter voorbereiden/bespreken wie wat doet bij de presentatie.

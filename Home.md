@@ -2,7 +2,7 @@
 
 Meshes should have no N-Gons ( Faces with more than 4 points of connection ( 5 verticies on one face and above)). Make sure there are no N-Gons on the mesh before export.
 
-<img width="440" height="280" alt="image" src="https://github.com/user-attachments/assets/d5c314e1-f3bb-43da-acc1-f933e400b4b9" />
+![N-gon-to-quad](https://github.com/user-attachments/assets/d3695fb5-a6de-4205-b0f7-ac065c9c6f3a)
 
 ## 2. Polycount
 

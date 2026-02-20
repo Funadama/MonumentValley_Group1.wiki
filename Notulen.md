@@ -19,8 +19,8 @@ Na de sprint review is het team gaan zitten om te bespreken op welke user storie
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.
  
 ## Sprint 1
-Hier is onze sprint 1 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/g/personal/33431_ma-web_nl/IQAFqPVGd9AfS4fsg6932tkVATc92X6mLIJvu4kPTQ8dnyg?e=mGyojr&nav=eyJzSWQiOjI3MSwiY0lkIjoxNjY0NzU2MDYyfQ)
-[Sprint 1 Debriefing](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings#meeting-sprint-1-debriefing)
+* Hier is onze sprint 1 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/g/personal/33431_ma-web_nl/IQAFqPVGd9AfS4fsg6932tkVATc92X6mLIJvu4kPTQ8dnyg?e=mGyojr&nav=eyJzSWQiOjI3MSwiY0lkIjoxNjY0NzU2MDYyfQ)
+* Hier onze [Sprint 1 Debriefing](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings#meeting-sprint-1-debriefing)
 
 # Sprint retro
 Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We bespreken wat goed ging, wat beter kan en welke verbeteringen we willen doorvoeren. De focus ligt op processen en systemen buiten de game zelf, zodat we als team efficiënter en effectiever kunnen samenwerken in de volgende sprint.

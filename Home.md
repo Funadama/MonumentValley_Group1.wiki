@@ -1,13 +1,13 @@
-# NO N-GONS
+## 1. NO N-GONS
 
 Meshes should have no N-Gons ( Faces with more than 4 points of connection ( 5 verticies on one face and above)). Make sure there are no N-Gons on the mesh before export.
 
-# Polycount
+## 2. Polycount
 
 Small props should have the least amount of polygons possible no more than 150 tris especially for props that will be duplicated repeatedly
 Larger props like the towers should have no more than 3500 (preferable around 1000 or less per separate sections)
 
-# Exporting
+## 3. Exporting
 
 Use FBX
 Make sure that origin points are placed logically, like on the bottom corner of a mesh or the at the center of the base. 
@@ -15,7 +15,7 @@ Movable objects should be exported per object and set to the world origin (Have 
 In the geometry tab while exporting, make sure smoothing is set to SMOOTHING GROUPS. 
 Then export.
 
-# Texturing
+## 4. Texturing
 
 Texture sizes should be 2048x2048, and for smaller props 1024x1024. 
 UV-Unwrapping should be done with minimal stretching and maximum space usage in mind (use all the space on the uv!)

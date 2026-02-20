@@ -175,6 +175,7 @@ Once Approved, the SFX is then imported to Unreal
 # Lead Artist [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Pipeline)
 Before any asset is merged into the develop branch, the Lead Artist verifies:
 
+* Checks the art if it follows the [Art Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Art-Conventions)
 * Visual consistency with the style guide
 * Correct scale and proportions
 * Proper material setup

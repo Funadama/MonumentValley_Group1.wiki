@@ -520,3 +520,74 @@ Vandaag:
 * Presentatie sprint review
 * Sprint retrospective
 * Werken aan player movement
+
+## 02/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+
+**Isaac**
+
+Vorige keer:
+* Presentatie sprint review
+* Sprint retrospective
+* Verder gewerkt aan movement
+
+Vandaag:
+* Werken aan player movement
+* ToDo's verzinnen
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Sprint review
+* Meetings voor sprint planning
+* Visual sheets/technical documentation voor Rotatable-/MovableActors afmaken
+
+Vandaag:
+* Ervoor zorgen dat de valid path geüpdated wordt wanneer je een actor roteert of beweegt
+
+***
+
+**Olesia**
+
+Vorige keer:
+* Taken verdelen en in trello zetten voor volgende sprint
+* lowpoly control van props
+* Bespreken over volgende sprint met art team wat onze volgende stapen zijn
+
+Vandaag:
+* Documentatie invullen van GA (als het af is, stuuk ik het)
+* Als er models klaar zijn, ga ik UV en texturen
+
+***
+
+**Vash**
+
+Vorige keer:
+* Sprint Review
+* Meetings
+* Player Idle and Walk animation af
+
+Vandaag:
+* werken aan 2de level design
+* helpen met de props modellen
+
+***
+
+**Dylan**
+
+Vorige keer:
+* Presentatie sprint review
+* Sprint retrospective
+* to dos voor sprint 2 gemaakt
+* documentatie van sprint review en retro
+
+Vandaag:
+* Daily Notulen documenteren
+* 2de Level design
+* kijken naar interaction feedback
+
+## 04/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+
+## 05/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+## 06/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)

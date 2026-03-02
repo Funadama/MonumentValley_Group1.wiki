@@ -249,3 +249,6 @@ Niet gelukt:
 * Meeting met Erwin in wiki kunnen zeten.
 
 ## 19/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+## 20/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+## 02/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+

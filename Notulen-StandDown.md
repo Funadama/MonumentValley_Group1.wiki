@@ -298,8 +298,8 @@ vandaag:
 * SFX gemaakt voor object interaction
 * GIFS voor presentatie
 
-![Walkcycle](https://github.com/user-attachments/assets/ea620416-291b-41d4-ad8c-8cb3b86705d4)
-![Idle_gif](https://github.com/user-attachments/assets/c5dbf65a-9abf-4cc7-acd9-6e36a2e1fed2)
+![Walkcycle](https://github.com/user-attachments/assets/ebd43bff-0362-41ac-a0bb-f5342ce2b703)
+![Idle](https://github.com/user-attachments/assets/4eef44c1-e2dc-4354-8b55-c2c465d251c2)
 
 ## 20/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
 ## 02/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)

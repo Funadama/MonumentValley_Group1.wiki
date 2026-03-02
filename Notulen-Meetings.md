@@ -123,3 +123,19 @@ De begeleiders zeiden ook bij de sprint dat we de assets die we niet voor die sp
 
 Bij de presentatie hadden we ook wat feedback gekregen over de presentatie zelf, waaronder onszelf voorstellen aan het begin van de presentatie.
 Ook moeten we beter voorbereiden/bespreken wie wat doet bij de presentatie.
+
+## 02/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
+
+### Meeting: Basic interaction design**
+
+**Members**
+> Vash, Olesia, Jilenko en Dylan
+
+<img width="400" height="240" alt="image" src="https://github.com/user-attachments/assets/fbb646d5-e7db-4d9b-ae35-00cfc6170a09" />
+
+We gingen overlegen hoe we de design van de basic interaction gaan doen. het gaat nu een lamp zijn die 3 states hebben.
+* Uit: kan niet mee geinteract worden
+* Aan: kan geinteract worden
+* Interacting: speler is aan het interacten
+
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/b51c61c2-8a73-4163-9e66-70c99922881e" />

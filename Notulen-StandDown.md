@@ -297,6 +297,7 @@ vandaag:
 * Idle Animatie en walkcycle af.
 * SFX gemaakt voor object interaction
 * GIFS voor presentatie
+
 ![Walkcycle](https://github.com/user-attachments/assets/ea620416-291b-41d4-ad8c-8cb3b86705d4)
 ![Idle_gif](https://github.com/user-attachments/assets/c5dbf65a-9abf-4cc7-acd9-6e36a2e1fed2)
 

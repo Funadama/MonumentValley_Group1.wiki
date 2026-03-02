@@ -290,6 +290,10 @@ Vandaag:
 * gewerkt aan de aanpassingen voor de lever model, zodat ie wat groter lijkt en zodat hij op de muur kan
 * gewerkt aan de uv-unwrapping en texture van de lever, die biiijjna af is
 
+***
+
+**Vash**
+
 Niet Gelukt:
 * De lever texture helemaal afmaken
 
@@ -302,5 +306,88 @@ vandaag:
 
 ![Idle](https://github.com/user-attachments/assets/4eef44c1-e2dc-4354-8b55-c2c465d251c2)
 
+***
+
+**Isaac**
+
+Vandaag:
+* Merge request feedback gegeven
+* feedback verwerkt van de documentatie
+
+Niet gelukt:
+* Player movement afmaken
+
+<img width="728" height="407" alt="image" src="https://github.com/user-attachments/assets/a83d7bda-1037-43db-a190-971a514038c0" />
+
+***
+
+**Dylan**
+
+Vandaag:
+* Documentatie van pipeline, user testing Verder geschreven
+* Videos gemaakt voor de presentatie
+* QoL features toe gevoegt aan de documentatie
+
+Niet gelukt:
+* Art conventions page
+
 ## 20/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+
+**Vash**
+
+Vandaag:
+* Taken verdeeld
+* Art Prio voor de environment
+
+Niet gelukt:
+* Blockout van de 2de level
+
+***
+
+**Jilenko**
+
+Vandaag:
+* Sprint 1 en Meetings gehad over de taakverdeling voor de volgende sprint
+* Wat Texture related dingen geschreven voor de wiki
+
+Wat is er niet gelukt
+* Beginnen aan de Tower models, waar ik verder mee ga na de vakantie!
+
+***
+
+**Olesia**
+* Taken verdelen en in trello zetten voor volgende sprint
+* lowpoly control van props
+* Bespreken over volgende sprint met art team wat onze volgende stapen zijn
+* props verdelen per artist A en B
+
+***
+
+**Wies**
+
+Vandaag:
+* Gewerkt aan 3D modellen van props (gears) voor level design. En geUV-unwrapped. 
+* Sprint review gedaan
+* Prioriteiten besproken met de groep
+* Nieuwe taken verdeelt
+* Ik ben ook begonnen met het 3D modellen van pipes. 
+
+Niet gelukt:
+* Ik wou verder werken aan het modellen aan de props (pipes) maar ben niet super ver gekomen. 
+* Ik heb ook bijna alle props (gears) kunnen UV-Unwrappen. Maar helaas niet allemaal.
+
+***
+
+**Dylan**
+
+Vandaag:
+* Sprint review
+* Sprint Retro
+* Sprinte notulen geupdate
+* Documentatie
+* sprint planing
+
+Niet gelukt:
+* Wou aan een van de code task gaan werken maar documentatie duurde beetje lang
+
 ## 02/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)

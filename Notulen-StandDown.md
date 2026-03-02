@@ -299,6 +299,7 @@ vandaag:
 * GIFS voor presentatie
 
 ![Walkcycle](https://github.com/user-attachments/assets/ebd43bff-0362-41ac-a0bb-f5342ce2b703)
+
 ![Idle](https://github.com/user-attachments/assets/4eef44c1-e2dc-4354-8b55-c2c465d251c2)
 
 ## 20/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)

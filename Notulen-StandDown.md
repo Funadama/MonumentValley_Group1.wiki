@@ -249,6 +249,56 @@ Niet gelukt:
 * Meeting met Erwin in wiki kunnen zeten.
 
 ## 19/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+
+**Olesia**
+
+Vandaag:
+* PowerPoint afmaken voor de sprint
+* idle animatie reference afgemaak
+* verder gewerkt aan Pipeline
+* android-studio en unreal klaar maken en instaleren met de hulp van Wessel
+
+***
+
+**Wessel**
+
+Vandaag:
+* Gifs maken voor presentatie
+* Manier gevonden om Blender FBX files te kunnen importeren zonder Import errors bij het builden
+* Showcase map afgemaakt
+* Android building werkend maken voor Felis
+
+niet gelukt:
+* Visual sheet maken voor MovableObject 
+
+***
+
+**Wies**
+
+Vandaag:
+* gewerkt aan (button) clickable prop design en afgemaakt
+* Gewerkt aan 3D modellen van props voor level design.
+
+Niet gelukt:
+* Ik wou de 3d modellen UV-unwrappen maar daar had ik niet genoeg tijd voor. Dus ik wil daar morgen aan werken. 
+
+***
+
+**Jilenko**
+
+Vandaag:
+* gewerkt aan de aanpassingen voor de lever model, zodat ie wat groter lijkt en zodat hij op de muur kan
+* gewerkt aan de uv-unwrapping en texture van de lever, die biiijjna af is
+
+Niet Gelukt:
+* De lever texture helemaal afmaken
+
+vandaag:
+* Idle Animatie en walkcycle af.
+* SFX gemaakt voor object interaction
+* GIFS voor presentatie
+![Walkcycle](https://github.com/user-attachments/assets/ea620416-291b-41d4-ad8c-8cb3b86705d4)
+![Idle_gif](https://github.com/user-attachments/assets/c5dbf65a-9abf-4cc7-acd9-6e36a2e1fed2)
+
 ## 20/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
 ## 02/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
-

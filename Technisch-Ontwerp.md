@@ -3,19 +3,20 @@ Voor het technisch ontwerp van de mechanics beschrijven we hoe de functionalitei
 ## Button
 De button heeft een component die een array bijhoudt van actors die moeten reageren. Wanneer de speler de trigger activeert, roept de button die component aan. De component loopt door alle actors in de array, controleert of ze een bepaalde interface hebben, en activeert die interface-functie. Zo kunnen verschillende actors (zoals een deur, lamp of platform) elk op hun eigen manier reageren zonder dat de button weet wat voor type actor het is.
 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/f6ffd428-3c73-489f-a2da-663918c76967" />
+
 Omdat de logica in een component zit, kan je die op meerdere triggering objects zetten (zoals meerdere knoppen of hendels). Elke trigger kan zijn eigen array van actors hebben, maar gebruikt dezelfde herbruikbare logica. Daardoor is het systeem modulair, flexibel en makkelijk uitbreidbaar zonder harde koppelingen of casts.
 
 ## Deur/Portal
 De speler kan door de deur/Portal lopen en wordt geteleporteerd naar de andere deur die aan de originele deur/Portal gekoppeld is. De deur/Portal heeft ook de component om andere actors te activeren, waardoor er een event kan worden getriggerd wanneer de speler erdoorheen loopt.
 
-<h2>MovableActor</h2>
-De MovableActor is een actor waarmee de speler kan interacteren en naar links/rechts of boven/onder kan slepen afhankelijk van hoe het ingesteld staat. <br><br>
+## MovableActor
+De MovableActor is een actor waarmee de speler kan interacteren en naar links/rechts of boven/onder kan slepen afhankelijk van hoe het ingesteld staat. 
 
-In de Config van de actor kan je aangeven welke richting je de speler in wilt laten gaan, hoeveel stappen je naar voren of achter wilt gaan en hoe groot deze stappen zijn (default is 100). <br>
+In de Config van de actor kan je aangeven welke richting je de speler in wilt laten gaan, hoeveel stappen je naar voren of achter wilt gaan en hoe groot deze stappen zijn (default is 100).
 ![Config of MovableActor](https://github.com/user-attachments/assets/d059f4c4-c09f-4732-894a-97e114bd603c)
 
 Visual sheet:
-<!-- jank as fuck way to have a clickable image that opens itself up in another tab, I am not sorry -->
 
 <img width="750" src="https://github.com/user-attachments/assets/515c0e5c-13bb-4677-ac61-4526f567f66a" />
 
@@ -56,7 +57,6 @@ When the player receives the path, a tick timer starts that moves the player ste
 Each time the player steps on a node:
 * They are attached to that node.  
 * The system checks if the next node in the path is still valid, ensuring the level hasn’t changed.  
-* A teleport check is performed to handle doors and illusions — if the distance is greater than the combined size of two nodes, the player is teleported instead.
+* A teleport check is performed to handle doors and illusions, if the distance is greater than the combined size of two nodes, the player is teleported instead.
 
 <img width="750" src="https://github.com/user-attachments/assets/66bfe930-0f5b-415d-9d85-d5a9411fd007" />
-

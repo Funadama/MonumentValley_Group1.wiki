@@ -10,7 +10,7 @@ Story points are shown at the bottom of a card; one point represents approximate
 ## Cover Colors
 |Color|Meaning|Type|
 |-|-|-|
-|Grey|UserStories|UserStory|
+|<span style="color:blue">Grey</span>|UserStories|UserStory|
 |Blue|Developer (Feature)|ToDo|
 |Red|Developer (Bug)|ToDo|
 |Green|Artist|ToDo|

@@ -6,7 +6,7 @@ Meshes should have no N-Gons ( Faces with more than 4 points of connection ( 5 v
 
 ## 2. Polycount
 
-Small props should have the least amount of polygons possible no more than 150 tris especially for props that will be duplicated repeatedly
+Small props should have the least amount of polygons possible no more than 200 tris especially for props that will be duplicated repeatedly
 Larger props like the towers should have no more than 3500 (preferable around 1000 or less per separate sections)
 
 ## 3. Exporting

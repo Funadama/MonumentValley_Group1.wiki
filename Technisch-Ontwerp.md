@@ -23,7 +23,7 @@ Visual sheet:
 
 [Link naar MathWorks.com forum post](https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector)
 
-<h3>RotatableActor</h3>
+<h2>RotatableActor</h2>
 De RotatableActor is een actor waarmee de speler kan interacteren en om een ingestelde as kan draaien (Roll, Pitch of Yaw)
 
 In de Config kan je aanpassen om welke as de actor draait en hoeveel graden elke stap is waar de actor naar terug draait wanneer hij losgelaten wordt.<br>

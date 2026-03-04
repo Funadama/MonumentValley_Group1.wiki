@@ -32,3 +32,11 @@ In de Config kan je aanpassen om welke as de actor draait en hoeveel graden elke
 Visual Sheet:
 
 <img width="750" src="https://github.com/user-attachments/assets/e598e655-fa2c-45b5-807b-0edea47e621f" />
+
+
+## Grid System
+
+
+## Player Movement
+
+<img width="750" src="https://github.com/user-attachments/assets/fa43d04c-a1a1-46cc-98b5-787c10be9de0" />

@@ -65,7 +65,8 @@ Example:
 - **Audio:** Geluidseffecten voor interacties en levelcompletion  
 - **Sfeer:** Achtergrondmuziek versterkt de visuele ervaring  
 
-![Recording_2026-02-18_153805-ezgif com-optimize](https://github.com/user-attachments/assets/6cad7904-f9f6-4cc2-94f0-2884b660e863) 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/cbb4d368-7be6-4a7c-a35f-167505dd7db3" />
+
 
 https://github.com/user-attachments/assets/cb45f737-a77b-4e64-b5b7-9294ebb44978
 

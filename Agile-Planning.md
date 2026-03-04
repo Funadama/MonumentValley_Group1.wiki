@@ -10,11 +10,11 @@ Story points are shown at the bottom of a card; one point represents approximate
 ## Cover Colors
 |Color|Meaning|Type|
 |-|-|-|
-|<span style="color:blue">Grey text</span>|UserStories|UserStory|
-|Blue|Developer (Feature)|ToDo|
-|Red|Developer (Bug)|ToDo|
-|Green|Artist|ToDo|
-|Purple|Sound|ToDo|
+|${\color{Grey}Grey}$|UserStories|UserStory|
+|${\color{Blue}Blue}$|Developer (Feature)|ToDo|
+|${\color{Red}Red}$|Developer (Bug)|ToDo|
+|${\color{Green}Green}$|Artist|ToDo|
+|${\color{Purple}Purple}$|Sound|ToDo|
 
 ## Trello Images Backups
 ### 18/02/2026

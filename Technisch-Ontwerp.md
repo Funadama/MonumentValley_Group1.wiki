@@ -43,4 +43,5 @@ The system works with grid nodes, every node has a list of nodes it can travel t
 
 
 ## Player Movement
+<img width="750" src="https://github.com/user-attachments/assets/66bfe930-0f5b-415d-9d85-d5a9411fd007" />
 

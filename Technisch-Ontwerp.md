@@ -50,9 +50,13 @@ Visual Sheet:
 
 
 ## Player Movement
-The player movement works by 
+The player movement works by first calculating a path. It determines the node the player is currently standing on and sets the end node as the target. Using the node connections, it finds the complete path to the target node. The pathfinding uses the [A* algorithm](https://www.datacamp.com/tutorial/a-star-algorithm).  
 
-
+When the player receives the path, a tick timer starts that moves the player step by step toward the end position.  
+Each time the player steps on a node:
+* They are attached to that node.  
+* The system checks if the next node in the path is still valid, ensuring the level hasn’t changed.  
+* A teleport check is performed to handle doors and illusions — if the distance is greater than the combined size of two nodes, the player is teleported instead.
 
 <img width="750" src="https://github.com/user-attachments/assets/66bfe930-0f5b-415d-9d85-d5a9411fd007" />
 

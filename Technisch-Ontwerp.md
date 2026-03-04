@@ -35,8 +35,12 @@ Visual Sheet:
 
 
 ## Grid System
+The system works with grid nodes, every node has a list of nodes it can travel to 
+
+
+<img width="750" src="https://github.com/user-attachments/assets/2072798f-7e7a-4465-8d57-cb48c5f2f434" />
+
 
 
 ## Player Movement
 
-<img width="750" src="https://github.com/user-attachments/assets/fa43d04c-a1a1-46cc-98b5-787c10be9de0" />

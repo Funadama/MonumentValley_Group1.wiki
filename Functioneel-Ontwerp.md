@@ -31,7 +31,7 @@ Concept Art:
 
 Example:
 
-<img width="364" height="203" alt="image" src="https://github.com/user-attachments/assets/a220eb5a-0bc2-46de-98ec-aad093c584dd" />
+<img width="400" src="https://github.com/user-attachments/assets/e2bf958d-7771-43aa-a1ee-3f09e2bac7ea" />
 
 ---
 

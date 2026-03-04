@@ -33,9 +33,16 @@ Visual Sheet:
 
 <img width="750" src="https://github.com/user-attachments/assets/e598e655-fa2c-45b5-807b-0edea47e621f" />
 
-
 ## Grid System
-The system works with grid nodes, every node has a list of nodes it can travel to 
+* The system works with grid nodes placed on a grid of 100 units. Every node has a list of nodes it can travel to. For the node rotation, only the up vector is used: the other rotation values are ignored and calculated at the player level to determine walking direction.
+
+<img width="400" src="https://github.com/user-attachments/assets/3968ff6e-ad87-4aee-ba9f-423da94c19cf" />
+
+
+* To link nodes, we created an editor utility to quickly connect them.
+* It works by selecting the nodes you want connected, then adding them to a <position–node> map.
+* After that, it loops through the map, adding X and Y offset positions and checking if any of the new positions exist in the map. If so, it adds those positions to the array.
+* It also checks the first connection, if it's already connected, it removes the connections instead.
 
 
 <img width="750" src="https://github.com/user-attachments/assets/2072798f-7e7a-4465-8d57-cb48c5f2f434" />
@@ -43,5 +50,9 @@ The system works with grid nodes, every node has a list of nodes it can travel t
 
 
 ## Player Movement
+The player movement works by 
+
+
+
 <img width="750" src="https://github.com/user-attachments/assets/66bfe930-0f5b-415d-9d85-d5a9411fd007" />
 

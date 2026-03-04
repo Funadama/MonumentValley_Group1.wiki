@@ -11,7 +11,7 @@ Story points are shown at the bottom of a card; one point represents approximate
 |Color|Meaning|Type|
 |-|-|-|
 |${\color{Grey}Grey}$|UserStories|UserStory|
-|${\color{Blue}Blue}$|Developer (Feature)|ToDo|
+|${\color{lightblue}Blue}$|Developer (Feature)|ToDo|
 |${\color{Red}Red}$|Developer (Bug)|ToDo|
 |${\color{Green}Green}$|Artist|ToDo|
 |${\color{Purple}Purple}$|Sound|ToDo|

@@ -17,7 +17,7 @@ In de Config van de actor kan je aangeven welke richting je de speler in wilt la
 Visual sheet:
 <!-- jank as fuck way to have a clickable image that opens itself up in another tab, I am not sorry -->
 
-[![wee](https://github.com/user-attachments/assets/515c0e5c-13bb-4677-ac61-4526f567f66a)](https://github.com/user-attachments/assets/515c0e5c-13bb-4677-ac61-4526f567f66a)
+<img width="750" src="https://github.com/user-attachments/assets/515c0e5c-13bb-4677-ac61-4526f567f66a" />
 
 <h4>Gebruikte bronnen voor vector wiskunde</h4>
 
@@ -31,4 +31,4 @@ In de Config kan je aanpassen om welke as de actor draait en hoeveel graden elke
 
 Visual Sheet:
 
-[![wee](https://github.com/user-attachments/assets/e598e655-fa2c-45b5-807b-0edea47e621f)](https://github.com/user-attachments/assets/e598e655-fa2c-45b5-807b-0edea47e621f)
+<img width="750" src="https://github.com/user-attachments/assets/e598e655-fa2c-45b5-807b-0edea47e621f" />

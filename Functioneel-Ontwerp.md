@@ -76,10 +76,11 @@ Example:
 ---
 
 ## 4 Level Design [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
-- Levels opgebouwd uit meerdere puzzel-elementen  
-- Optische illusies en onmogelijke architectuur centraal  
+- Levels zijn opgebouwd uit meerdere puzzel-elementen  
+- Optische illusies  
 - Progressie van eenvoudig naar complex: introductie van nieuwe mechanieken per level  
-- Elk level moet een einde hebben dat bereikbaar is via perspectief-manipulatie  
+<img width="470" height="477" alt="image" src="https://github.com/user-attachments/assets/03e0c0e5-a5e7-4b74-84c4-242b56148fd6" />
+
 
 ---
 

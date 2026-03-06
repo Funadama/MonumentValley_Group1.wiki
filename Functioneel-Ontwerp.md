@@ -80,7 +80,7 @@ Example:
 - Optische illusies  
 - Progressie van eenvoudig naar complex: introductie van nieuwe mechanieken per level  
 
-![TowerDesign1](https://github.com/user-attachments/assets/6f05fd40-7aa0-4b40-a9da-99aa04f2d5e7)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6f05fd40-7aa0-4b40-a9da-99aa04f2d5e7" />
 
 ---
 

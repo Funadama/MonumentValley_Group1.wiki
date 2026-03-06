@@ -1,15 +1,35 @@
-## 1. NO N-GONS
+## 1. Unreal assets presets
+
+|WhatFile|Prefix|
+|-|-|
+|Blueprint|BP_|
+|Widget Blueprint|WBP_|
+|Blueprint Interface|BPI_|
+|Enumeration|E_|
+|Structure|S_|
+|Function Library|FL_|
+|Macro Library|ML_|
+|Components(Blueprint/Actor)|Comp_|
+|Curve Float/Linear Color/Table/Vector|Curve_|
+|Data Table|DT_|
+|Physical Material|PM_|
+|Particle System|PS_|
+|Physics Asset|Phys_|
+|Materials|M_|
+|Material Instances|MI_
+
+## 2. NO N-GONS
 
 Meshes should have no N-Gons ( Faces with more than 4 points of connection ( 5 verticies on one face and above)). Make sure there are no N-Gons on the mesh before export.
 
 ![N-gon-to-quad](https://github.com/user-attachments/assets/d3695fb5-a6de-4205-b0f7-ac065c9c6f3a)
 
-## 2. Polycount
+## 3. Polycount
 
 Small props should have the least amount of polygons possible no more than 200 tris especially for props that will be duplicated repeatedly
 Larger props like the towers should have no more than 3500 (preferable around 1000 or less per separate sections)
 
-## 3. Exporting
+## 4. Exporting
 
 Use FBX
 Make sure that origin points are placed logically, like on the bottom corner of a mesh or the at the center of the base. 
@@ -17,7 +37,7 @@ Movable objects should be exported per object and set to the world origin (Have 
 In the geometry tab while exporting, make sure smoothing is set to SMOOTHING GROUPS. 
 Then export.
 
-## 4. Texturing
+## 5. Texturing
 
 Texture sizes should be 2048x2048, and for smaller props 1024x1024. 
 UV-Unwrapping should be done with minimal stretching and maximum space usage in mind (use all the space on the uv!)

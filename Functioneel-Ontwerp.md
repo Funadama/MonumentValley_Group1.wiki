@@ -99,12 +99,15 @@ https://github.com/user-attachments/assets/cb45f737-a77b-4e64-b5b7-9294ebb44978
 ## 6. User Interface (UI) [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 
 De User Interface ondersteunt de gameplay zonder de speler af te leiden van de omgeving. Het doel van de UI is om duidelijk, minimalistisch en intuïtief te zijn. De interface moet logisch aanvoelen en visueel aansluiten bij de architecturale stijl van de game.
+Het design van de UI volgt dezelfde visuele stijl als de game: strakke lijnen, geometrische vormen en rustige kleuren. De knoppen zijn duidelijk zichtbaar, maar niet te dominant. Het menu moet professioneel en rustig aanvoelen.
+
+<img width="513" height="275" alt="image" src="https://github.com/user-attachments/assets/afe9aabe-99bd-4c6a-ab8f-dad61ce9009e" />
 
 **HomeMenu**
 
-Het HomeMenu is het eerste scherm dat de speler ziet bij het opstarten van de game. Hier kan de speler het spel starten. De opbouw van dit scherm moet eenvoudig en overzichtelijk zijn, zodat de speler meteen begrijpt waar hij moet klikken.
+Het HomeMenu is het eerste scherm dat de speler ziet bij het opstarten van de game. Hier kan de speler het spel starten naar opties gaan en de game beindigen. De opbouw van dit scherm moet eenvoudig en overzichtelijk zijn, zodat de speler meteen begrijpt waar hij moet klikken.
 
-Het design van het menu volgt dezelfde visuele stijl als de game: strakke lijnen, geometrische vormen en rustige kleuren. De knoppen zijn duidelijk zichtbaar, maar niet te dominant. Het menu moet professioneel en rustig aanvoelen.
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/7baf3079-a505-4eb6-b406-5a1a09669c58" />
 
 **Pauze Menu**
 
@@ -120,6 +123,3 @@ De animatie moet subtiel en rustig zijn, bijvoorbeeld een langzaam bewegend geom
 
 **Concept Art:**
 
-<img width="813" height="275" alt="image" src="https://github.com/user-attachments/assets/afe9aabe-99bd-4c6a-ab8f-dad61ce9009e" />
-
-<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/7baf3079-a505-4eb6-b406-5a1a09669c58" />

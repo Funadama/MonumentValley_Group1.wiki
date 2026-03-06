@@ -48,7 +48,15 @@ Example:
 
 Example:
 
-![2026-02-1913-13-04-ezgif com-optimize](https://github.com/user-attachments/assets/7331bf42-740c-4f5a-9694-d637c0da0a8b)
+<img width="400" src="https://github.com/user-attachments/assets/7331bf42-740c-4f5a-9694-d637c0da0a8b" />
+
+3. **Runes**  
+   - Clickable on screen to unlock
+   - Reveals new paths the player can take
+
+Example:
+
+<img width="400" src="https://github.com/user-attachments/assets/83bf0d3a-e2ae-4e45-aa80-1e9120c6df30" />
 
 ---
 

@@ -33,7 +33,7 @@ De kleuren zijn zacht en harmonieus. Denk aan pastelkleuren, warme beige- en zan
 
 Animaties zijn langzaam en vloeiend. Rotaties en bewegingen moeten duidelijk leesbaar zijn en mogen nooit abrupt aanvoelen. De overgang tussen staten (bijvoorbeeld wanneer een platform draait) moet natuurlijk en elegant verlopen.
 
-![Walkcycle](https://github.com/user-attachments/assets/f8c0e698-167f-406c-a4f7-17d2b63a46ed)
+<img width="473" height="371" alt="image" src="https://github.com/user-attachments/assets/f8c0e698-167f-406c-a4f7-17d2b63a46ed" />
 
 Ook de UI volgt dezelfde stijlrichtlijnen. Er worden dunne lijnen, geometrische kaders en minimalistische iconen gebruikt. De interface mag de sfeer van de game niet verstoren, maar moet deze juist versterken.
 

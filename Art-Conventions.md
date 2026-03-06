@@ -17,6 +17,7 @@
 |Physics Asset|Phys_|
 |Materials|M_|
 |Material Instances|MI_
+|Sound Wave|SW_
 
 ## 2. NO N-GONS
 

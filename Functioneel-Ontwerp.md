@@ -75,7 +75,7 @@ Example:
 
 ---
 
-### 4 Level Design [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
+## 4 Level Design [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 - Levels opgebouwd uit meerdere puzzel-elementen  
 - Optische illusies en onmogelijke architectuur centraal  
 - Progressie van eenvoudig naar complex: introductie van nieuwe mechanieken per level  
@@ -83,7 +83,7 @@ Example:
 
 ---
 
-### 5 Visuele en Auditieve Feedback [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
+## 5 Visuele en Auditieve Feedback [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 - **Visueel:** Animaties bij beweging, interacties en leveltransformaties  
 - **Audio:** Geluidseffecten voor interacties en levelcompletion  
 - **Sfeer:** Achtergrondmuziek versterkt de visuele ervaring  

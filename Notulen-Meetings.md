@@ -150,6 +150,7 @@ We gingen overlegen hoe we de design van de basic interaction gaan doen. het gaa
 We hebben weer feedback gevraagd aan Erwin over onze Trello en GitHub.
 
 **Trello Feedback**
+
 Hij gaf aan dat hij niet duidelijk kon zien wat de covers deden bij een to-do. Daarom gaan we in de wiki duidelijk maken wat de covers doen.
 We hadden in één user story alles van de environment gezet. Hij vond dat we dat moesten opsplitsen, omdat het erg groot was. Daarom hebben we de user story gesplitst in Level 1 en Level 2.
 Ook bij het startmenu vond hij het handiger om alle acties die de speler heeft — dus Start Game, Settings en Quit Game — als aparte user stories te maken.
@@ -157,6 +158,7 @@ Ook bij het startmenu vond hij het handiger om alle acties die de speler heeft �
 Tussendoor gaf Erwin ook een tip om alle losse art in één level te doen, zodat je kan experimenteren met de designs van levels.
 
 **GitHub Feedback**
+
 In het Functioneel Ontwerp wil hij graag de runes zien die we als user story hebben.
 Het Technisch Ontwerp van de moveable en rotatable objects was niet heel duidelijk. Vooral de visual sheet was moeilijk om naar te kijken.
 Hij heeft ook gekeken naar het Functioneel Ontwerp en vond de volgorde niet zo goed, dus daar moeten we nog naar kijken hoe we dat willen aanpassen. Hij wil ook graag meer visuals zien.

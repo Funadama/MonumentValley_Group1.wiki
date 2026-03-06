@@ -21,7 +21,7 @@ Concept Art:
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/564f916d-a7e3-4c49-bba5-8321530248cc" />
 
 ---
-## 2. Art & Style Guidelines [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
+## 2. Art & Visuals [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 
 De visuele stijl van Valley of Monument is gebaseerd op minimalistische architectuur en geometrische composities. De wereld moet surrealistisch aanvoelen, maar tegelijk helder en overzichtelijk blijven. De speler mag nooit visueel overweldigd worden.
 
@@ -32,6 +32,8 @@ De vormen in de game zijn strak en symmetrisch. We gebruiken veel geometrische f
 De kleuren zijn zacht en harmonieus. Denk aan pastelkleuren, warme beige- en zandtinten met subtiele gouden of bronzen accenten. Felle of verzadigde kleuren worden vermeden. Kleur wordt functioneel ingezet, bijvoorbeeld om interactieve objecten licht te benadrukken.
 
 Animaties zijn langzaam en vloeiend. Rotaties en bewegingen moeten duidelijk leesbaar zijn en mogen nooit abrupt aanvoelen. De overgang tussen staten (bijvoorbeeld wanneer een platform draait) moet natuurlijk en elegant verlopen.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/cbb4d368-7be6-4a7c-a35f-167505dd7db3" />
 
 Ook de UI volgt dezelfde stijlrichtlijnen. Er worden dunne lijnen, geometrische kaders en minimalistische iconen gebruikt. De interface mag de sfeer van de game niet verstoren, maar moet deze juist versterken.
 
@@ -84,12 +86,11 @@ Example:
 
 ---
 
-## 5 Visuele en Auditieve Feedback [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
+## 5 Audio and Music [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 - **Visueel:** Animaties bij beweging, interacties en leveltransformaties  
 - **Audio:** Geluidseffecten voor interacties en levelcompletion  
 - **Sfeer:** Achtergrondmuziek versterkt de visuele ervaring  
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/cbb4d368-7be6-4a7c-a35f-167505dd7db3" />
 
 
 https://github.com/user-attachments/assets/cb45f737-a77b-4e64-b5b7-9294ebb44978

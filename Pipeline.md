@@ -132,29 +132,33 @@ Once Approved, the SFX is then imported to Unreal
 * Animates reference sketches
 * Conducts visual research
 * Performs final visual approval before merge
+* 3D Modelling
 
-**Wies – UI & Color Designer**
+**Wies – Concept Artist / UI & Color Designer**
 * UI/UX Designer
 * Concept artist
 * Refines small visual details
+* 3D Modelling
 
 **Jilenko – 3D Artist / VFX Artist**
 * Refines color palettes/Art styles
-* 3d Modeler
-* UV Unwrapper
-* Texture creator
-* 3d VFX Artist
+* 3D Modelling
+* UV Unwrapping
+* Texture Artist
+* 3D VFX Artist
+* 3D Environmental Animator
 
-**Vash – Technical Artist / Animator / Audio** 
-* Performs rigging in Blender
-* 3d Modeler
+**Vash – Technical Artist / 3D Animator / Sound Designer** 
+* Rigging of 3D characters
+* 3D Modelling
 * 3D Animator
+* Technical Art (Shaders)
 * Sound designer
 
 **Isaac - Developer / Scrum master**
 * Leads Sprint retrospective
 * Starts/Leads Daily scrum
-* Informs the team about the scrum princeples
+* Informs the team about the scrum principles
 * Develops features into the game
 * Actively gives merge request feedback 
 

@@ -25,12 +25,19 @@ Each time the player steps on a node:
 <img width="500" src="https://github.com/user-attachments/assets/66bfe930-0f5b-415d-9d85-d5a9411fd007" />
 <img width="250" src="https://github.com/user-attachments/assets/d0c4f397-5555-4091-b88c-4fcf6000b080" />
 
-## MovableActor
-The MovableActor is an actor that the player can interact with and drag left/right or up/down depending on how it is configured.
 
-In the actor's config, you can specify the direction, and what the snap is. (Default == 100).
+The MovableActor has 3 different phases of execution,
+OnTouhched, TouchOngoing and TouchReleased.
 
-<img width="400" src="https://github.com/user-attachments/assets/d059f4c4-c09f-4732-894a-97e114bd603c" />
+### OnTouched
+Caches the Original position of the input, which it will use to figure out how much the actor should be moved relative to it's anchor. 
+
+
+### TouchOngoing
+Calculates the position of the input on a plane with the normal depending on the axis the object should move on. Then rotates that vector onto a 2d plane so the original 3D vector can be used as a 2D vector without losing accuracy. And finally uses the distance of the original input and the current position on the set axis to move the actor along it.
+
+### TouchReleased
+When released, it finds the closest value to the current move value that is an increment of a set value, this is the snap size specified earlier, and uses a timeline to smoothly set the location to that value. After the timeline finishes, the actor can be interacted with again.
 
 [Used Math](https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector)
 
@@ -44,7 +51,17 @@ In the config, you can adjust which axis the actor rotates around and how many d
 
 <img width="400" src="https://github.com/user-attachments/assets/4e22982a-6084-47bb-8bf0-f8415f6694ab" />
 
-* The Rotator work by
+The RotatableActor works basically the same as the MovableActor input-wise, it has 3 stages for interaction. OnTouched, TouchOngoing and TouchReleased.
+
+### OnTouched
+When interacted with, Caches the current rotation value as the start rotation
+
+### TouchOngoing
+Projects the cursor position on a plane relative to the actor, getting what is essentially a 2d vector that is used to calculate the angle it and the actor's Right vector. 
+Because unreal engine uses a rotation method that automatically snaps from 180 to -180, we use a check to invert the angle value if the vector has a negative Y value relative to the actor, which fixes the issue of actors rotating backwards instead of finishing a full rotation.
+
+### TouchReleased
+When released, it finds the closest value to the current move value that is an increment of a set value, this is the snap angle specified earlier, and uses a timeline to smoothly set the rotation to that value. After the timeline finishes, the actor can be interacted with again.
 
 <img Height="250" src="https://github.com/user-attachments/assets/f646d5ea-6ea8-4e75-85dd-37f7119220d1" />
 <img Height="250" src="https://github.com/user-attachments/assets/76b4bd72-523f-448c-8feb-e1e89ac48e5d" />

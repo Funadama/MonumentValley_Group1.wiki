@@ -139,3 +139,25 @@ We gingen overlegen hoe we de design van de basic interaction gaan doen. het gaa
 * Interacting: speler is aan het interacten
 
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/b51c61c2-8a73-4163-9e66-70c99922881e" />
+
+## 04/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
+
+### Meeting: Erwin feedback Trello en GitHub
+
+**Members**
+> Erwin, Isaac, Dylan
+
+We hebben weer feedback gevraagd aan Erwin over onze Trello en GitHub.
+
+**Trello Feedback**
+Hij gaf aan dat hij niet duidelijk kon zien wat de covers deden bij een to-do. Daarom gaan we in de wiki duidelijk maken wat de covers doen.
+We hadden in één user story alles van de environment gezet. Hij vond dat we dat moesten opsplitsen, omdat het erg groot was. Daarom hebben we de user story gesplitst in Level 1 en Level 2.
+Ook bij het startmenu vond hij het handiger om alle acties die de speler heeft — dus Start Game, Settings en Quit Game — als aparte user stories te maken.
+
+Tussendoor gaf Erwin ook een tip om alle losse art in één level te doen, zodat je kan experimenteren met de designs van levels.
+
+**GitHub Feedback**
+In het Functioneel Ontwerp wil hij graag de runes zien die we als user story hebben.
+Het Technisch Ontwerp van de moveable en rotatable objects was niet heel duidelijk. Vooral de visual sheet was moeilijk om naar te kijken.
+Hij heeft ook gekeken naar het Functioneel Ontwerp en vond de volgorde niet zo goed, dus daar moeten we nog naar kijken hoe we dat willen aanpassen. Hij wil ook graag meer visuals zien.
+Bij Roles & Responsibilities wil hij dat we rollen opschrijven in plaats van taken. Dus bijvoorbeeld "Modeler" in plaats van "maakt character models".

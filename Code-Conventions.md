@@ -19,7 +19,7 @@
 |Material Instances|MI_
 |Sound Wave|SW_
 |Skeleton|SK_
-|Skeletal Mesh|SW_
+|Skeletal Mesh|SKM_
 
 ## 2. Variable Naming Conventions
 

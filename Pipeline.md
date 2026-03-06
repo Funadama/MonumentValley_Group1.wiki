@@ -133,6 +133,7 @@ Once Approved, the SFX is then imported to Unreal
 * Conducts visual research
 * Performs final visual approval before merge
 * 3D Modelling
+* Texturing
 
 **Wies – Concept Artist / UI & Color Designer**
 * UI/UX Designer
@@ -144,7 +145,7 @@ Once Approved, the SFX is then imported to Unreal
 * Refines color palettes/Art styles
 * 3D Modelling
 * UV Unwrapping
-* Texture Artist
+* Texturing
 * 3D VFX Artist
 * 3D Environmental Animator
 

@@ -140,6 +140,14 @@ We gingen overlegen hoe we de design van de basic interaction gaan doen. het gaa
 
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/b51c61c2-8a73-4163-9e66-70c99922881e" />
 
+### Meeting: Path Grid texture plan
+**Members**
+> Vash, Olesia, Jilenko en Dylan
+
+We hebben na gedacht hoe we de path gaan maken in game en hoe we het qua art gaan maken. De path is een grid dus we wouden de mesh en texture ook in grid kunnen plaatsen. hiermee kunnen we makelijk verschillende texture hebben en snel unique paths maken.
+
+<img width="1064" height="876" alt="image" src="https://github.com/user-attachments/assets/fd247e67-8597-402a-841f-712c32b0b8da" />
+
 ## 04/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
 
 ### Meeting: Erwin feedback Trello en GitHub

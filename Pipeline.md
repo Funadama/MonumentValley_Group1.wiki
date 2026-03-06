@@ -127,38 +127,33 @@ Once Approved, the SFX is then imported to Unreal
 
 **Olesia – Lead Artist / Concept Artist**
 * Defines overall visual direction
-* Creates character concept art
-* Creates environment concept art
+* Concept artist
 * Writes short backstory
-* Creates animation reference sketches
+* Animates reference sketches
 * Conducts visual research
 * Performs final visual approval before merge
 
 **Wies – UI & Color Designer**
-* Designs main menu
-* Creates logo and typography
-* Designs interactive buttons
-* Creates character color variations
+* UI/UX Designer
+* Concept artist
 * Refines small visual details
 
 **Jilenko – 3D Artist / VFX Artist**
-* Creates moodboard and color palette
-* Models characters and environment assets in Blender
-* Performs UV unwrapping
-* Creates textures in Substance Painter
-* Implements snow particle system in Unreal
+* Refines color palettes/Art styles
+* 3d Modeler
+* UV Unwrapper
+* Texture creator
+* 3d VFX Artist
 
-**Vash – Technical Artist / Animator / Audio**
-* Creates gameplay layout
+**Vash – Technical Artist / Animator / Audio** 
 * Performs rigging in Blender
-* Creates character animations
-* Imports assets into Unreal
-* Sets up materials and Animation Blueprints
-* Implements sound effects and music
+* 3d Modeler
+* 3D Animator
+* Sound designer
 
 **Isaac - Developer / Scrum master**
-* Plans Sprint retrospective
-* Starts Daily scrum
+* Leads Sprint retrospective
+* Starts/Leads Daily scrum
 * Informs the team about the scrum princeples
 * Develops features into the game
 * Actively gives merge request feedback 
@@ -168,6 +163,7 @@ Once Approved, the SFX is then imported to Unreal
 * Actively gives merge request feedback 
 
 **Dylan - Developer**
+* Level designer
 * Develops features into the game
 * Actively gives merge request feedback 
 

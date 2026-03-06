@@ -47,6 +47,7 @@ Visual Sheet:
 
 
 <img width="600" src="https://github.com/user-attachments/assets/2072798f-7e7a-4465-8d57-cb48c5f2f434" />
+
 <img width="300" src="https://github.com/user-attachments/assets/2ad0cfee-aa2a-4009-8dd3-db902406d5a7" />
 
 
@@ -60,4 +61,5 @@ Each time the player steps on a node:
 * A teleport check is performed to handle doors and illusions, if the distance is greater than the combined size of two nodes, the player is teleported instead.
 
 <img width="600" src="https://github.com/user-attachments/assets/66bfe930-0f5b-415d-9d85-d5a9411fd007" />
+
 <img width="300" src="https://github.com/user-attachments/assets/d0c4f397-5555-4091-b88c-4fcf6000b080" />

@@ -101,7 +101,7 @@ https://github.com/user-attachments/assets/cb45f737-a77b-4e64-b5b7-9294ebb44978
 De User Interface ondersteunt de gameplay zonder de speler af te leiden van de omgeving. Het doel van de UI is om duidelijk, minimalistisch en intuïtief te zijn. De interface moet logisch aanvoelen en visueel aansluiten bij de architecturale stijl van de game.
 Het design van de UI volgt dezelfde visuele stijl als de game: strakke lijnen, geometrische vormen en rustige kleuren. De knoppen zijn duidelijk zichtbaar, maar niet te dominant. Het menu moet professioneel en rustig aanvoelen.
 
-<img width="513" height="475" alt="image" src="https://github.com/user-attachments/assets/afe9aabe-99bd-4c6a-ab8f-dad61ce9009e" />
+<img width="713" height="275" alt="image" src="https://github.com/user-attachments/assets/afe9aabe-99bd-4c6a-ab8f-dad61ce9009e" />
 
 **HomeMenu**
 

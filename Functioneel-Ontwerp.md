@@ -33,7 +33,7 @@ De kleuren zijn zacht en harmonieus. Denk aan pastelkleuren, warme beige- en zan
 
 Animaties zijn langzaam en vloeiend. Rotaties en bewegingen moeten duidelijk leesbaar zijn en mogen nooit abrupt aanvoelen. De overgang tussen staten (bijvoorbeeld wanneer een platform draait) moet natuurlijk en elegant verlopen.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/cbb4d368-7be6-4a7c-a35f-167505dd7db3" />
+![Walkcycle](https://github.com/user-attachments/assets/f8c0e698-167f-406c-a4f7-17d2b63a46ed)
 
 Ook de UI volgt dezelfde stijlrichtlijnen. Er worden dunne lijnen, geometrische kaders en minimalistische iconen gebruikt. De interface mag de sfeer van de game niet verstoren, maar moet deze juist versterken.
 
@@ -89,8 +89,6 @@ Example:
 ## 5 Audio and Music [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
 - **Audio:** Geluidseffecten voor interacties en levelcompletion  
 - **Sfeer:** Achtergrondmuziek versterkt de visuele ervaring  
-
-
 
 https://github.com/user-attachments/assets/cb45f737-a77b-4e64-b5b7-9294ebb44978
 

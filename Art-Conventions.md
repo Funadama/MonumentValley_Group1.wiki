@@ -3,15 +3,6 @@
 |WhatFile|Prefix|
 |-|-|
 |Blueprint|BP_|
-|Widget Blueprint|WBP_|
-|Blueprint Interface|BPI_|
-|Enumeration|E_|
-|Structure|S_|
-|Function Library|FL_|
-|Macro Library|ML_|
-|Components(Blueprint/Actor)|Comp_|
-|Curve Float/Linear Color/Table/Vector|Curve_|
-|Data Table|DT_|
 |Physical Material|PM_|
 |Particle System|PS_|
 |Physics Asset|Phys_|

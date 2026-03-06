@@ -79,8 +79,8 @@ Example:
 - Levels zijn opgebouwd uit meerdere puzzel-elementen  
 - Optische illusies  
 - Progressie van eenvoudig naar complex: introductie van nieuwe mechanieken per level  
-<img width="470" height="477" alt="image" src="https://github.com/user-attachments/assets/03e0c0e5-a5e7-4b74-84c4-242b56148fd6" />
 
+![TowerDesign1](https://github.com/user-attachments/assets/6f05fd40-7aa0-4b40-a9da-99aa04f2d5e7)
 
 ---
 

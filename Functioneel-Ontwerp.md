@@ -87,7 +87,6 @@ Example:
 ---
 
 ## 5 Audio and Music [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Functioneel-Ontwerp)
-- **Visueel:** Animaties bij beweging, interacties en leveltransformaties  
 - **Audio:** Geluidseffecten voor interacties en levelcompletion  
 - **Sfeer:** Achtergrondmuziek versterkt de visuele ervaring  
 

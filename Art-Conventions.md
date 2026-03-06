@@ -20,6 +20,7 @@
 |Sound Wave|SW_
 |Skeleton|SK_
 |Skeletal Mesh|SKM_
+|Static Mesh|SM_
 
 ## 2. NO N-GONS
 

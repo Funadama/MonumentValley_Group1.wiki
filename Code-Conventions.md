@@ -15,6 +15,7 @@
 |Physical Material|PM_|
 |Particle System|PS_|
 |Physics Asset|Phys_|
+|Texture|T_|
 |Materials|M_|
 |Material Instances|MI_
 |Sound Wave|SW_

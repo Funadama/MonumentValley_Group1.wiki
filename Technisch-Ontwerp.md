@@ -11,22 +11,25 @@ Omdat de logica in een component zit, kan je die op meerdere triggering objects 
 De speler kan door de deur/Portal lopen en wordt geteleporteerd naar de andere deur die aan de originele deur/Portal gekoppeld is. De deur/Portal heeft ook de component om andere actors te activeren, waardoor er een event kan worden getriggerd wanneer de speler erdoorheen loopt.
 
 ## MovableActor
-De MovableActor is een actor waarmee de speler kan interacteren en naar links/rechts of boven/onder kan slepen afhankelijk van hoe het ingesteld staat. 
+The MovableActor is an actor that the player can interact with and drag left/right or up/down depending on how it is configured.
 
-In de Config van de actor kan je aangeven welke richting je de speler in wilt laten gaan, hoeveel stappen je naar voren of achter wilt gaan en hoe groot deze stappen zijn (default is 100).
+In the actor's config, you can specify the direction, and what the snap is. (Default == 100).
 
 <img width="400" src="https://github.com/user-attachments/assets/d059f4c4-c09f-4732-894a-97e114bd603c" />
 
+[Gebruikte Wiskunde](https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector)
+
+<img Height="250" src="https://github.com/user-attachments/assets/ffcada03-79ef-404c-91be-74e54fcc5a8e" />
 <img Height="250" src="https://github.com/user-attachments/assets/839fedd6-2b22-42e4-bde0-b7166873fd45" />
 
-<h4>Gebruikte bronnen voor vector wiskunde</h4>
 
-[Link naar MathWorks.com forum post](https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector)
 
-<h2>RotatableActor</h2>
-De RotatableActor is een actor waarmee de speler kan interacteren en om een ingestelde as kan draaien (Roll, Pitch of Yaw)
 
-In de Config kan je aanpassen om welke as de actor draait en hoeveel graden elke stap is waar de actor naar terug draait wanneer hij losgelaten wordt.<br>
+## RotatableActor
+The RotatableActor is an actor that the player can interact with and rotate around a specified axis (Roll, Pitch, or Yaw).
+
+In the config, you can adjust which axis the actor rotates around and how many degrees each step is, which is the angle the actor snaps back to when it is released.
+
 <img width="400" src="https://github.com/user-attachments/assets/4e22982a-6084-47bb-8bf0-f8415f6694ab" />
 
 <img Height="250" src="https://github.com/user-attachments/assets/f646d5ea-6ea8-4e75-85dd-37f7119220d1" />

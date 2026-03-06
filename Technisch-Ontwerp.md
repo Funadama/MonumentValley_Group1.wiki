@@ -17,13 +17,10 @@ In the actor's config, you can specify the direction, and what the snap is. (Def
 
 <img width="400" src="https://github.com/user-attachments/assets/d059f4c4-c09f-4732-894a-97e114bd603c" />
 
-[Gebruikte Wiskunde](https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector)
+[Used Math](https://www.mathworks.com/matlabcentral/answers/1568718-how-can-i-rotate-vectors-so-they-are-in-a-plane-defined-by-its-normal-vector)
 
 <img Height="250" src="https://github.com/user-attachments/assets/ffcada03-79ef-404c-91be-74e54fcc5a8e" />
 <img Height="250" src="https://github.com/user-attachments/assets/839fedd6-2b22-42e4-bde0-b7166873fd45" />
-
-
-
 
 ## RotatableActor
 The RotatableActor is an actor that the player can interact with and rotate around a specified axis (Roll, Pitch, or Yaw).

@@ -317,7 +317,7 @@ Vandaag:
 Niet gelukt:
 * Player movement afmaken
 
-<img width="728" height="407" alt="image" src="https://github.com/user-attachments/assets/a83d7bda-1037-43db-a190-971a514038c0" />
+<img width="250" src="https://github.com/user-attachments/assets/a83d7bda-1037-43db-a190-971a514038c0" />
 
 ***
 
@@ -391,3 +391,224 @@ Niet gelukt:
 * Wou aan een van de code task gaan werken maar documentatie duurde beetje lang
 
 ## 02/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+**Dylan**
+
+Vandaag:
+* Daily Notulen documenteren
+* 2de Level design
+
+Niet gelukt:
+* kijken naar interaction feedback
+
+<img width="250" src="https://github.com/user-attachments/assets/bace5c83-10cd-4819-a631-db9a4b9652dc" />
+<img width="250" src="https://github.com/user-attachments/assets/7fd9278b-b2fd-43d4-9843-05f9e75d35ed" />
+
+---
+
+**Olesia**
+
+Vandaag:
+* Props van huizen gemodeld (af)
+* UV van de models
+* Texturing (nog niet af)
+* Persona gemaakt
+
+<img width="250" src="https://github.com/user-attachments/assets/64d743d0-5f62-43ac-beef-a644edd4452d" />
+<img width="250" src="https://github.com/user-attachments/assets/1113b283-0703-47f5-8a29-3c6edf106d17" />
+<img width="250" src="https://github.com/user-attachments/assets/42c0e4b2-a840-4380-843d-1585279924da" />
+
+---
+
+**Vash**
+
+Vandaag:
+* Interactable lanters/lights gemaakt
+* 2de level design blockuit
+* Lever in Unreal geimporteerd en animaties getest
+
+Niet gelukt:
+* Lights afmaken (90% af)
+
+---
+
+**Jilenko**
+
+Vandaag:
+* De animations en texture voor de lever afgemaakt
+* geprobeerd de lever model in Unreal te krijgen, met animaties (heb ik uiteindelijk verder gegeven aan **Vash**)
+* Aan de eerste (main) tower gewerkt en de details door de gemaakte gears en pipes erop te doen
+
+Niet Gelukt:
+* De toren niet helemaal af krijgen door de (vervelende) export naar Unreal
+
+<img width="250" src="https://github.com/user-attachments/assets/367670c0-1ecf-4712-bf29-eca28472b4c6" />
+<img width="250" src="https://github.com/user-attachments/assets/d1af018d-b432-4432-ae5b-130d1f033a7a" />
+
+---
+
+**Wes**
+Vandaag: 
+* Grid points updaten de TravelableTile array wanneer movable en rotatable actors bewegen
+
+Niet gelukt:
+* problemen met movable en rotatable actors gevonden en nog niet kunnen oplossen
+
+---
+
+**Isaac**
+
+Vandaag:
+* player movement afgemaakt, met een merge request
+* **Dylan** helpen met  de  2de Level design
+
+Niet gelukt:
+* ToDo's was niet nodig
+* Merge request bekijken
+
+## 04/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+
+**Isaac**
+
+Vandaag:
+* Merge request feedback van de player movement verwerken
+* visual sheet/flowchart/class-diagram voor de player movement, en grid system maken
+* meeting met erwin gehad over documentatie
+
+Niet gelukt:
+* "feature/1 updating node connections in runtime" doordat er een probleem is met de branch
+
+---
+
+**Dylan**
+
+Vandaag:
+* merge request geven aan player movement
+* Documentatie
+* Ewin nieuwe github en trello laaten zien
+
+Niet gelukt:
+* Lvl 1 en 2 grids plaatsen
+* pulsatring effect maken
+
+---
+
+**Olesia**
+
+Vandaag:
+* Texturing van huisjes
+* bespreken over hoe texturs moeten sneller gemaakt, zoals met de planes plakken
+* Wies uitleggen wat moet gedaan zijn met voorbeelden
+
+Niet gelukt:
+* texturen van huizen af
+
+<img width="250" src="https://github.com/user-attachments/assets/2c674432-faef-4072-9db1-97c2402e81bf" />
+
+---
+
+**Vash**
+
+Vandaag:
+* Assets voor de 2de level zoals de base van de tower en lanters af gemaakt en UV unwrapped.
+* git branch gemaakt voor character implementation
+* beetje de trello gefixed (moet nog veder fixen)
+
+Niet gelukt:
+* Character in Unreal te implementen
+* SFX in unreal te implementen
+
+---
+
+**Wies**
+
+Vandaag:
+* De geplande taak (props – pipes) is verschoven, omdat de clickable prop (knop) eerst gemodelleerd moest worden.
+* Vooral gewerkt aan het modelleren van de clickable knop.
+
+Niet gelukt:
+* Bijna klaar met het modelleren en UV-unwrappen van de knop, maar niet genoeg tijd gehad om dit volledig af te ronden.
+
+<img width="250" src="https://github.com/user-attachments/assets/66b16c19-5235-4bdd-9702-0b0a4c69d7bc" />
+
+## 06/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+
+**Jilenko**
+
+Vandaag:
+* De main tower voor level 1 afgemaakt en ge-export
+* Geholpen met het vinden van dingen in Substance en wat eigen meshes gefixed voor Unreal
+* De teleporter tower voor level 1 afgemaakt en ge-export
+
+Niet gelukt:
+* De teleporter tower voor level 1 uv-unwrappen
+* De kleinere pilaren maken voor level 1
+
+---
+
+**Dylan**
+
+Vandaag:
+* artist helpen met inporten
+* Documentatie updaten
+* Functional ontwerp updaten
+
+Niet gelukt:
+* scrum notulen updaten
+
+---
+
+**Olesia**
+
+Vandaag:
+* texturing van clickable knop af
+* Lantaren UV
+* Lantaren texturen
+* Tower texturen
+* gekeken van mogelijkeiden van bellichting in unril
+
+Niet gelukt:
+* Alle texturing afmaken
+ 
+---
+ 
+**Vash**
+
+Vandaag:
+* 2de tower van de 2nd level veder uitgewerkt
+* Character, textures en animations in Unreal geimporteerd
+* SFX in unreal geimporteerd
+* geholpen met  environment deels in unreal te importeren
+
+Niet gelukt:
+* 2de level tower af maken en in unreal te importeren
+
+---
+
+**Wies**
+
+Vandaag:
+* Thuis verder gewerkt aan props (pipes) maken in Blender.
+
+Niet gelukt:
+* het aantal van nieuwe pipe vormen 2x zoveel verdubbelen
+
+---
+
+**Wes**
+
+Vandaag: 
+* Bugs van Rotatable en MovableObject gefixed
+* Audio voor lopen geïmplementeerd
+* Geholpen met de text voor Movable-/Rotatable actor in technical design document te updaten
+
+---
+
+**Isaac**
+
+Vandaag:
+* "feature/1 updating node connections in runtime" Merge request feedback afmaken
+* verder de feedback van erwin verwerken in het Technisch-Ontwerp
+* "1_rotatable-object-rotates-in-the-opposite-direction""Merge request bekijken
+
+Niet gelukt:
+* all merge request feedback voor "1_rotatable-object-rotates-in-the-opposite-direction" gegeven

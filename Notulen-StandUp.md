@@ -587,7 +587,262 @@ Vandaag:
 * 2de Level design
 * kijken naar interaction feedback
 
-## 04/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+## 04/03/2026  [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+**Olesia**
 
-## 05/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
-## 06/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+Vorige keer:
+* Props van huizen gemodeld (af)
+* UV van de models
+* Texturing (nog niet af)
+* Persona gemaakt
+
+Vandaag:
+* Texturing (veel)
+* UV
+* Modelen als het nodig is
+
+---
+
+**Isaac**
+
+Vorige keer:
+* player movement afgemaakt, met een merge request
+* **Dylan** helpen met de  2de Level design
+
+Vandaag:
+* "feature/1 updating node connections in runtime" Merge request bekijken
+* Merge request feedback van de player movement verwerken
+* visual sheet/flowchart/class-diagram voor de player movement, en grid system maken
+
+---
+
+**Dylan**
+
+Vorige keer:
+* Daily Notulen documenteren
+* 2de Level design
+
+Vandaag:
+* merge request geven aan player movement
+* Level 1 en 2 grids platsen
+* Documentatie
+* Pulsating when clicking on gridpoint
+
+**Wies**
+
+Vorige keer:
+* ziek
+
+Vandaag:
+* verder werken aan meer prop designs (pipes) modellen.
+
+---
+
+**Vash**
+
+Vorige keer:
+
+* Lantern prop/interactable object gemodeled
+* Animation import issues met Unreal gefixed
+* Tower van de 2de level uitgeblokked
+
+Vandaag:
+
+* Veder met de tower voor de 2de level uitwerken
+* Opvullen met props
+
+## 06/03/2026  [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+
+**Dylan**
+
+Vorige keer:
+* Meeting met erwin over trello en github
+* Documentatie fixen
+
+Vandaag:
+* artist helpen met inporten
+* lvl 1 en 2 grid plaatsen
+* Notulen update
+* Meeting erwin opscrijven 
+
+---
+
+**Olesia**
+
+Vorige keer:
+* Texturing van huizen af
+* Texturing van clickable knop bijna af
+
+Vandaag:
+* Texturing van clickable knop afmaken
+* Lantaren UV
+* Lantaren texturen
+* Tower texturen
+* Andere props texturen als ik tijd zal hebben
+
+---
+
+**Wes**
+
+Vorige keer:
+* Bug gefixed die ervoor zorgde dat rotatableActors de verkeerde kant op roteerden
+
+Vandaag:
+* Merge request feedback 
+* Andere bugs met de RotatableActor fixen
+
+---
+
+**Jilenko**
+
+Vorige keer:
+* Tower 1 afgemaakt en geunwrapped en ge-export voor textures
+* Tower voor het tweede level geholpen met unwrappen
+
+Vandaag:
+* Tower voor het tweede level exporten voor textures
+* Verder werken aan het modelen en texturen van de teleporter tower
+* Helpen met textures en Unreal exports waar het nodig is
+
+---
+
+**Wies**
+
+Vorige keer:
+* Clickable button prop afgemaakt en ge-UV-unwrapped in Blender.
+* Verder gewerkt aan het maken van pipes in Blender.
+
+Vandaag:
+* Verder werken aan het maken van pipes in Blender.
+ 
+ ---
+ 
+**Isaac**
+
+Vorige keer:
+* "feature/1 updating node connections in runtime" Merge request bekijken
+* Merge request feedback van de player movement verwerken
+* visual sheet/flowchart/class-diagram voor de player movement, en grid system maken
+
+Vandaag:
+* "feature/1 updating node connections in runtime" Merge request feedback afmaken
+* verder de feedback van erwin verwerken in het Technisch-Ontwerp
+* "1_rotatable-object-rotates-in-the-opposite-direction""Merge request bekijken
+
+---
+
+**Vash**
+
+Vorige Keer:
+
+* 2de tower veder uitgewerkt
+* Props toegevoeged
+
+Vandaag:
+
+* Plane crash wall toevoegen aan de 2de tower
+* Environment in Unreal importen
+* Character met animations importen in Unreal
+
+
+## 09/03/2026  [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+
+**Dylan**
+
+Vorige keer:
+* artist helpen met inporten
+* Documentatie updaten
+* Functional ontwerp updaten
+
+
+Vandaag:
+* Scrum notulen update
+* Grid instelen voor lvl 1 en 2
+* Met artist alles corect inporten
+* merge request feedback geven 
+
+---
+
+**Wes**
+
+Vorige keer:
+* Bugs van Rotatable en MovableObject gefixed
+* Audio voor lopen geïmplementeerd
+* Geholpen met de text voor Movable-/Rotatable actor in technical design document te updaten
+
+Vandaag:
+* Merge conflicts voor openstaande merge requests oplossen
+* Zorgen dat er een optie komt om Movable/Rotatable actors uit te zetten als de speler op een van hun tiles staat
+ 
+--- 
+
+**Jilenko**
+
+Vorige keer:
+* De main tower voor level 1 afgemaakt en ge-export
+* Geholpen met het vinden van dingen in Substance en wat eigen meshes gefixed voor Unreal
+* De teleporter tower voor level 1 afgemaakt en ge-export
+
+Vandaag:
+* De teleporter tower voor level 1 uv'en 
+* De tower voor het tweede level uv'en wanneer deze af is
+* De machine/secondary teleporter tower maken
+* De kleine pilaren voor level 1, en misschien wat extra voor level 2 maken en uv'en
+* Alle pilaren/towers exporten naar de environment branch 
+
+---
+
+**Vash**
+
+Vorige keer:
+
+* Wall hole gemaakt voor plane
+* deels van Environment in unreal geimport
+* Character met animation en sfx in unreal geimport
+
+Vandaag:
+
+* Veder 2de tower uitwerken (alleen plane toevoegen en hole uitwerken
+* Misschien animatie vandaag keyframen
+* veder models in unreal importen
+
+---
+
+**Wies**
+
+Vorige keer:
+* Verder gewerkt aan het maken van pipes in blender
+
+Vandaag:
+* bespreken met Felis, waar ik het beste aan verder kan werken
+* Pipes afmaken in Blender en door sturen
+* Werken aan de Documentatie Formulier
+ 
+---
+
+**Olesia**
+
+Vorige keer:
+* geresearch over unreal , tutorials over texturs en voleme.
+* Fliegtuig gemodeld
+* UV van flieftuig
+
+Vandaag:
+* Texturing
+* Helpen en mee kijken van models exporteren naar unreal
+* Proberen iets doen met volume
+* Texturs testen un unreal
+ 
+---
+ 
+**Isaac**
+
+Vorige keer:
+* "feature/1 updating node connections in runtime" Merge request feedback afmaken
+* verder de feedback van erwin verwerken in het Technisch-Ontwerp
+* "1_rotatable-object-rotates-in-the-opposite-direction""Merge request bekijken
+
+Vandaag:
+* '1_rotatable-object-rotates-in-the-opposite-direction' Merge request feedback afmaken
+* '/MonumentValley_Group1/issues/54' fixen
+* '/MonumentValley_Group1/issues/53' fixen

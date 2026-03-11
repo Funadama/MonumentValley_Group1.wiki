@@ -67,7 +67,7 @@ When released, it finds the closest value to the current move value that is an i
 <img Height="250" src="https://github.com/user-attachments/assets/76b4bd72-523f-448c-8feb-e1e89ac48e5d" />
 
 ## Button
-De button heeft een een configarable array aan actors die reageren wanneer de speler de trigger activeert via een interface. De trigger werkt via een eve.
+De button is een child van de BP_GridPoint, die een functie overide waaneer de player er opstaat en dan stuurt de buttun een interface event naar een configarable array aan actors.
 
 <img width="400" src="https://github.com/user-attachments/assets/f6ffd428-3c73-489f-a2da-663918c76967" />
 

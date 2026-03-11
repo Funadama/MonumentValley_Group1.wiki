@@ -13,6 +13,8 @@
 |Physical Material|PM_|
 |Material Instances|MI_
 |Sound Wave|SW_
+|Sprite|SP_
+|Niagara System|NS_
 
 ## 2. NO N-GONS
 

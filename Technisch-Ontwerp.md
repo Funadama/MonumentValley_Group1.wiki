@@ -25,7 +25,7 @@ Each time the player steps on a node:
 <img width="500" src="https://github.com/user-attachments/assets/66bfe930-0f5b-415d-9d85-d5a9411fd007" />
 <img width="250" src="https://github.com/user-attachments/assets/d0c4f397-5555-4091-b88c-4fcf6000b080" />
 
-
+## MovableActor 
 The MovableActor has 3 different phases of execution,
 OnTouhched, TouchOngoing and TouchReleased.
 
@@ -74,4 +74,4 @@ De button heeft een component die een array bijhoudt van actors die moeten reage
 Omdat de logica in een component zit, kan je die op meerdere triggering objects zetten (zoals meerdere knoppen of hendels). Elke trigger kan zijn eigen array van actors hebben, maar gebruikt dezelfde herbruikbare logica. Daardoor is het systeem modulair, flexibel en makkelijk uitbreidbaar zonder harde koppelingen of casts.
 
 ## Deur/Portal
-De speler kan door de deur/Portal lopen en wordt geteleporteerd naar de andere deur die aan de originele deur/Portal gekoppeld is. De deur/Portal heeft ook de component om andere actors te activeren, waardoor er een event kan worden getriggerd wanneer de speler erdoorheen loopt.
+Omdat de player alle logica heeft voor teleporten om illusies te laten werken, hoeven we hier niks extra’s voor te coderen. Hoe de code voor de player werkt: bij elk grid point kijkt hij naar de volgende, en als de distance groter is dan 2 grid tiles, teleporteert de player.

@@ -22,6 +22,8 @@
 |Skeleton|SK_
 |Skeletal Mesh|SKM_
 |Static Mesh|SM_
+|Sprite|SP_
+|Niagara System|NS_
 
 ## 2. Variable Naming Conventions
 

@@ -67,7 +67,7 @@ When released, it finds the closest value to the current move value that is an i
 <img Height="250" src="https://github.com/user-attachments/assets/76b4bd72-523f-448c-8feb-e1e89ac48e5d" />
 
 ## Button
-De button heeft een component die een array bijhoudt van actors die moeten reageren. Wanneer de speler de trigger activeert, roept de button die component aan. De component loopt door alle actors in de array, controleert of ze een bepaalde interface hebben, en activeert die interface-functie. Zo kunnen verschillende actors (zoals een deur, lamp of platform) elk op hun eigen manier reageren zonder dat de button weet wat voor type actor het is.
+De button heeft een een configarable array aan actors die reageren wanneer de speler de trigger activeert via een interface. De trigger werkt via een eve.
 
 <img width="400" src="https://github.com/user-attachments/assets/f6ffd428-3c73-489f-a2da-663918c76967" />
 

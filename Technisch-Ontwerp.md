@@ -67,11 +67,11 @@ When released, it finds the closest value to the current move value that is an i
 <img Height="250" src="https://github.com/user-attachments/assets/76b4bd72-523f-448c-8feb-e1e89ac48e5d" />
 
 ## Button
-De button is een child van de BP_GridPoint, die een functie overide waaneer de player er opstaat en dan stuurt de buttun een interface event naar een configarable array aan actors.
+De button is een child van BP_GridPoint, die een functie override wanneer de player erop staat. Daarna stuurt de button een interface event naar een configureerbare array van actors.
 
 <img width="400" src="https://github.com/user-attachments/assets/f6ffd428-3c73-489f-a2da-663918c76967" />
 
-Omdat de logica in een component zit, kan je die op meerdere triggering objects zetten (zoals meerdere knoppen of hendels). Elke trigger kan zijn eigen array van actors hebben, maar gebruikt dezelfde herbruikbare logica. Daardoor is het systeem modulair, flexibel en makkelijk uitbreidbaar zonder harde koppelingen of casts.
+Omdat de logica in een component zit, kun je die op meerdere triggering objects zetten (zoals meerdere knoppen of hendels). Elke trigger kan zijn eigen array van actors hebben, maar gebruikt dezelfde herbruikbare logica. Daardoor is het systeem modulair, flexibel en makkelijk uitbreidbaar zonder harde koppelingen of casts.
 
 ## Deur/Portal
 Omdat de player alle logica heeft voor teleporten om illusies te laten werken, hoeven we hier niks extra’s voor te coderen. Hoe de code voor de player werkt: bij elk grid point kijkt hij naar de volgende, en als de distance groter is dan 2 grid tiles, teleporteert de player.

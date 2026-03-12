@@ -1,4 +1,4 @@
-<h3>12/02/2026</h3> [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Afwezigheid-Meldingen)
+### 12/02/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Afwezigheid-Meldingen) 
 
 Jilenko  — 06:50 <br>
 Hey guys, ik ben ziek vandaag vanwege hoge koorts, dus ik ga even uitzieken voor vandaag… ik pak het werk morgen weer op hopelijk <br>

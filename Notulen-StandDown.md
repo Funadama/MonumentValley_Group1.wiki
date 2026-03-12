@@ -766,4 +766,9 @@ vandaag
 * start gemaakt aan animator for simple animations
 * Grid kunnen nu op meerdere rotators of movers reageren
 
+**Isaac**
+* Merge request feedback geven
+* lvl1 connections toevoegen
+
+
 ## 12/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)

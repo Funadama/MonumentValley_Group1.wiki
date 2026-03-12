@@ -977,3 +977,17 @@ Vandaag:
 * helpen met Powerpoint voorbereiden
 * textures afmaken en fixen
 * mooi prezentabele skreenchoots maken voor prezentatie en inleveren
+
+***
+
+**Dylan**
+Vorige keer:
+* lvl 2 playable gemaakt
+* start gemaakt aan animator for simple animations
+* Grid kunnen nu op meerdere rotators of movers reageren
+
+Vandaag:
+* Documentatie updaten met alles wat we nu hebben
+* Merge request feedback geven
+* art helpen met inplementen
+* Powerpoint sprint 2 voorbereiden 

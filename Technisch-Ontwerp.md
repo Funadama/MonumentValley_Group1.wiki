@@ -1,10 +1,13 @@
 Voor het technisch ontwerp van de mechanics beschrijven we hoe de functionaliteit technisch wordt opgebouwd. We werken de systemen, logica, afhankelijkheden en benodigde componenten uit, zodat duidelijk is hoe de mechanic geïmplementeerd moet worden. Dit dient als richtlijn voor de development.
 
 ## Grid System
-* The system works with grid nodes placed on a grid of 100 units. Every node has a list of nodes it can travel to. For the node rotation, only the up vector is used: the other rotation values are ignored and calculated at the player level to determine walking direction.
+* The system works with grid nodes placed on a grid of 100 units. Every node has a `map<Node, lock (int)>` it can travel to. Because there can be multiple interactors that change whether the node should be connected, a `lock (int)` is used. If the value is `0`, the nodes are connected: each lock increases the value by `1`.
 
-<img width="400" src="https://github.com/user-attachments/assets/3968ff6e-ad87-4aee-ba9f-423da94c19cf" />
+* For node rotation, only the **up vector** is used. The other rotation values are ignored and are calculated at the player level to determine the walking direction.
 
+<img width="400" src="https://github.com/user-attachments/assets/7917c502-d389-4d47-8773-063e3b06db27" />
+
+## GridEditor
 * To link nodes, we created an editor utility to quickly connect them.
 * It works by selecting the nodes you want connected, then adding them to a <position–node> map.
 * After that, it loops through the map, adding X and Y offset positions and checking if any of the new positions exist in the map. If so, it adds those positions to the array.
@@ -77,12 +80,12 @@ Omdat de logica in een component zit, kun je die op meerdere triggering objects 
 
 De Code Animator is gemaakt om makkelijk animaties met code te maken en om de tile links te verwijderen en toe te voegen wanneer de animatie start en eindigt.
 
+<img width="300" src="https://github.com/user-attachments/assets/749af0d8-af37-42b4-b164-902eabd204d7" />
+
 - In de config heb je de end transform, waar hij naartoe lerpt.
 - In de config heb je een speed float, deze wordt in en uit gesmoothed.
 - In de config heb je start/end tile links om tile links te verwijderen en toe te voegen.
 - Hij werkt met de interface van de button.
-
-<img width="300" src="https://github.com/user-attachments/assets/749af0d8-af37-42b4-b164-902eabd204d7" />
 
 Hij werkt door eerst de beginlocatie op te slaan. Wanneer hij een TimeLine start die naar de eindtransform lerpt.
 

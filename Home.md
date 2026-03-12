@@ -7,9 +7,11 @@ Hierbij hebben we onze eigen spin aan gedaan. onze thema is een sweeuige omgevin
 
 ## Wiki
 
-[Agile Planning](https://github.com/Funadama/MonumentValley_Group1/wiki/Agile-Planning)
+- [Agile Planning](https://github.com/Funadama/MonumentValley_Group1/wiki/Agile-Planning)
 
 - [Code Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Code-Conventions)
+
+- [Codebase](https://github.com/Funadama/MonumentValley_Group1/wiki/Codebase)
 
 - [Art Conventions](https://github.com/Funadama/MonumentValley_Group1/wiki/Art-Conventions)
 

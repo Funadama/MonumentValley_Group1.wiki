@@ -82,12 +82,12 @@ De Code Animator is gemaakt om makkelijk animaties met code te maken en om de ti
 - In de config heb je start/end tile links om tile links te verwijderen en toe te voegen.
 - Hij werkt met de interface van de button.
 
-<img width="200" src="https://github.com/user-attachments/assets/749af0d8-af37-42b4-b164-902eabd204d7" />
+<img width="300" src="https://github.com/user-attachments/assets/749af0d8-af37-42b4-b164-902eabd204d7" />
 
 Hij werkt door eerst de beginlocatie op te slaan. Wanneer hij wordt gestart, begint een timer/tick die naar de eindtransform lerpt.
 
-<img width="500" src="https://github.com/user-attachments/assets/ba2b73e7-34ee-4b33-9d07-2e6e8beb2110" />
-<img width="500" src="src="https://github.com/user-attachments/assets/0e88ea2f-366c-491d-914f-e5ff77b48a65" />
+<img Height="250" src="https://github.com/user-attachments/assets/ba2b73e7-34ee-4b33-9d07-2e6e8beb2110" />
+<img Height="250" src="https://github.com/user-attachments/assets/0e88ea2f-366c-491d-914f-e5ff77b48a65" />
 
 
 ## Deur/Portal

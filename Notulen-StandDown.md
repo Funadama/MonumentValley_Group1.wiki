@@ -612,3 +612,133 @@ Vandaag:
 
 Niet gelukt:
 * all merge request feedback voor "1_rotatable-object-rotates-in-the-opposite-direction" gegeven
+
+## 09/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+
+**Olesia**
+
+Vandaag:
+
+* Texturing (teleport, Tower 1, tower 2)
+* Samen kijken hoe de volume werkt
+* texturs testen in unreal samen met Vash
+
+Niet gelukt
+* tower 2 niet af, net begonen
+
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/e46e294f-c796-4fd4-a4c9-cd0b0a75e3d7" />
+<img width="200" height="450" alt="image" src="https://github.com/user-attachments/assets/f32675f3-ac05-430e-b873-18caae10a05d" />
+<img width="200" height="468" alt="image" src="https://github.com/user-attachments/assets/d7fa2e13-6109-40a5-97ac-8460126fac0a" />
+
+**Dylan**
+
+Vandaag:
+* Fixed grid locations in lvl 2
+
+Niet gelukt:
+* Lvl 2 is nog niet playable
+
+**Isaac**
+
+Vandaag:
+* "feature/1 updating node connections in runtime" Merge request feedback afmaken
+* verder de feedback van erwin verwerken in het Technisch-Ontwerp
+* "1_rotatable-object-rotates-in-the-opposite-direction""Merge request bekijken
+
+**Wies**
+
+Vandaag:
+* Besproken waar ik verder kan gaan werken.
+* 3D props: pipes afmaken en inleveren.
+* Gewerkt aan Documentatie formulier.
+
+Niet gelukt: 
+* Ik wilde verder werken aan de Documentatie formulier, maar ik had niet genoeg tijd om het afmaken.
+
+**Jilenko**
+
+Vandaag:
+* De teleporter tower voor level 1 uv'd
+* De machine/secondary teleporter tower gemodeled, uv'd en ge-export
+* De kleine pilaren voor level 1 gemodeled, uv'd en ge-export
+
+Niet gelukt:
+* Eigenlijk heb ik alles wel gedaan voor vandaag
+
+**Vash**
+
+Vandaag:
+* Level 2 geimport in Unreal
+* Plane toegevoeged bij level 2
+* Shaders gefixed (substance painter textures waren niet hoe het moest eruit zien)
+* Shaders, lighting, volume en postprocessing uitgetest
+* Fog gemaakt
+
+![ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f6104c6b-e76d-438e-b187-0578c864c1aa)
+
+**Wessel**
+
+Vandaag
+* Merge requests afgemaakt
+* Merge requests gechecked van Isaac
+* Functionaliteit van interactables uitzetten als de speler erop staat gemaakt
+* Vash geholpen met importeren van models
+* Research gedaan naar Animation Blueprints en hoe ze gebruikt kunnen worden voor de player
+
+## 11/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
+
+**Olesia**
+
+Vanndaag: 
+Bijna alle textures af
+Samen gesproken over prezentatie met Wies
+gesproken over textures maken met Jielenko
+
+niet gelukt:
+ik heb nog 1 model om af te texturen
+
+**Wies**
+
+Vandaag:
+* Verder gewerkt aan Documentatie formulier
+* Gestart met presentatie maken voor sprint 2
+* Roger gevraagd over wat precies gezamenlijk & persoonlijk moet geschreven worden in de Documentatie formulier.
+
+Niet gelukt:
+Ik wou verder werken aan de Documentatie formulier, maar door tijdslimiet heb ik de taak van presentatie van Jilenko ook genomen. Dus heb niet aan de formulier kunnen werken. Ik wou verder werken aan de presentatie, maar had niet genoeg tijd.
+
+**Wessel**
+****
+Vandaag:
+* Merge request feedback
+* Merge request van artists nagekeken
+* Bugs met de Interactable Locking opgelost
+* Animation van player afgemaakt en merge request gemaakt
+
+**Vash**
+
+Vandaag:
+* veder bezig met assets importeren
+* merge request feedback doorgevoerd
+* level 2 uit elkaar halen (wordt vanavond in Unreal opnieuw geimporteerd)
+
+Niet gelukt:
+* plane animation met karakter, te weinig tijd om een animation sequence te gaam maken
+
+**Jilenko**
+
+Vandaag:
+* Wat assets gefixed zodat ze werkend waren met het level, en ze geimporteerd
+* merge request feedback verwerkt en gefixed met Vash
+* Wat textures gemaakt voor de overige pilaren die onder of tussen de towers van level 1 komen
+
+niet gelukt:
+* 2 assets nog niet kunnen texturen, maar dat komt morgenochtend
+
+**Dylan**
+vandaag
+* LVL 2 playable gemaakt
+* start gemaakt aan animator for simple animations
+* Grid kunnen nu op meerdere rotators of movers reageren
+
+## 12/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)

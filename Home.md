@@ -54,7 +54,19 @@ Hierbij hebben we onze eigen spin aan gedaan. onze thema is een sweeuige omgevin
 
 [Grid System](https://github.com/Funadama/MonumentValley_Group1/wiki/Technisch-Ontwerp#grid-system)
 ## Artists
-### Vash
+### Vash 
+
+SFX
+Ambient background music
+Environmental Assets (2nd Level)
+Player Rig
+Player Animations (Walk and Idle)
+Scene Lighting
+Shading
+Snow Particles
+Smoke Particles
+
+
 ### Jilenko
 ### Olesia
 ### WIes

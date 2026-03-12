@@ -24,6 +24,7 @@
 |Static Mesh|SM_
 |Sprite|SP_
 |Niagara System|NS_
+|Animation Blueprint|ABP_
 
 ## 2. Variable Naming Conventions
 

@@ -744,7 +744,6 @@ Vandaag:
 * Environment in Unreal importen
 * Character met animations importen in Unreal
 
-
 ## 09/03/2026  [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
 
 **Dylan**
@@ -846,3 +845,136 @@ Vandaag:
 * '1_rotatable-object-rotates-in-the-opposite-direction' Merge request feedback afmaken
 * '/MonumentValley_Group1/issues/54' fixen
 * '/MonumentValley_Group1/issues/53' fixen
+
+## 11/03/2026  [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+
+**Dylan**
+
+Vorige keer:
+* map 2 nodes neer gezet en achter gekomen dat als je rotators op rotators doen de node connection niet correct zijn
+
+Vandaag:
+* nodes op lvl 1 doen
+* rotator conections fixen
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Merge requests afgemaakt
+* Merge requests gechecked van Isaac
+* Functionaliteit van interactables uitzetten als de speler erop staat gemaakt
+* Vash geholpen met importeren van models
+* Research gedaan naar Animation Blueprints en hoe ze gebruikt kunnen worden voor de player
+
+Vandaag:
+* Verder gaan met research naar animation blueprints
+* Walking animation van player implementeren
+
+***
+
+**Wies**
+
+Vorige keer:
+* besproken waar ik verder kan gaan werken.
+* 3D props: pipes afgemaakt en ingeleverd.
+* Gewerkt aan Documentatie formulier.
+
+Vandaag:
+* Verder werken aan Documentatie formulier en het hopelijk vandaag afmaken.
+
+***
+
+**Jilenko**
+
+Vorige keer
+* alle towers/pillars en tussendelen voor de environment gemodeled, ge-uv’d en geexport 
+
+Vandaag
+* Even kijken of er hulp nodig is bij het exporten en nog dingen maken/fixen als die ontbreken aan de art kant
+* Beginnen aan de layout en het art deel van de presentatie
+* En nog even wat duidelijkheid vragen voor wat inlever dingetjes voor vrijdag aan docenten 
+
+***
+
+**Isaac**
+
+Vorige keer:
+* '1_rotatable-object-rotates-in-the-opposite-direction' Merge request feedback afmaken
+* '/MonumentValley_Group1/issues/54' fixen
+* '/MonumentValley_Group1/issues/53' fixen
+
+Vandaag:
+* Merge request feedback geven
+* LVL 1 connections toevoegen
+
+***
+
+**Vash**
+
+Vorige keer:
+* Environmental assets geimporteerd in unreal
+* Modular stairs gemaakt en UV unwrapped
+* Textures voor level 1 en 2 geimporteerd in unreal en materials gefixed
+* Cinematic Lighting, shading, fog, en post processing uitgetest voor de game
+* Props (pipes en andere assets) ge-retopologized/gefixed en klaar gemaakt om te texturen en importen
+
+
+vandaag:
+* veder assets importeren
+* environment scene in elkaar opzetten
+* Cutscene sequence keyframen/animeren
+* Animated lever importen in een aparte branch
+* Scene belichten
+
+***
+
+**Olesia**
+
+Gisteren:
+* 2de level textures af
+
+Vanndaag: 
+* Moet alle textures afmaken van 8 models
+* Wies mee helpen met presentatie
+
+## 12/03/2026  [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
+
+**Wessel**
+Gisteren:
+* Merge request feedback
+* Merge request van artists nagekeken
+* Bugs met de Interactable Locking opgelost
+* Animation van player afgemaakt en merge request gemaakt
+
+Vandaag
+* Merge requests afmaken
+* Background audio implementeren
+* Afmeldingen/Afwezigheid in github wiki zetten
+* Een gedeelte van de blueprints importeren naar blueprintUE.com
+
+***
+
+**Wies**
+Gisteren: 
+* Verder gewerkt aan Documentatie formulier
+* Gestart met presentatie maken voor sprint 2
+* Roger gevraagd over wat precies gezamenlijk & persoonlijk moet geschreven worden in de Documentatie formulier.
+
+Vandaag: 
+* Proberen presentatie af te krijgen
+
+***
+
+**Olesia**
+
+Gisteren:
+* Bijna alle textures af
+* Samen gesproken over prezentatie met Wies
+* gesproken over textures maken met Jielenko
+
+Vandaag: 
+* helpen met Powerpoint voorbereiden
+* textures afmaken en fixen
+* mooi prezentabele skreenchoots maken voor prezentatie en inleveren

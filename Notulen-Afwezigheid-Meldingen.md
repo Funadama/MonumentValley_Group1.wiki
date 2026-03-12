@@ -126,4 +126,6 @@ Ik ben er om 10 uur, heb andere less eerst
 ### 11/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Afwezigheid-Meldingen)
 
 Jilenko — 07:44 <br>
-Ben denk ik een halfuurtje-ish later vandaag
+Ben denk ik een halfuurtje-ish later vandaag <br>
+Wies — 10:30 <br>
+Ik heb om 11.15-13.15 straks Nederlands dus ben er dan niet, sorry dat ik het nu pas aangeef

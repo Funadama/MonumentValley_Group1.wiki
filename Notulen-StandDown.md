@@ -532,6 +532,8 @@ Niet gelukt:
 
 ## 06/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandDown)
 
+***
+
 **Jilenko**
 
 Vandaag:
@@ -630,6 +632,8 @@ Niet gelukt
 <img width="200" height="450" alt="image" src="https://github.com/user-attachments/assets/f32675f3-ac05-430e-b873-18caae10a05d" />
 <img width="200" height="468" alt="image" src="https://github.com/user-attachments/assets/d7fa2e13-6109-40a5-97ac-8460126fac0a" />
 
+***
+
 **Dylan**
 
 Vandaag:
@@ -638,12 +642,16 @@ Vandaag:
 Niet gelukt:
 * Lvl 2 is nog niet playable
 
+***
+
 **Isaac**
 
 Vandaag:
 * "feature/1 updating node connections in runtime" Merge request feedback afmaken
 * verder de feedback van erwin verwerken in het Technisch-Ontwerp
 * "1_rotatable-object-rotates-in-the-opposite-direction""Merge request bekijken
+
+***
 
 **Wies**
 
@@ -655,6 +663,8 @@ Vandaag:
 Niet gelukt: 
 * Ik wilde verder werken aan de Documentatie formulier, maar ik had niet genoeg tijd om het afmaken.
 
+***
+
 **Jilenko**
 
 Vandaag:
@@ -664,6 +674,8 @@ Vandaag:
 
 Niet gelukt:
 * Eigenlijk heb ik alles wel gedaan voor vandaag
+
+***
 
 **Vash**
 
@@ -675,6 +687,8 @@ Vandaag:
 * Fog gemaakt
 
 ![ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f6104c6b-e76d-438e-b187-0578c864c1aa)
+
+***
 
 **Wessel**
 
@@ -697,6 +711,8 @@ gesproken over textures maken met Jielenko
 niet gelukt:
 ik heb nog 1 model om af te texturen
 
+***
+
 **Wies**
 
 Vandaag:
@@ -707,13 +723,17 @@ Vandaag:
 Niet gelukt:
 Ik wou verder werken aan de Documentatie formulier, maar door tijdslimiet heb ik de taak van presentatie van Jilenko ook genomen. Dus heb niet aan de formulier kunnen werken. Ik wou verder werken aan de presentatie, maar had niet genoeg tijd.
 
+***
+
 **Wessel**
-****
+
 Vandaag:
 * Merge request feedback
 * Merge request van artists nagekeken
 * Bugs met de Interactable Locking opgelost
 * Animation van player afgemaakt en merge request gemaakt
+
+***
 
 **Vash**
 
@@ -725,6 +745,8 @@ Vandaag:
 Niet gelukt:
 * plane animation met karakter, te weinig tijd om een animation sequence te gaam maken
 
+***
+
 **Jilenko**
 
 Vandaag:
@@ -735,7 +757,10 @@ Vandaag:
 niet gelukt:
 * 2 assets nog niet kunnen texturen, maar dat komt morgenochtend
 
+***
+
 **Dylan**
+
 vandaag
 * LVL 2 playable gemaakt
 * start gemaakt aan animator for simple animations

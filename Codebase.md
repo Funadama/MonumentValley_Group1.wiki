@@ -26,8 +26,7 @@ Hier is de code van onze blueprints (:
 
 [blueprintue](https://blueprintue.com/blueprint/lmiciu5g/)
 
-# GetTravelablePoints
-## EventGrapth
+## GetTravelablePoints
 
 <img width="750" src="https://github.com/user-attachments/assets/494ef934-6687-457e-9e81-1d2df3866dc9" />
 

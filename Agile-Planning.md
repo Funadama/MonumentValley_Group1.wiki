@@ -29,16 +29,10 @@ Story points are shown at the bottom of a card; one point represents approximate
 Hearless created this board
 Feb 12, 2026, 2:33 PM
 
-Hearless added this board to SpaceGame
-Feb 12, 2026, 2:33 PM
-
 Hearless added Product backlog to this board
 Feb 12, 2026, 2:34 PM
 
 Hearless added Sprint Backlog to this board
-Feb 12, 2026, 2:34 PM
-
-Hearless added fefef to Product Backlog
 Feb 12, 2026, 2:34 PM
 
 Hearless added Interaction to Product Backlog
@@ -49,9 +43,6 @@ Feb 12, 2026, 2:36 PM
 
 Hearless moved Player Movement from Product Backlog to Sprint Backlog
 Feb 12, 2026, 2:50 PM
-
-Hearless added Defenition of Done to this board
-Feb 12, 2026, 2:51 PM
 
 Hearless added Review to this board
 Feb 12, 2026, 2:52 PM
@@ -445,12 +436,6 @@ Feb 16, 2026, 2:08 PM
 Felis (Olesia) moved {0} Player Storyboard Idle Animation from Doing to To Do
 Feb 16, 2026, 2:10 PM
 
-Felis (Olesia) added {1} Environment textures (paths) to Doing
-Feb 16, 2026, 2:12 PM
-
-Felis (Olesia) joined {1} Environment textures (paths)
-Feb 16, 2026, 2:12 PM
-
 Vash joined {0} Walk Animation
 Feb 16, 2026, 2:48 PM
 
@@ -527,9 +512,6 @@ Feb 18, 2026, 1:44 PM
 Funadama archived {3} UI
 Feb 18, 2026, 1:44 PM
 
-Felis (Olesia) moved {1} Environment textures (paths) from Doing to Done
-Feb 18, 2026, 2:06 PM
-
 Felis (Olesia) moved {0} Player Storyboard Idle Animation from To Do to Doing
 Feb 18, 2026, 2:09 PM
 
@@ -561,17 +543,610 @@ Funadama moved {1} Remove ML_LineLib from Doing to Review
 Feb 18, 2026, 3:31 PM
 
 Jilenko van Scheppingen moved {0} Player model texturing from Doing to Done
-26 minutes ago
+Feb 19, 2026, 9:51 AM
 
 Jilenko van Scheppingen joined {1} On/Off Clickable object
-25 minutes ago
+Feb 19, 2026, 9:52 AM
 
 Jilenko van Scheppingen moved {1} On/Off Clickable object from To Do to Doing
-25 minutes ago
+Feb 19, 2026, 9:52 AM
 
 Funadama added {0} Co to Doing
-8 minutes ago
+Feb 19, 2026, 10:09 AM
 
 Funadama joined {0} Code Convention Fix
-6 minutes ago
+Feb 19, 2026, 10:11 AM
+
+Vash moved {0}{1} Grid Environment Models from Doing to Done
+Feb 19, 2026, 10:23 AM
+
+Vash moved {1} Sound for object being snaped from Doing to Done
+Feb 19, 2026, 10:24 AM
+
+Vash moved {1} Sound effect of the object being toggled from Doing to Done
+Feb 19, 2026, 10:43 AM
+
+Felis (Olesia) joined {0} Visual feedback when clicking
+Feb 19, 2026, 11:19 AM
+
+Funadama moved {1} Remove ML_LineLib from Review to Done
+Feb 19, 2026, 11:22 AM
+
+Funadama moved {1} Camera preview fix from Review to Done
+Feb 19, 2026, 11:22 AM
+
+Funadama archived {1} Remove ML_LineLib
+Feb 19, 2026, 1:07 PM
+
+Funadama archived {1} Camera preview fix
+Feb 19, 2026, 1:07 PM
+
+Funadama archived {0} Code Convention Fix
+Feb 19, 2026, 1:07 PM
+
+Felis (Olesia) moved {1}{4} Concept Prop design voor Environment from Doing to Done
+Feb 19, 2026, 1:11 PM
+
+Felis (Olesia) added {1} Props moddelen to Doing
+Feb 19, 2026, 1:13 PM
+
+Felis (Olesia) added Wies Peschke to {1} Props moddelen
+Feb 19, 2026, 1:13 PM
+
+Vash moved {0} Walk Animation from Doing to Done
+Feb 19, 2026, 1:55 PM
+
+Vash moved {0} Player Rig from Doing to Done
+Feb 19, 2026, 1:55 PM
+
+Vash moved {0} Idle Animation from Doing to Done
+Feb 19, 2026, 1:55 PM
+
+Wes added Showcase Map to To Do
+Feb 19, 2026, 2:43 PM
+
+Wes joined Showcase Map
+Feb 19, 2026, 2:44 PM
+
+Wes moved {4} Showcase Map from To Do to Doing
+Feb 19, 2026, 2:45 PM
+
+Wes moved {4} Showcase Map from Doing to Review
+Feb 19, 2026, 3:06 PM
+
+Wes added {1} MovableActor QoL to Doing
+Feb 19, 2026, 3:07 PM
+
+Wes joined {1} MovableActor QoL
+Feb 19, 2026, 3:08 PM
+
+Vash moved {0} Player Storyboard Idle Animation from Doing to Done
+Feb 19, 2026, 3:12 PM
+
+Wes moved {1} MovableActor QoL from Doing to Review
+Feb 19, 2026, 3:19 PM
+
+Funadama moved {0} Visual feedback when clicking from To Do to Doing
+Feb 20, 2026, 9:00 AM
+
+Funadama moved {0} Grid Interaction System from To Do to Doing
+Feb 20, 2026, 9:01 AM
+
+Funadama joined {0} Grid Interaction System
+Feb 20, 2026, 9:01 AM
+
+Hearless moved {4} Background/Environment from Product Backlog to Sprint Backlog
+Feb 20, 2026, 10:11 AM
+
+Hearless archived {1} Hover visual Interaction
+Feb 20, 2026, 10:14 AM
+
+Hearless added {1} Yellow paint op de interaction to To Do
+Feb 20, 2026, 10:14 AM
+
+Felis (Olesia) added {1} 2de level design blockuit to To Do
+Feb 20, 2026, 10:38 AM
+
+Felis (Olesia) added {4} Towers to To Do
+Feb 20, 2026, 10:40 AM
+
+Felis (Olesia) added {4} Props to To Do
+Feb 20, 2026, 11:03 AM
+
+Felis (Olesia) added Props to {4} Props
+Feb 20, 2026, 11:03 AM
+
+Felis (Olesia) added {4} Environmental textures to To Do
+Feb 20, 2026, 11:06 AM
+
+Felis (Olesia) added {4} Prop Textures to To Do
+Feb 20, 2026, 11:06 AM
+
+Hearless added {1} interactable disables when player stands on it. to To Do
+Feb 20, 2026, 11:07 AM
+
+Felis (Olesia) added Different Towers to {4} Towers
+Feb 20, 2026, 11:07 AM
+
+Felis (Olesia) added {4} Lighting to To Do
+Feb 20, 2026, 11:10 AM
+
+Hearless added {1} Update node connection when rotating interactable to To Do
+Feb 20, 2026, 11:11 AM
+
+Hearless added {1} Update node connection when Moveable interactable to To Do
+Feb 20, 2026, 11:11 AM
+
+Felis (Olesia) added {4} Background Music to To Do
+Feb 20, 2026, 11:12 AM
+
+Felis (Olesia) added Vash to {4} Background Music
+Feb 20, 2026, 11:12 AM
+
+Felis (Olesia) moved {4} Background Music from To Do to Done
+Feb 20, 2026, 11:12 AM
+
+Felis (Olesia) added {4} Lever Model to To Do
+Feb 20, 2026, 11:13 AM
+
+Felis (Olesia) added {4} Particle Systems to To Do
+Feb 20, 2026, 11:14 AM
+
+Felis (Olesia) added {4} Environmental Shaders to To Do
+Feb 20, 2026, 11:15 AM
+
+Felis (Olesia) archived {4} Lever Model
+Feb 20, 2026, 11:16 AM
+
+Hearless joined {1} Update node connection when rotating interactable
+Feb 20, 2026, 11:18 AM
+
+Hearless moved {1} Update node connection when rotating interactable from To Do to Doing
+Feb 20, 2026, 11:18 AM
+
+Felis (Olesia) added Vash to {1} 2de level design blockuit
+Feb 20, 2026, 11:20 AM
+
+Felis (Olesia) added Hearless to {1} 2de level design blockuit
+Feb 20, 2026, 11:20 AM
+
+Felis (Olesia) added Jilenko van Scheppingen to {4} Towers
+Feb 20, 2026, 11:21 AM
+
+Felis (Olesia) added Wies Peschke to {4} Props
+Feb 20, 2026, 11:21 AM
+
+Felis (Olesia) joined {4} Props
+Feb 20, 2026, 11:22 AM
+
+Felis (Olesia) joined {4} Environmental textures
+Feb 20, 2026, 11:22 AM
+
+Felis (Olesia) added Vash to {4} Environmental Lighting
+Feb 20, 2026, 11:22 AM
+
+Felis (Olesia) joined {4} Prop Textures
+Feb 20, 2026, 11:22 AM
+
+Felis (Olesia) added Vash to {4} Environmental Shaders
+Feb 20, 2026, 11:22 AM
+
+Felis (Olesia) added Jilenko van Scheppingen to {4} Particle Systems
+Feb 20, 2026, 11:22 AM
+
+Hearless moved {1} Update node connection when Moveable interactable from To Do to Doing
+Feb 20, 2026, 11:26 AM
+
+Hearless joined {1} Update node connection when Moveable interactable
+Feb 20, 2026, 11:26 AM
+
+Hearless archived {1} Update node connection when Moveable interactable
+Feb 20, 2026, 11:27 AM
+
+Felis (Olesia) moved {0} Visual feedback when clicking from Doing to To Do
+Feb 20, 2026, 11:53 AM
+
+Jilenko van Scheppingen joined {1} Object On/Off Animation
+Feb 20, 2026, 11:56 AM
+
+Wes joined {1} interactable disables when player stands on it.
+Feb 20, 2026, 2:08 PM
+
+Hearless moved {1} Update node connection when moving a interactable from Doing to To Do
+Feb 20, 2026, 2:39 PM
+
+Hearless left {1} Update node connection when moving a interactable
+Feb 20, 2026, 2:39 PM
+
+Wes moved {1} interactable disables when player stands on it. from To Do to Doing
+Feb 20, 2026, 2:40 PM
+
+Wes moved {1} Update node connection when moving a interactable from To Do to Doing
+Feb 20, 2026, 2:40 PM
+
+Wes joined {1} Update node connection when moving a interactable
+Feb 20, 2026, 2:40 PM
+
+Funadama moved {0} Grid Interaction System from Doing to Review
+Feb 20, 2026, 2:42 PM
+
+Hearless moved {1} MovableActor QoL from Review to Done
+Mar 2, 2026, 9:00 AM
+
+Hearless moved {4} Showcase Map from Review to Done
+Mar 2, 2026, 9:00 AM
+
+Felis (Olesia) moved {0} Grid Interaction Animation from Doing to To Do
+Mar 2, 2026, 10:30 AM
+
+Felis (Olesia) moved {4} Props from To Do to Doing
+Mar 2, 2026, 11:43 AM
+
+Felis (Olesia) moved {4} Prop Textures from To Do to Doing
+Mar 2, 2026, 1:39 PM
+
+Felis (Olesia) moved {4} Environmental textures from To Do to Doing
+Mar 2, 2026, 1:39 PM
+
+Wes moved {1} Update node connection when moving a interactable from Doing to Review
+Mar 2, 2026, 2:42 PM
+
+Wes added {1} Rotatable object rotates in the opposite direction at certain camera angles to Doing
+Mar 2, 2026, 2:43 PM
+
+Wes joined {1} Rotatable object rotates in the opposite direction at certain camera angles
+Mar 2, 2026, 2:44 PM
+
+Hearless added Design Level 2 to Doing
+Mar 2, 2026, 3:23 PM
+
+Hearless joined Design Level 2
+Mar 2, 2026, 3:23 PM
+
+Hearless marked Design Level 2 complete
+Mar 2, 2026, 3:25 PM
+
+Hearless marked Design Level 2 incomplete
+Mar 2, 2026, 3:25 PM
+
+Hearless moved {4} Design Level 2 from Doing to Review
+Mar 2, 2026, 3:28 PM
+
+Hearless added {4} Grid system inplementen op level design to Doing
+Mar 4, 2026, 11:02 AM
+
+Hearless joined {4} Grid system inplementen op level design
+Mar 4, 2026, 11:02 AM
+
+Funadama moved {0} Grid-Based Movement from Review to Done
+Mar 4, 2026, 11:24 AM
+
+Hearless added {0} Implementing character walk sounds to Doing
+Mar 4, 2026, 11:25 AM
+
+Hearless added {0} Implement Character Texture to Doing
+Mar 4, 2026, 11:25 AM
+
+Hearless added {0} Implement Character Sounds to Doing
+Mar 4, 2026, 11:34 AM
+
+Hearless added level 2 to Sprint Backlog
+Mar 4, 2026, 1:53 PM
+
+Hearless archived {1} Props moddelen
+Mar 4, 2026, 2:23 PM
+
+Hearless moved {0} Idle Animation from Done to Review
+Mar 4, 2026, 3:05 PM
+
+Hearless moved {0} Player Rig from Done to Review
+Mar 4, 2026, 3:05 PM
+
+Hearless moved {0} Walk Animation from Done to Review
+Mar 4, 2026, 3:05 PM
+
+Vash deleted card #42 from Done
+Mar 4, 2026, 3:07 PM
+
+Vash joined {0} Implement character walk sounds
+Mar 4, 2026, 3:13 PM
+
+Vash joined {0} Implement Character Texture
+Mar 4, 2026, 3:13 PM
+
+Vash joined {0} Implement Character Sounds
+Mar 4, 2026, 3:13 PM
+
+Hearless moved {0} Walk Animation from Review to Doing
+Mar 4, 2026, 3:17 PM
+
+Hearless moved {0} Idle Animation from Review to Doing
+Mar 4, 2026, 3:17 PM
+
+Hearless moved {0} Player Rig from Review to Doing
+Mar 4, 2026, 3:17 PM
+
+Hearless attached image.png to {6} Plane Crash Cutscene
+Mar 4, 2026, 3:29 PM
+Attachment Preview
+
+Wies Peschke added {1} Clickable object (button) to Done
+Mar 5, 2026, 1:39 PM
+
+Wies Peschke attached Clickable prop design_concept-2.png to {1} Clickable object (button)
+Mar 5, 2026, 1:41 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {1} Clickable object (button)
+Mar 5, 2026, 1:41 PM
+Attachment Preview
+
+Wies Peschke joined {1} Clickable object (button)
+Mar 5, 2026, 1:42 PM
+
+Wies Peschke attached Level_concept-location reference.png to {1} Clickable object (button)
+Mar 5, 2026, 1:45 PM
+Attachment Preview
+
+Hearless moved {4} Background Music from Done to Review
+Mar 6, 2026, 9:21 AM
+
+Hearless moved {0} Walking Sound Effects from Done to Review
+Mar 6, 2026, 9:21 AM
+
+Hearless moved {1} Sound for object being snaped from Done to Review
+Mar 6, 2026, 9:21 AM
+
+Hearless moved {1} Sound effect of the object being toggled from Done to Review
+Mar 6, 2026, 9:21 AM
+
+Jilenko van Scheppingen added {4} Prop - Pipes to Doing
+Mar 6, 2026, 9:55 AM
+
+Jilenko van Scheppingen added {4} Prop - Lanterns to Doing
+Mar 6, 2026, 9:55 AM
+
+Jilenko van Scheppingen added {4} Prop - Gears to Doing
+Mar 6, 2026, 9:55 AM
+
+Jilenko van Scheppingen added {4} Prop - Houses to Doing
+Mar 6, 2026, 9:56 AM
+
+Jilenko van Scheppingen added {5} Environment to To Do
+Mar 6, 2026, 9:57 AM
+
+Jilenko van Scheppingen added {4} Grid Texture to To Do
+Mar 6, 2026, 9:57 AM
+
+Jilenko van Scheppingen archived {4} Props
+Mar 6, 2026, 9:58 AM
+
+Jilenko van Scheppingen archived {4} Prop Textures
+Mar 6, 2026, 9:59 AM
+
+Jilenko van Scheppingen added Wies Peschke to {4} Prop - Pipes
+Mar 6, 2026, 9:59 AM
+
+Jilenko van Scheppingen added Wies Peschke to {4} Prop - Lanterns
+Mar 6, 2026, 10:00 AM
+
+Jilenko van Scheppingen added Vash to {4} Prop - Lanterns
+Mar 6, 2026, 10:00 AM
+
+Jilenko van Scheppingen added Wies Peschke to {4} Prop - Gears
+Mar 6, 2026, 10:01 AM
+
+Jilenko van Scheppingen added Vash to {4} Prop - Gears
+Mar 6, 2026, 10:01 AM
+
+Jilenko van Scheppingen added Felis (Olesia) to {4} Prop - Houses
+Mar 6, 2026, 10:01 AM
+
+Jilenko van Scheppingen added Vash to {5} Environment
+Mar 6, 2026, 10:03 AM
+
+Jilenko van Scheppingen joined {5} Environment
+Mar 6, 2026, 10:03 AM
+
+Jilenko van Scheppingen added Felis (Olesia) to {4} Grid Texture Tiling
+Mar 6, 2026, 10:05 AM
+
+Jilenko van Scheppingen added Vash to {4} Grid Texture Tiling
+Mar 6, 2026, 10:05 AM
+
+Jilenko van Scheppingen moved {5} Environment from To Do to Doing
+Mar 6, 2026, 10:06 AM
+
+Jilenko van Scheppingen moved {4} Grid Texture Tiling from To Do to Doing
+Mar 6, 2026, 10:07 AM
+
+Hearless moved {4} Environment from To Do to Doing
+Mar 6, 2026, 10:16 AM
+
+Hearless attached image.png to {5} Environment
+Mar 6, 2026, 10:16 AM
+
+Hearless attached image.png to {5} Environment
+Mar 6, 2026, 10:16 AM
+Attachment Preview
+
+Hearless deleted the image.png attachment from {5} Environment
+Mar 6, 2026, 10:17 AM
+
+Hearless removed Different Towers from {4} Environment
+Mar 6, 2026, 10:17 AM
+
+Vash moved {0} Implement character walk sounds from Doing to Review
+Mar 6, 2026, 12:01 PM
+
+Vash moved {0} Implement Character from Doing to Review
+Mar 6, 2026, 12:01 PM
+
+Vash moved {0} Implement Character Texture from Doing to Review
+Mar 6, 2026, 12:01 PM
+
+Wes moved {1} Rotatable object rotates in the opposite direction at certain camera angles from Doing to Review
+Mar 6, 2026, 12:31 PM
+
+Hearless moved {0} Walking Sound Effects from Review to Done
+Mar 6, 2026, 12:47 PM
+
+Hearless moved {1} Sound for object being snaped from Review to Done
+Mar 6, 2026, 12:47 PM
+
+Hearless moved {1} Sound effect of the object being toggled from Review to Done
+Mar 6, 2026, 12:47 PM
+
+Hearless moved {4} Background Music from Review to Done
+Mar 6, 2026, 12:47 PM
+
+Hearless moved {0} Implement Character Texture from Review to Done
+Mar 6, 2026, 12:47 PM
+
+Hearless moved {0} Implement Character from Review to Done
+Mar 6, 2026, 12:47 PM
+
+Hearless moved {0} Implement character walk sounds from Review to Done
+Mar 6, 2026, 12:47 PM
+
+Vash moved {0} Player Rig from Doing to Done
+Mar 6, 2026, 12:47 PM
+
+Felis (Olesia) moved {4} Prop - Houses from Doing to Done
+Mar 6, 2026, 12:47 PM
+
+Hearless moved {0} Idle Animation from Doing to Done
+Mar 6, 2026, 12:47 PM
+
+Hearless moved {0} Walk Animation from Doing to Done
+Mar 6, 2026, 12:47 PM
+
+Wes added {0} Loop audio fade-out wanneer de speler hoger in het scherm zit to Doing
+Mar 6, 2026, 2:36 PM
+
+Wes joined {0} Loop audio fade-out wanneer de speler hoger in het scherm zit
+Mar 6, 2026, 2:36 PM
+
+Wes moved {0} Loop audio fade-out wanneer de speler hoger in het scherm zit from Doing to Review
+Mar 6, 2026, 2:39 PM
+
+Wes moved {1} Update node connection when moving a interactable from Review to Done
+Mar 6, 2026, 2:48 PM
+
+Felis (Olesia) moved {4} Prop - Lanterns from Doing to Done
+Mar 9, 2026, 9:26 AM
+
+Felis (Olesia) moved {4} Prop - Gears from Doing to Done
+Mar 9, 2026, 9:27 AM
+
+Felis (Olesia) moved {4} Prop - Pipes from Doing to Done
+Mar 9, 2026, 9:27 AM
+
+Felis (Olesia) moved {4} Prop - Pipes from Done to Review
+Mar 9, 2026, 9:27 AM
+
+Felis (Olesia) moved {4} Prop - Lanterns from Done to Review
+Mar 9, 2026, 9:27 AM
+
+Felis (Olesia) moved {4} Prop - Gears from Done to Review
+Mar 9, 2026, 9:27 AM
+
+Felis (Olesia) moved {1} Design of the clickable object from Doing to Review
+Mar 9, 2026, 9:27 AM
+
+Funadama moved {0} Loop audio fade-out wanneer de speler hoger in het scherm zit from Review to Done
+Mar 9, 2026, 9:41 AM
+
+Hearless added Update gridpoint behavior so it works when rotators are attached to other rotator to Doing
+Mar 9, 2026, 10:40 AM
+
+Funadama added {0} Character rotation incorrect to Review
+Mar 9, 2026, 10:54 AM
+
+Funadama attached https://github.com/Funadama/MonumentValley_Group1/issues/54 to {0} Character rotation incorrect
+Mar 9, 2026, 10:54 AM
+
+Funadama attached https://github.com/Funadama/MonumentValley_Group1/issues/54 to {0} Character rotation incorrect
+Mar 9, 2026, 10:54 AM
+
+Funadama deleted the https://github.com/Funadama/MonumentValley_Group1/issues/54 attachment from {0} Character rotation incorrect
+Mar 9, 2026, 10:54 AM
+
+Funadama deleted the https://github.com/Funadama/MonumentValley_Group1/issues/54 attachment from {0} Character rotation incorrect
+Mar 9, 2026, 10:54 AM
+
+Wes moved {1} interactable disables when player stands on it. from Doing to Review
+Mar 9, 2026, 11:03 AM
+
+Funadama moved {1} Rotatable object rotates in the opposite direction at certain camera angles from Review to Done
+Mar 9, 2026, 12:18 PM
+
+Funadama added {0} Pathfinding Error to Review
+Mar 9, 2026, 12:18 PM
+
+Funadama added {0} Fastest Way Pathing to Review
+Mar 9, 2026, 12:49 PM
+
+Wes moved {0} Character rotation incorrect from Review to Done
+Mar 9, 2026, 1:14 PM
+
+Wes moved {0} Pathfinding Error from Review to Done
+Mar 9, 2026, 1:14 PM
+
+Wes added {0} Player animation implementation to To Do
+Mar 9, 2026, 1:15 PM
+
+Wes joined {0} Player animation implementation
+Mar 9, 2026, 1:15 PM
+
+Wes moved {0} Player animation implementation from To Do to Doing
+Mar 9, 2026, 1:15 PM
+
+Hearless joined {0} Update gridpoint behavior so it works when rotators are attached to other rotator
+Mar 9, 2026, 1:15 PM
+
+Funadama moved {0} Fastest Way Pathing from Review to Done
+Mar 11, 2026, 10:43 AM
+
+Vash moved {4} Environment from Doing to Review
+Mar 11, 2026, 2:01 PM
+
+Vash moved {4} Environmental textures from Doing to Review
+Mar 11, 2026, 2:02 PM
+
+Vash moved {4} Environmental Lighting from To Do to Review
+Mar 11, 2026, 2:03 PM
+
+Vash moved {4} Environmental Shaders from To Do to Review
+Mar 11, 2026, 2:03 PM
+
+Vash moved {4} Particle Systems from To Do to Review
+Mar 11, 2026, 2:03 PM
+
+Hearless added {1} Code animator to Doing
+Mar 11, 2026, 3:10 PM
+
+Hearless joined {1} Code animator
+Mar 11, 2026, 3:10 PM
+
+Hearless moved {0} Update gridpoint behavior so it works when rotators are attached to other rotator from Doing to Review
+Mar 11, 2026, 3:10 PM
+
+Vash moved {4} Grid Texture Tiling from Doing to Review
+38 minutes ago
+
+Wes added Background music to To Do
+27 minutes ago
+
+Wes joined Background music
+27 minutes ago
+
+Wes moved Background music from To Do to Review
+27 minutes ago
+
+Funadama joined {5} Code animator
+3 minutes ago
+
+Funadama moved {5} Code animator from Doing to Review
+3 minutes ago
 ``` 

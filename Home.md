@@ -68,5 +68,16 @@ Smoke Particles
 
 
 ### Jilenko
+Environmental Assets (Towers, Bridges, Pillars) and UV-Unwrapping/Texturing of said assets.
+<img width="1108" height="1173" alt="image" src="https://github.com/user-attachments/assets/dc65dd0c-0d0a-406f-9721-e757ea89d191" />
+<img width="906" height="1016" alt="image" src="https://github.com/user-attachments/assets/3c971730-e3a5-444c-82ed-1576f27d5c69" />
+<img width="822" height="802" alt="image" src="https://github.com/user-attachments/assets/bf069d05-e386-460a-b04b-37428bdcacb4" />
+Environmental Animations (Lever)
+![2026-03-0212-20-40-ezgif com-crop-video](https://github.com/user-attachments/assets/7f0af3de-e094-424e-9815-d2d7dff0d666)
+3D Main Character Model based on 2D concept art and their UV-Unwrapping.
+<img width="789" height="764" alt="image" src="https://github.com/user-attachments/assets/51a25dc3-da18-44fe-81a2-4d29d6e2757e" />
+<img width="731" height="694" alt="image" src="https://github.com/user-attachments/assets/9b6ac920-5e5f-4011-b643-d7684acc380c" />
+
+
 ### Olesia
 ### WIes

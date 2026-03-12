@@ -739,7 +739,6 @@ Vorige Keer:
 * Props toegevoeged
 
 Vandaag:
-
 * Plane crash wall toevoegen aan de 2de tower
 * Environment in Unreal importen
 * Character met animations importen in Unreal
@@ -794,13 +793,11 @@ Vandaag:
 **Vash**
 
 Vorige keer:
-
 * Wall hole gemaakt voor plane
 * deels van Environment in unreal geimport
 * Character met animation en sfx in unreal geimport
 
 Vandaag:
-
 * Veder 2de tower uitwerken (alleen plane toevoegen en hole uitwerken
 * Misschien animatie vandaag keyframen
 * veder models in unreal importen
@@ -932,7 +929,7 @@ vandaag:
 
 **Olesia**
 
-Gisteren:
+Vorige keer:
 * 2de level textures af
 
 Vanndaag: 
@@ -942,7 +939,8 @@ Vanndaag:
 ## 12/03/2026  [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-StandUp)
 
 **Wessel**
-Gisteren:
+
+Vorige keer:
 * Merge request feedback
 * Merge request van artists nagekeken
 * Bugs met de Interactable Locking opgelost
@@ -957,7 +955,8 @@ Vandaag
 ***
 
 **Wies**
-Gisteren: 
+
+Vorige keer:
 * Verder gewerkt aan Documentatie formulier
 * Gestart met presentatie maken voor sprint 2
 * Roger gevraagd over wat precies gezamenlijk & persoonlijk moet geschreven worden in de Documentatie formulier.
@@ -969,7 +968,7 @@ Vandaag:
 
 **Olesia**
 
-Gisteren:
+Vorige keer:
 * Bijna alle textures af
 * Samen gesproken over prezentatie met Wies
 * gesproken over textures maken met Jielenko

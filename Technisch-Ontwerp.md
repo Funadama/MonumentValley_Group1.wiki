@@ -73,5 +73,19 @@ De button is een child van BP_GridPoint, die een functie override wanneer de pla
 
 Omdat de logica in een component zit, kun je die op meerdere triggering objects zetten (zoals meerdere knoppen of hendels). Elke trigger kan zijn eigen array van actors hebben, maar gebruikt dezelfde herbruikbare logica. Daardoor is het systeem modulair, flexibel en makkelijk uitbreidbaar zonder harde koppelingen of casts.
 
+## Code Animator
+
+De Code Animator is gemaakt om makkelijk animaties met code te maken en om de tile links te verwijderen en toe te voegen wanneer de animatie start en eindigt.
+
+- In de config heb je de end transform, waar hij naartoe lerpt.
+- In de config heb je een speed float, deze wordt in en uit gesmoothed.
+- In de config heb je start/end tile links om tile links te verwijderen en toe te voegen.
+- Hij werkt met de interface van de button.
+
+Hij werkt door eerst de beginlocatie op te slaan. Wanneer hij wordt gestart, begint een timer/tick die naar de eindtransform lerpt.
+
+img width="500" src="https://github.com/user-attachments/assets/ba2b73e7-34ee-4b33-9d07-2e6e8beb2110" />
+<img width="500" src="https://github.com/user-attachments/assets/749af0d8-af37-42b4-b164-902eabd204d7" />
+
 ## Deur/Portal
 Omdat de player alle logica heeft voor teleporten om illusies te laten werken, hoeven we hier niks extra’s voor te coderen. Hoe de code voor de player werkt: bij elk grid point kijkt hij naar de volgende, en als de distance groter is dan 2 grid tiles, teleporteert de player.

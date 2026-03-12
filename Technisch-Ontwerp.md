@@ -3,9 +3,10 @@ Voor het technisch ontwerp van de mechanics beschrijven we hoe de functionalitei
 ## Grid System
 * The system works with grid nodes placed on a grid of 100 units. Every node has a `map<Node, lock (int)>` it can travel to. Because there can be multiple interactors that change whether the node should be connected, a `lock (int)` is used. If the value is `0`, the nodes are connected: each lock increases the value by `1`.
 
-* For node rotation, only the **up vector** is used. The other rotation values are ignored and are calculated at the player level to determine the walking direction.
-
 <img width="400" src="https://github.com/user-attachments/assets/7917c502-d389-4d47-8773-063e3b06db27" />
+
+* For node rotation, only the **up vector** is used. The other rotation values are ignored and are calculated at the player level to determine the walking direction.
+<img width="400" src="https://github.com/user-attachments/assets/988ee2b3-2122-4d6f-bc2e-09081a21204d" />
 
 ## GridEditor
 * To link nodes, we created an editor utility to quickly connect them.

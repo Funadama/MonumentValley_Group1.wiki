@@ -20,3 +20,7 @@ Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragen
 ## Vragen
 
 ## Test Videos
+
+https://github.com/Funadama/MonumentValley_Group1/blob/develop/TestVideos/UserTest1.mp4
+
+https://github.com/Funadama/MonumentValley_Group1/blob/develop/TestVideos/UserTest2.mp4

@@ -82,4 +82,11 @@ Environmental Animations (Lever)
 
 
 ### Olesia
+PostProcess Volume
+Scene Lighting
+2D and 3D textures
+Prop Assets
+Environmental assets
+2D Concept Art
+2D Level design
 ### WIes

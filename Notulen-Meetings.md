@@ -193,3 +193,17 @@ Tijdens de playtest hebben we opgemerkt dat:
 - [RotatableActor Rotation Fix](https://trello.com/c/A3y9xFXA/66-1-rotatable-object-rotates-in-the-opposite-direction-at-certain-camera-angles)
 - [RotatableActor updates behaviour when attached to another](https://trello.com/c/o1YXgn3f/81-0-update-gridpoint-behavior-so-it-works-when-rotators-are-attached-to-other-rotator)
  
+
+## 13/03/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
+
+### Meeting: Sprint 2 Debriefing
+**Members**
+> Isaac, Dylan, Wessel, Jilenko, Vash, Olesia, Wies
+
+De sprint review ging goed. De docenten waren positief en vonden het goed dat we deze sprint vooral aan de environment hebben gewerkt, omdat we daar in de vorige sprint nog niet zo ver mee waren. Ze vonden dat het al een solide game demo is.
+
+Natuurlijk hebben we ook wat feedback gekregen. Er werd gezegd dat het contrast tussen de player, het level en de achtergrond soms moeilijk te zien is, waardoor sommige aspecten in elkaar vervagen.
+
+Ook werd gezegd dat het aan het begin van de game niet duidelijk is wat interactable is, zonder dat er eerst uitleg wordt gegeven.
+
+Daarnaast werd er aangegeven dat we ook dingen kunnen laten zien die nog niet in het eindproduct zitten, zolang we uitleggen hoe deze features in de toekomst gebruikt gaan worden.

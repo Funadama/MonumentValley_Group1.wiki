@@ -174,3 +174,22 @@ Tussendoor gaf Erwin ook een tip om alle losse art in één level te doen, zodat
 * Het Technisch Ontwerp van de moveable en rotatable objects was niet heel duidelijk. Vooral de visual sheet was moeilijk om naar te kijken.
 * Hij heeft ook gekeken naar het Functioneel Ontwerp en vond de volgorde niet zo goed, dus daar moeten we nog naar kijken hoe we dat willen aanpassen. Hij wil ook graag meer visuals zien.
 * Bij Roles & Responsibilities wil hij dat we rollen opschrijven in plaats van taken. Dus bijvoorbeeld "Modeler" in plaats van "maakt character models".
+
+## 06/3/2026 [↑](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings)
+
+### Meeting: Interne Playtest en optimalisatie To-Do's
+
+**Members**
+> Wessel, Dylan, Isaac
+
+**Opmerkingen tijdens playtest**
+
+Tijdens de playtest hebben we opgemerkt dat:
+- Sommige rotatableActors de verkeerde kant op draaien
+- Tiles zijn al walkable wanneer een RotatableActor wordt gedraait, zonder dat het pad goed in beeld staat.
+
+**Nieuwe/Veranderde To-Do's**
+
+- [RotatableActor Rotation Fix](https://trello.com/c/A3y9xFXA/66-1-rotatable-object-rotates-in-the-opposite-direction-at-certain-camera-angles)
+- [RotatableActor updates behaviour when attached to another](https://trello.com/c/o1YXgn3f/81-0-update-gridpoint-behavior-so-it-works-when-rotators-are-attached-to-other-rotator)
+ 

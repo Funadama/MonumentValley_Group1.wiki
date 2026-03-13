@@ -14,6 +14,11 @@ Na de sprint review is het team gaan zitten om te bespreken op welke user storie
 * We gaan meer focus leggen op de environment en level design zodat de optische illusies een grotere impact hebben op de game.
 * We gaan de finishing touches afmaken op de player movement.
 * We gaan de art voor het interacteren met de wereld in de game implementeren.
+* Button
+* player-movement
+* 5-level-1
+* 5-level-2
+* interaction
 
 # Sprint review
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.
@@ -23,6 +28,9 @@ Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen spr
 * Hier onze [Sprint 1 Debriefing](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings#meeting-sprint-1-debriefing)
 
 ## Sprint 2
+
+* Hier is onze sprint 1 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/g/personal/33431_ma-web_nl/IQAFqPVGd9AfS4fsg6932tkVATc92X6mLIJvu4kPTQ8dnyg?e=X0Jkkw)
+* Hier onze [Sprint 1 Debriefing](https://github.com/Funadama/MonumentValley_Group1/wiki/Notulen-Meetings#meeting-sprint-2-debriefing)
 
 # Sprint retro
 Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We bespreken wat goed ging, wat beter kan en welke verbeteringen we willen doorvoeren. De focus ligt op processen en systemen buiten de game zelf, zodat we als team efficiënter en effectiever kunnen samenwerken in de volgende sprint.
@@ -34,7 +42,7 @@ Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We
 * In de tweede week goed samengewerkt aan één user story.
 * Duidelijke communicatie gehad over wat iedereen heeft gedaan.
 * De models en textures netjes gepolished en verbeterd.
-* Productief gewerkt en goede voortgang geboekt.
+* Productief gewerkt en goede voortgang gedaan.
 
 **Wat kan beter:**
 * Prioriteit bepalen binnen de user stories (welke zijn het belangrijkst om eerst op te pakken?).
@@ -47,3 +55,20 @@ Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We
 * We hebben niet onderdelen die niet in de sprint zaten toch meegenomen in de presentatie.
 
 ## Sprint 2
+
+**Wat ging goed:**
+* Documentatie schrijven en opleveren.
+* De modellen en textures netjes gepolijst en verbeterd.
+* Productief gewerkt en goede voortgang geboekt.
+* Eindproduct opleveren.
+
+**Wat kan beter:**
+* We willen nog steeds graag een tweede beeldscherm.
+* We willen beter communiceren binnen het team.
+* Testen was moeilijk omdat we maar één telefoon hadden.
+* Prioriteiten bepalen binnen de user stories.
+
+**Wat willen we niet meer doen:**
+* We hebben niet goed voorbereid hoe we de presentatie willen geven.
+* niet last minute alles bij elkaar brengen.
+* Met Scrum werken.

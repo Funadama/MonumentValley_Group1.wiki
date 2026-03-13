@@ -93,4 +93,9 @@ Environmental Assets (Towers, Bridges, Pillars) and UV-Unwrapping/Texturing of s
 * 2D Concept Art
 * 2D Level design
 * 2D Animation Storyboarding
+
 ### Wies
+* 2D Prop Concept Art
+* UI Concept Design
+* Typography Concept Design
+* Prop Assets

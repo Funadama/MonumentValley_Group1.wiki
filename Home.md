@@ -89,4 +89,5 @@ Prop Assets
 Environmental assets
 2D Concept Art
 2D Level design
+2D Animation Storyboarding
 ### WIes

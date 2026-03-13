@@ -5,8 +5,8 @@ Hier word verteld per sprint welke user stories geplanned zijn. en changes die w
 
 Voor de eesrte sprint willen wij maken.
 
-* Interaction
-* Player movement
+* [Interaction](https://trello.com/c/w1bf4yCU/2-1-interaction)
+* [Player movement](https://trello.com/c/NP5HvPML/1-0-player-movement)
 ## Sprint 2
 
 Na de sprint review is het team gaan zitten om te bespreken op welke user stories we de nieuwe prioriteiten gaan maken, dit is wat eruit is gekomen
@@ -14,11 +14,11 @@ Na de sprint review is het team gaan zitten om te bespreken op welke user storie
 * We gaan meer focus leggen op de environment en level design zodat de optische illusies een grotere impact hebben op de game.
 * We gaan de finishing touches afmaken op de player movement.
 * We gaan de art voor het interacteren met de wereld in de game implementeren.
-* Button
-* player-movement
-* 5-level-1
-* 5-level-2
-* interaction
+* [Button](https://trello.com/c/4i042YOy/37-5-button)
+* [player-movement](https://trello.com/c/NP5HvPML/1-0-player-movement)
+* [4-level-1](https://trello.com/c/6ytQgjK4/21-4-level-1)
+* [5-level-2](https://trello.com/c/X7JBwM5Y/72-5-level-2)
+* [interaction](https://trello.com/c/w1bf4yCU/2-1-interaction)
 
 # Sprint review
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.

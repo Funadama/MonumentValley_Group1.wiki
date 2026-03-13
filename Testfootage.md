@@ -55,9 +55,9 @@ iets meer begeleiding in het begin op hoe je de platforms kan bewegen.
 
 Video:
 
-https://youtube.com/shorts/pbQLsOgvqks
+* [Youtube](https://youtube.com/shorts/pbQLsOgvqks)
 
-https://github.com/Funadama/MonumentValley_Group1/blob/develop/TestVideos/UserTest1.mp4
+*  [File](https://github.com/Funadama/MonumentValley_Group1/blob/develop/TestVideos/UserTest1.mp4)
 
 ***
 
@@ -93,8 +93,8 @@ Het level wat meer ingezoomd, want ik kon niet alles goed zien
 
 Video:
 
-https://www.youtube.com/watch?v=F__xrxRagpc&feature=youtu.be
+* [Youtube](https://www.youtube.com/watch?v=F__xrxRagpc)
 
-https://github.com/Funadama/MonumentValley_Group1/blob/develop/TestVideos/UserTest2.mp4
+* [File ](https://github.com/Funadama/MonumentValley_Group1/blob/develop/TestVideos/UserTest2.mp4)
 
 ***
